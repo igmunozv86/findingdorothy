@@ -1,1 +1,443 @@
-{"meta":{"slug":"toronto","name":"Toronto","country":"Canada","region":"North America","gayborhood":"Church-Wellesley Village","lat":43.6534817,"lon":-79.3839347,"status":"live","last_updated":"2026-10-06","tz":"America/Toronto"},"venues":[{"id":"toronto-woodys","name":"Woody's","category":"bar","neighborhood":"Church-Wellesley Village","address":"467 Church St, Toronto, ON","lat":43.664364,"lon":-79.380251,"hours":{"sat":["13:00","02:00"],"sun":["13:00","02:00"],"tue":["15:00","02:00"],"wed":["15:00","02:00"],"thu":["15:00","02:00"],"fri":["15:00","02:00"]},"hours_verified":true,"review_features":["Five interconnected bars","Nightly drag shows","Open since 1989"],"instagram":"@woodysonchurch","sources":[{"tier":3,"url":"https://instagram.com/woodysonchurch","retrieved_at":"2026-10-06"},{"tier":0,"url":"https://www.openstreetmap.org/node/3888608280","retrieved_at":"2026-10-06"}],"live_counter":null},{"id":"toronto-crews-tangos","name":"Crews & Tangos","category":"club","neighborhood":"Church-Wellesley Village","address":"508 Church St, Toronto, ON","lat":43.664244,"lon":-79.380564,"hours":{"sun":["19:00","02:00"],"mon":["20:00","02:00"],"tue":["20:00","02:00"],"wed":["20:00","02:00"],"thu":["20:00","02:00"],"fri":["19:00","02:00"],"sat":["19:00","02:00"]},"hours_verified":true,"review_features":["Main-stage drag shows","Two dance floors","Big-screen karaoke"],"instagram":null,"sources":[{"tier":3,"url":"https://beacons.ai/crewsandtangos","retrieved_at":"2026-10-06"},{"tier":0,"url":"https://www.openstreetmap.org/node/11209656206","retrieved_at":"2026-10-06"}],"live_counter":null},{"id":"toronto-bunker","name":"BUNKER","category":"club","neighborhood":"Church-Wellesley Village","address":"489c Church St (Basement), Toronto, ON","lat":43.665136,"lon":-79.380326,"hours":{"fri":["22:00","05:00"],"sat":["22:00","05:00"]},"hours_verified":true,"review_features":["Basement dance club","Cashless venue","No photos policy"],"instagram":null,"sources":[{"tier":3,"url":"https://www.bunkertoronto.com/","retrieved_at":"2026-10-06"},{"tier":2,"url":"https://www.misterbandb.com/gay-guide/canada/50-bars-clubs","retrieved_at":"2026-10-06"}],"live_counter":null},{"id":"toronto-pegasus-on-church","name":"Pegasus On Church","category":"bar","neighborhood":"Church-Wellesley Village","address":"489b Church St, Toronto, ON","lat":43.665107,"lon":-79.380568,"hours":{"sat":["12:00","02:00"],"sun":["12:00","02:00"],"mon":["15:00","02:00"],"tue":["15:00","02:00"],"wed":["15:00","02:00"],"thu":["15:00","02:00"],"fri":["15:00","02:00"]},"hours_verified":true,"review_features":["Second-floor lounge","Pool tables and games","Queer trivia nights"],"instagram":null,"sources":[{"tier":3,"url":"http://pegasusonchurch.com/","retrieved_at":"2026-10-06"},{"tier":0,"url":"https://www.openstreetmap.org/node/5749572088","retrieved_at":"2026-10-06"}],"live_counter":null},{"id":"toronto-flash-on-church","name":"Flash on Church","category":"club","neighborhood":"Church-Wellesley Village","address":"463 Church St, Toronto, ON","lat":43.664256,"lon":-79.38007,"hours":{"sun":["14:00","02:00"],"mon":["14:00","02:00"],"thu":["14:00","02:00"],"fri":["14:00","02:00"],"sat":["14:00","02:00"]},"hours_verified":true,"review_features":["Two-level nightclub","Drag bingo","Private members club"],"instagram":null,"sources":[{"tier":3,"url":"https://flashonchurch.com/","retrieved_at":"2026-10-06"},{"tier":0,"url":"https://www.openstreetmap.org/node/12029251469","retrieved_at":"2026-10-06"}],"live_counter":null},{"id":"toronto-steamworks-baths","name":"Steamworks Baths","category":"sauna","neighborhood":"Church-Wellesley Village","address":"540 Church St, Toronto, ON","lat":43.665086,"lon":-79.380861,"hours":"24h","hours_verified":true,"review_features":["Men-only bathhouse","Dry sauna and steam room","Private rooms and lockers"],"instagram":null,"sources":[{"tier":3,"url":"http://www.swbaths.ca/","retrieved_at":"2026-10-06"},{"tier":0,"url":"https://www.openstreetmap.org/node/2300084883","retrieved_at":"2026-10-06"}],"live_counter":null},{"id":"toronto-ogradys-on-church","name":"O'Grady's On Church","category":"bar","neighborhood":"Church-Wellesley Village","address":"518 Church St, Toronto, ON","lat":43.66455,"lon":-79.380653,"hours":{"mon":["10:00","02:00"],"tue":["10:00","02:00"],"wed":["10:00","02:00"],"thu":["10:00","02:00"],"fri":["10:00","02:00"],"sat":["10:00","02:00"],"sun":["10:00","02:00"]},"hours_verified":true,"review_features":["Pub with patio","Drag brunches","All-day kitchen"],"instagram":null,"sources":[{"tier":3,"url":"https://beacons.ai/ogradysonchurch","retrieved_at":"2026-10-06"},{"tier":2,"url":"https://www.tripadvisor.ca/Restaurant_Review-g155019-d977212-Reviews-or45-O_Grady_s_on_Church-Toronto_Ontario.html","retrieved_at":"2026-10-06"}],"live_counter":null}],"events":[{"name":"Pride Toronto Parade","type":"pride","start":"2026-06-28","end":"2026-06-28","source":"https://www.pridetoronto.com/my-first-pride/"}]}
+{
+  "meta": {
+    "slug": "toronto",
+    "name": "Toronto",
+    "country": "Canada",
+    "region": "North America",
+    "gayborhood": "Church-Wellesley Village",
+    "lat": 43.6534817,
+    "lon": -79.3839347,
+    "status": "live",
+    "last_updated": "2026-12-01",
+    "tz": "America/Toronto"
+  },
+  "venues": [
+    {
+      "id": "toronto-woodys",
+      "name": "Woody's",
+      "category": "bar",
+      "neighborhood": "Church-Wellesley Village",
+      "address": "467 Church St, Toronto, ON",
+      "lat": 43.664364,
+      "lon": -79.380251,
+      "hours": {
+        "sat": ["13:00", "02:00"],
+        "sun": ["13:00", "02:00"],
+        "tue": ["15:00", "02:00"],
+        "wed": ["15:00", "02:00"],
+        "thu": ["15:00", "02:00"],
+        "fri": ["15:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Five interconnected bars",
+        "Nightly drag shows",
+        "Open since 1989"
+      ],
+      "instagram": "@woodysonchurch",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://instagram.com/woodysonchurch",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/3888608280",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "toronto-crews-tangos",
+      "name": "Crews & Tangos",
+      "category": "club",
+      "neighborhood": "Church-Wellesley Village",
+      "address": "508 Church St, Toronto, ON",
+      "lat": 43.664244,
+      "lon": -79.380564,
+      "hours": {
+        "sun": ["19:00", "02:00"],
+        "mon": ["20:00", "02:00"],
+        "tue": ["20:00", "02:00"],
+        "wed": ["20:00", "02:00"],
+        "thu": ["20:00", "02:00"],
+        "fri": ["19:00", "02:00"],
+        "sat": ["19:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Main-stage drag shows",
+        "Two dance floors",
+        "Big-screen karaoke"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://beacons.ai/crewsandtangos",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/11209656206",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "toronto-bunker",
+      "name": "BUNKER",
+      "category": "club",
+      "neighborhood": "Church-Wellesley Village",
+      "address": "489c Church St (Basement), Toronto, ON",
+      "lat": 43.665136,
+      "lon": -79.380326,
+      "hours": {
+        "fri": ["22:00", "05:00"],
+        "sat": ["22:00", "05:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Basement dance club",
+        "Cashless venue",
+        "No photos policy"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.bunkertoronto.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 2,
+          "url": "https://www.misterbandb.com/gay-guide/canada/50-bars-clubs",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "toronto-pegasus-on-church",
+      "name": "Pegasus On Church",
+      "category": "bar",
+      "neighborhood": "Church-Wellesley Village",
+      "address": "489b Church St, Toronto, ON",
+      "lat": 43.665107,
+      "lon": -79.380568,
+      "hours": {
+        "sat": ["12:00", "02:00"],
+        "sun": ["12:00", "02:00"],
+        "mon": ["15:00", "02:00"],
+        "tue": ["15:00", "02:00"],
+        "wed": ["15:00", "02:00"],
+        "thu": ["15:00", "02:00"],
+        "fri": ["15:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Second-floor lounge",
+        "Pool tables and games",
+        "Queer trivia nights"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://pegasusonchurch.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/5749572088",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "toronto-flash-on-church",
+      "name": "Flash on Church",
+      "category": "club",
+      "neighborhood": "Church-Wellesley Village",
+      "address": "463 Church St, Toronto, ON",
+      "lat": 43.664256,
+      "lon": -79.38007,
+      "hours": {
+        "sun": ["14:00", "02:00"],
+        "mon": ["14:00", "02:00"],
+        "thu": ["14:00", "02:00"],
+        "fri": ["14:00", "02:00"],
+        "sat": ["14:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Two-level nightclub",
+        "Drag bingo",
+        "Private members club"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://flashonchurch.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/12029251469",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "toronto-steamworks-baths",
+      "name": "Steamworks Baths",
+      "category": "sauna",
+      "neighborhood": "Church-Wellesley Village",
+      "address": "540 Church St, Toronto, ON",
+      "lat": 43.665086,
+      "lon": -79.380861,
+      "hours": "24h",
+      "hours_verified": true,
+      "review_features": [
+        "Men-only bathhouse",
+        "Dry sauna and steam room",
+        "Private rooms and lockers"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://www.swbaths.ca/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/2300084883",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "toronto-ogradys-on-church",
+      "name": "O'Grady's On Church",
+      "category": "bar",
+      "neighborhood": "Church-Wellesley Village",
+      "address": "518 Church St, Toronto, ON",
+      "lat": 43.66455,
+      "lon": -79.380653,
+      "hours": {
+        "mon": ["10:00", "02:00"],
+        "tue": ["10:00", "02:00"],
+        "wed": ["10:00", "02:00"],
+        "thu": ["10:00", "02:00"],
+        "fri": ["10:00", "02:00"],
+        "sat": ["10:00", "02:00"],
+        "sun": ["10:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Pub with patio",
+        "Drag brunches",
+        "All-day kitchen"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://beacons.ai/ogradysonchurch",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 2,
+          "url": "https://www.tripadvisor.ca/Restaurant_Review-g155019-d977212-Reviews-or45-O_Grady_s_on_Church-Toronto_Ontario.html",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "toronto-the-drake-hotel",
+      "name": "The Drake Hotel",
+      "category": "brunch",
+      "neighborhood": "West Queen West",
+      "address": "1150 Queen St W, Toronto, ON",
+      "lat": 43.643255,
+      "lon": -79.424546,
+      "hours": {
+        "sat": ["10:15"]
+      },
+      "hours_verified": false,
+      "review_features": [
+        "Weekly Saturday Drag Brunch hosted by Miss Moço",
+        "Two Saturday seatings with doors at 10:15 and 13:00",
+        "Prix-fixe brunch menu with rotating queens",
+        "Boutique hotel lounge on West Queen West"
+      ],
+      "instagram": "@thedrakehotel",
+      "events_url": "https://www.missmoco.ca/drag-brunch-toronto-at-the-drake-hotel",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://thedrake.ca/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://www.missmoco.ca/drag-brunch-toronto-at-the-drake-hotel",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 1,
+          "url": "https://www.wikidata.org/wiki/Q111392355",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "toronto-church-st-garage",
+      "name": "Church St. Garage",
+      "category": "brunch",
+      "neighborhood": "Church-Wellesley Village",
+      "address": "477 Church St, Toronto, ON",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "mon": ["11:00", "02:00"],
+        "tue": ["11:00", "02:00"],
+        "wed": ["11:00", "02:00"],
+        "thu": ["11:00", "02:00"],
+        "fri": ["11:00", "02:00"],
+        "sat": ["11:00", "02:00"],
+        "sun": ["11:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Weekly Saturday Drag Brunch from 12:00 to 15:00",
+        "Rotating local hosts and mimosa specials",
+        "Garage-themed interior with license-plate wall",
+        "Church-Wellesley Village patio and pub fare"
+      ],
+      "instagram": "@churchstreetgarage",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://churchstgarage.ca/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 2,
+          "url": "https://www.travelgay.com/bar/church-street-garage-toronto/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 2,
+          "url": "https://accessto.ca/accessto/2014/4/13/church-st-garage",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "toronto-piano-piano-bloor",
+      "name": "PIANO PIANO Bloor",
+      "category": "brunch",
+      "neighborhood": "Bloorcourt Village",
+      "address": "1006 Bloor St W, Toronto, ON",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "mon": ["17:00", "22:00"],
+        "tue": ["17:00", "22:00"],
+        "wed": ["17:00", "22:00"],
+        "thu": ["17:00", "22:00"],
+        "fri": ["11:30", "23:00"],
+        "sat": ["11:30", "23:00"],
+        "sun": ["11:30", "22:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Hosts weekly Sunday Glad Day Drag Brunch",
+        "Sunday seating doors from 11:30 with 12:00 show",
+        "Two-storey Italian restaurant beside Paradise Theatre",
+        "Rotating Toronto drag hosts via Glad Day Lit"
+      ],
+      "instagram": "@pianopianotherestaurant",
+      "events_url": "https://www.eventbrite.ca/e/glad-day-drag-brunch-in-toronto-tickets-732794517127",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.pianopianotherestaurant.com/bloor",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://www.gladday.ca/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 2,
+          "url": "https://www.blogto.com/restaurants/piano-piano-bloor-toronto/",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "toronto-storm-crow-manor",
+      "name": "Storm Crow Manor",
+      "category": "brunch",
+      "neighborhood": "Church-Wellesley Village",
+      "address": "580 Church St, Toronto, ON",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "mon": ["16:00", "23:00"],
+        "tue": ["12:00", "23:00"],
+        "wed": ["12:00", "23:00"],
+        "thu": ["12:00", "23:00"],
+        "fri": ["12:00", "00:00"],
+        "sat": ["12:00", "00:00"],
+        "sun": ["12:00", "23:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Monthly second-Sunday Drag Brunch Bingo",
+        "Hosted by Messy Margaret from 12:00 to 15:30",
+        "Victorian mansion bar in Church-Wellesley Village",
+        "Weekend brunch with themed cocktails and bingo"
+      ],
+      "instagram": "@stormcrowmanor",
+      "events_url": "https://www.exploretock.com/stormcrowmanor",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.stormcrow.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 1,
+          "url": "https://www.wikidata.org/wiki/Q114712568",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    }
+  ],
+  "events": [
+    {
+      "name": "Pride Toronto Parade",
+      "type": "pride",
+      "start": "2026-06-28",
+      "end": "2026-06-28",
+      "source": "https://www.pridetoronto.com/my-first-pride/"
+    }
+  ]
+}

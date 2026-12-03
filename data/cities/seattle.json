@@ -1,1 +1,591 @@
-{"meta":{"country":"USA","gayborhood":"Capitol Hill","last_updated":"2026-10-06","lat":47.6062,"lon":-122.3321,"name":"Seattle","region":"North America","slug":"seattle","status":"live","tz":"America/Los_Angeles"},"venues":[{"address":"1518 11th Ave, Seattle, WA 98122","category":"bar","hours":{"fri":["17:00","02:00"],"sat":["17:00","02:00"],"sun":["17:00","02:00"],"thu":["17:00","02:00"],"wed":["17:00","02:00"]},"hours_verified":true,"id":"seattle-queer-bar","instagram":null,"lat":47.61478,"lon":-122.31795,"name":"Queer/Bar","neighborhood":"Capitol Hill","review_features":["Queer-owned bar established in 2017","Nightly drag shows including the marquee Mx Drag Show","RuPaul's Drag Race alumni (Bosco, Irene Dubois, Arrietty) have performed"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://www.thequeerbar.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://en.wikipedia.org/wiki/Queer_Bar_(Seattle)"}],"live_counter":null},{"address":"1509 Broadway, Seattle, WA 98122","category":"club","hours":{"wed":["21:00","04:00"],"thu":["21:00","02:00"],"fri":["21:00","04:00"],"sat":["22:00","04:00"],"sun":["21:00","02:00"]},"hours_verified":true,"id":"seattle-neighbours-nightclub","instagram":null,"lat":47.6144236,"lon":-122.3210341,"name":"Neighbours Nightclub","neighborhood":"Capitol Hill","review_features":["Seattle's oldest LGBTQ+ club still operating (opened 1983)","Two-floor dance club with drag shows and theme DJ nights","Party runs until 4am on weekends"],"sources":[{"retrieved_at":"2026-10-06","tier":1,"url":"https://en.wikipedia.org/wiki/Neighbours_Nightclub"},{"retrieved_at":"2026-10-06","tier":0,"url":"https://www.openstreetmap.org/node/2158750457"},{"retrieved_at":"2026-10-05","tier":3,"url":"https://www.neighboursnightclub.com/"},{"retrieved_at":"2026-10-05","tier":0,"url":"https://www.restaurantji.com/wa/seattle/neighbours-nightclub-and-lounge-/"}],"live_counter":null},{"address":"1221 E Madison St, Seattle, WA 98122","category":"bar","hours":{"fri":["15:00","02:00"],"mon":["17:00","02:00"],"sat":["15:00","02:00"],"sun":["15:00","02:00"],"thu":["17:00","02:00"],"tue":["17:00","02:00"],"wed":["17:00","02:00"]},"hours_verified":true,"id":"seattle-pony","instagram":null,"lat":47.61308,"lon":-122.315865,"name":"Pony","neighborhood":"Capitol Hill","review_features":["Gay bar with upstairs patio","No-cover theme nights: karaoke, drag takeover, goth and disco","Happy hour with $2 off wells and drafts every night"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://www.ponyseattle.com/"},{"retrieved_at":"2026-10-06","tier":0,"url":"https://www.openstreetmap.org/way/295329823"}],"live_counter":null},{"address":"1118 E Pike St, Seattle, WA 98122","category":"bar","hours":{"fri":["14:00","01:45"],"mon":["17:00","01:45"],"sat":["14:00","01:45"],"sun":["17:00","01:45"],"thu":["17:00","01:45"],"tue":["17:00","01:45"],"wed":["17:00","01:45"]},"hours_verified":true,"id":"seattle-unicorn","instagram":null,"lat":47.614234,"lon":-122.317246,"name":"Unicorn","neighborhood":"Capitol Hill","review_features":["Carnival-themed gay bar in Capitol Hill","Basement Narwhal bar with arcade games","Weekly karaoke, drag queen bingo, trivia and cabaret"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://www.unicornseattle.com/"},{"retrieved_at":"2026-10-06","tier":0,"url":"https://www.openstreetmap.org/node/1387947219"}],"live_counter":null},{"address":"1533 13th Ave, Seattle, WA 98122","category":"bar","hours":{"fri":["18:00","03:00"],"sat":["18:00","03:00"],"sun":["18:00","01:00"],"thu":["18:00","02:00"],"wed":["18:00","01:00"]},"hours_verified":true,"id":"seattle-the-cuff-complex","instagram":null,"lat":47.61502,"lon":-122.315946,"name":"The Cuff Complex","neighborhood":"Capitol Hill","review_features":["Gay bar and nightclub operating since 1993","Four bars, a large dance floor and an outdoor patio","Known for its leather crowd; hosts Seattle Men in Leather"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://cuffcomplex.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://en.wikipedia.org/wiki/Cuff_Complex"}],"live_counter":null},{"address":"1021 E Pike St, Seattle, WA 98122","category":"bar","hours":{"tue":["17:00","22:00"],"wed":["17:00","23:00"],"thu":["17:00","00:00"],"fri":["17:00","02:00"],"sat":["17:00","02:00"],"sun":["16:00","21:00"]},"hours_verified":true,"id":"seattle-the-wildrose","instagram":null,"lat":47.613971,"lon":-122.318296,"name":"The Wildrose","neighborhood":"Capitol Hill","review_features":["Seattle's only lesbian bar","Operating since 1984","DJ nights every Friday and Saturday"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://www.thewildrosebar.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://en.wikipedia.org/wiki/The_Wildrose_(bar)"},{"retrieved_at":"2026-10-05","tier":0,"url":"https://maps.roadtrippers.com/us/seattle-wa/food-drink/wildrose-seattle"}],"live_counter":null},{"address":"1413 14th Ave, Seattle, WA 98122","category":"bar","hours":{"sun":["12:00","02:00"],"mon":["15:00","02:00"],"tue":["15:00","02:00"],"wed":["15:00","02:00"],"thu":["15:00","02:00"],"fri":["15:00","02:00"],"sat":["12:00","02:00"]},"hours_verified":true,"id":"seattle-diesel","instagram":null,"lat":47.613363,"lon":-122.314451,"name":"Diesel","neighborhood":"Capitol Hill","review_features":["LGBT-owned bear bar opened in 2011","Calls itself Seattle's premier bear bar","Blue-collar vibe; weekly Taco Tuesday"],"sources":[{"retrieved_at":"2026-10-06","tier":1,"url":"https://en.wikipedia.org/wiki/Diesel_(gay_bar)"},{"retrieved_at":"2026-10-06","tier":0,"url":"https://www.openstreetmap.org/way/1091715660"},{"retrieved_at":"2026-10-05","tier":3,"url":"http://dieselseattle.com/"},{"retrieved_at":"2026-10-05","tier":0,"url":"https://travelm.de/en-US/place/chijcfyfcs5qkfqr84fyfrpsc58-en-diesel"}],"live_counter":null},{"address":"1520 Summit Ave, Seattle, WA 98122","category":"sauna","hours":"24h","hours_verified":true,"id":"seattle-steamworks-seattle","instagram":null,"lat":47.6147841,"lon":-122.3252329,"name":"Steamworks Seattle","neighborhood":"Capitol Hill","review_features":["Gay bathhouse open 24 hours a day","Lockers and standard, large, gloryhole and Xtreme rooms","18+ only; cash and contactless accepted"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://www.swbaths.com/"},{"retrieved_at":"2026-10-06","tier":0,"url":"https://www.openstreetmap.org/node/2158768550"}],"live_counter":null},{"address":"314 E Pike St, Seattle, WA 98122","category":"bar","hours":{"fri":["16:00","02:00"],"mon":["16:00","02:00"],"sat":["16:00","02:00"],"sun":["16:00","02:00"],"thu":["16:00","02:00"],"tue":["16:00","02:00"],"wed":["16:00","02:00"]},"hours_verified":true,"id":"seattle-eagle-seattle","instagram":null,"lat":47.6143237,"lon":-122.3271693,"name":"Seattle Eagle","neighborhood":"Capitol Hill","review_features":["Seattle's oldest leather bar (operating since the 1980s)","Gay bar catering to the leather subculture","Theme nights, pool tables and hip-hop nights"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://www.seattleeagle.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://en.wikipedia.org/wiki/Seattle_Eagle"}],"live_counter":null},{"address":"1117 Pike St, Seattle, WA 98101","category":"sauna","hours":"24h","hours_verified":true,"id":"seattle-club-z","instagram":null,"lat":47.6136346,"lon":-122.3280614,"name":"Club Z","neighborhood":"Capitol Hill","review_features":["Members-only gay bathhouse operating since 1976","Three floors: dry sauna, steam room, private themed rooms","Continuous adult theater, sling rooms and maze; free condoms"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://thezclub.com/visit.html"},{"retrieved_at":"2026-10-06","tier":0,"url":"https://www.openstreetmap.org/node/4243740290"}],"live_counter":null}],"events":[{"name":"Seattle Pride Parade","type":"pride","start":"2026-06-28","end":"2026-06-28","source":"https://seattlepride.org/seattle-pride-month"},{"name":"Seattle Pride Parade","type":"pride","start":"2027-06-27","end":"2027-06-27","source":"https://www.instagram.com/SeattlePride"}]}
+{
+  "meta": {
+    "slug": "seattle",
+    "name": "Seattle",
+    "country": "USA",
+    "region": "North America",
+    "gayborhood": "Capitol Hill",
+    "lat": 47.6062,
+    "lon": -122.3321,
+    "status": "live",
+    "last_updated": "2026-12-01",
+    "tz": "America/Los_Angeles"
+  },
+  "venues": [
+    {
+      "id": "seattle-queer-bar",
+      "name": "Queer/Bar",
+      "category": "bar",
+      "neighborhood": "Capitol Hill",
+      "address": "1518 11th Ave, Seattle, WA 98122",
+      "lat": 47.61478,
+      "lon": -122.31795,
+      "hours": {
+        "wed": ["17:00", "02:00"],
+        "thu": ["17:00", "02:00"],
+        "fri": ["17:00", "02:00"],
+        "sat": ["17:00", "02:00"],
+        "sun": ["17:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Queer-owned bar established in 2017",
+        "Nightly drag shows including the marquee Mx Drag Show",
+        "RuPaul's Drag Race alumni (Bosco, Irene Dubois, Arrietty) have performed"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://www.thequeerbar.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://en.wikipedia.org/wiki/Queer_Bar_(Seattle)",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "seattle-neighbours-nightclub",
+      "name": "Neighbours Nightclub",
+      "category": "club",
+      "neighborhood": "Capitol Hill",
+      "address": "1509 Broadway, Seattle, WA 98122",
+      "lat": 47.6144236,
+      "lon": -122.3210341,
+      "hours": {
+        "wed": ["21:00", "04:00"],
+        "thu": ["21:00", "02:00"],
+        "fri": ["21:00", "04:00"],
+        "sat": ["22:00", "04:00"],
+        "sun": ["21:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Seattle's oldest LGBTQ+ club still operating (opened 1983)",
+        "Two-floor dance club with drag shows and theme DJ nights",
+        "Party runs until 4am on weekends"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 1,
+          "url": "https://en.wikipedia.org/wiki/Neighbours_Nightclub",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/2158750457",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 3,
+          "url": "https://www.neighboursnightclub.com/",
+          "retrieved_at": "2026-10-05"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.restaurantji.com/wa/seattle/neighbours-nightclub-and-lounge-/",
+          "retrieved_at": "2026-10-05"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "seattle-pony",
+      "name": "Pony",
+      "category": "bar",
+      "neighborhood": "Capitol Hill",
+      "address": "1221 E Madison St, Seattle, WA 98122",
+      "lat": 47.61308,
+      "lon": -122.315865,
+      "hours": {
+        "mon": ["17:00", "02:00"],
+        "tue": ["17:00", "02:00"],
+        "wed": ["17:00", "02:00"],
+        "thu": ["17:00", "02:00"],
+        "fri": ["15:00", "02:00"],
+        "sat": ["15:00", "02:00"],
+        "sun": ["15:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Gay bar with upstairs patio",
+        "No-cover theme nights: karaoke, drag takeover, goth and disco",
+        "Happy hour with $2 off wells and drafts every night"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.ponyseattle.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/way/295329823",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "seattle-unicorn",
+      "name": "Unicorn",
+      "category": "bar",
+      "neighborhood": "Capitol Hill",
+      "address": "1118 E Pike St, Seattle, WA 98122",
+      "lat": 47.614234,
+      "lon": -122.317246,
+      "hours": {
+        "mon": ["17:00", "01:45"],
+        "tue": ["17:00", "01:45"],
+        "wed": ["17:00", "01:45"],
+        "thu": ["17:00", "01:45"],
+        "fri": ["14:00", "01:45"],
+        "sat": ["14:00", "01:45"],
+        "sun": ["14:00", "01:45"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Carnival-themed gay bar in Capitol Hill",
+        "Basement Narwhal bar with arcade games",
+        "Weekly karaoke, drag queen bingo, trivia and cabaret"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://www.unicornseattle.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/1387947219",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "seattle-the-cuff-complex",
+      "name": "The Cuff Complex",
+      "category": "bar",
+      "neighborhood": "Capitol Hill",
+      "address": "1533 13th Ave, Seattle, WA 98122",
+      "lat": 47.61502,
+      "lon": -122.315946,
+      "hours": {
+        "wed": ["18:00", "01:00"],
+        "thu": ["18:00", "02:00"],
+        "fri": ["18:00", "03:00"],
+        "sat": ["18:00", "03:00"],
+        "sun": ["18:00", "01:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Gay bar and nightclub operating since 1993",
+        "Four bars, a large dance floor and an outdoor patio",
+        "Known for its leather crowd; hosts Seattle Men in Leather"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://cuffcomplex.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://en.wikipedia.org/wiki/Cuff_Complex",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "seattle-the-wildrose",
+      "name": "The Wildrose",
+      "category": "bar",
+      "neighborhood": "Capitol Hill",
+      "address": "1021 E Pike St, Seattle, WA 98122",
+      "lat": 47.613971,
+      "lon": -122.318296,
+      "hours": {
+        "tue": ["17:00", "22:00"],
+        "wed": ["17:00", "23:00"],
+        "thu": ["17:00", "00:00"],
+        "fri": ["17:00", "02:00"],
+        "sat": ["17:00", "02:00"],
+        "sun": ["16:00", "21:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Seattle's only lesbian bar",
+        "Operating since 1984",
+        "DJ nights every Friday and Saturday"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://www.thewildrosebar.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://en.wikipedia.org/wiki/The_Wildrose_(bar)",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://maps.roadtrippers.com/us/seattle-wa/food-drink/wildrose-seattle",
+          "retrieved_at": "2026-10-05"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "seattle-diesel",
+      "name": "Diesel",
+      "category": "bar",
+      "neighborhood": "Capitol Hill",
+      "address": "1413 14th Ave, Seattle, WA 98122",
+      "lat": 47.613363,
+      "lon": -122.314451,
+      "hours": {
+        "sun": ["12:00", "02:00"],
+        "mon": ["15:00", "02:00"],
+        "tue": ["15:00", "02:00"],
+        "wed": ["15:00", "02:00"],
+        "thu": ["15:00", "02:00"],
+        "fri": ["15:00", "02:00"],
+        "sat": ["12:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "LGBT-owned bear bar opened in 2011",
+        "Calls itself Seattle's premier bear bar",
+        "Blue-collar vibe; weekly Taco Tuesday"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 1,
+          "url": "https://en.wikipedia.org/wiki/Diesel_(gay_bar)",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/way/1091715660",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 3,
+          "url": "http://dieselseattle.com/",
+          "retrieved_at": "2026-10-05"
+        },
+        {
+          "tier": 0,
+          "url": "https://travelm.de/en-US/place/chijcfyfcs5qkfqr84fyfrpsc58-en-diesel",
+          "retrieved_at": "2026-10-05"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "seattle-steamworks-seattle",
+      "name": "Steamworks Seattle",
+      "category": "sauna",
+      "neighborhood": "Capitol Hill",
+      "address": "1520 Summit Ave, Seattle, WA 98122",
+      "lat": 47.6147841,
+      "lon": -122.3252329,
+      "hours": "24h",
+      "hours_verified": true,
+      "review_features": [
+        "Gay bathhouse open 24 hours a day",
+        "Lockers and standard, large, gloryhole and Xtreme rooms",
+        "18+ only; cash and contactless accepted"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.swbaths.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/2158768550",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "seattle-eagle-seattle",
+      "name": "Seattle Eagle",
+      "category": "bar",
+      "neighborhood": "Capitol Hill",
+      "address": "314 E Pike St, Seattle, WA 98122",
+      "lat": 47.6143237,
+      "lon": -122.3271693,
+      "hours": {
+        "mon": ["16:00", "02:00"],
+        "tue": ["16:00", "02:00"],
+        "wed": ["16:00", "02:00"],
+        "thu": ["16:00", "02:00"],
+        "fri": ["16:00", "02:00"],
+        "sat": ["16:00", "02:00"],
+        "sun": ["16:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Seattle's oldest leather bar (operating since the 1980s)",
+        "Gay bar catering to the leather subculture",
+        "Theme nights, pool tables and hip-hop nights"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://www.seattleeagle.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://en.wikipedia.org/wiki/Seattle_Eagle",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "seattle-club-z",
+      "name": "Club Z",
+      "category": "sauna",
+      "neighborhood": "Capitol Hill",
+      "address": "1117 Pike St, Seattle, WA 98101",
+      "lat": 47.6136346,
+      "lon": -122.3280614,
+      "hours": "24h",
+      "hours_verified": true,
+      "review_features": [
+        "Members-only gay bathhouse operating since 1976",
+        "Three floors: dry sauna, steam room, private themed rooms",
+        "Continuous adult theater, sling rooms and maze; free condoms"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://thezclub.com/visit.html",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/4243740290",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "seattle-dreamland-bar-and-diner",
+      "name": "Dreamland Bar & Diner",
+      "category": "brunch",
+      "neighborhood": "Fremont",
+      "address": "3401 Evanston Ave N, Seattle, WA 98103",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "mon": ["10:00", "22:00"],
+        "tue": ["10:00", "22:00"],
+        "wed": ["10:00", "22:00"],
+        "thu": ["10:00", "22:00"],
+        "fri": ["10:00", "00:00"],
+        "sat": ["10:00", "00:00"],
+        "sun": ["10:00", "15:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Weekly Saturday Dream Girls Drag Brunch with two seatings (doors 10:45 and 13:00)",
+        "Covered, heated neo-tropical patio and retro diner interior in Fremont",
+        "18+ ticketed drag shows with select Sunday themed editions",
+        "All-day diner menu, brunch cocktails, and disco hallway"
+      ],
+      "instagram": "dreamlandfremont",
+      "events_url": "https://www.dreamlandfremont.com/drag",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.dreamlandfremont.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://www.dreamlandfremont.com/drag",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://resy.com/cities/sea/dreamland-bar-and-diner",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.exploretock.com/dreamland",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "seattle-julias-on-broadway",
+      "name": "Julia's on Broadway",
+      "category": "brunch",
+      "neighborhood": "Capitol Hill",
+      "address": "300 Broadway E, Seattle, WA 98102",
+      "lat": 47.62129,
+      "lon": -122.3206,
+      "hours": {
+        "fri": ["18:00"],
+        "sat": ["12:00"],
+        "sun": ["12:00"]
+      },
+      "hours_verified": false,
+      "review_features": [
+        "Long-running Capitol Hill LGBTQ+-owned drag cabaret and dinner theater",
+        "Weekend drag brunches including Bad Girls Brunch (doors 12:00, show 13:00)",
+        "Home of Le Faux Seattle evening drag revues on Friday and Saturday nights"
+      ],
+      "instagram": "lefauxseattle",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.juliasonbroadway.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 1,
+          "url": "https://en.wikipedia.org/wiki/Julia%27s_on_Broadway",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://visitseattle.org/partners/julia-s-on-broadway/",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "seattle-mimosas-cabaret-mountain-room",
+      "name": "Mimosas Cabaret at The Mountain Room",
+      "category": "brunch",
+      "neighborhood": "SODO",
+      "address": "3100 Airport Way S, Building 3, Seattle, WA 98134",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "tue": ["16:00", "00:00"],
+        "wed": ["16:00", "00:00"],
+        "thu": ["16:00", "00:00"],
+        "fri": ["16:00", "00:00"],
+        "sat": ["16:00", "00:00"],
+        "sun": ["12:00"]
+      },
+      "hours_verified": false,
+      "review_features": [
+        "Seattle's longest-running Sunday drag brunch hosted every Sunday (doors 12:00)",
+        "Two-act brunch theater combining drag variety acts and camp mini-musicals",
+        "Located inside the historic Old Rainier Brewery building in SODO",
+        "21+ ticketed show with cocktails, sparkling wine, and brunch fare"
+      ],
+      "instagram": "mountainroom.seattle",
+      "events_url": "https://www.mimosascabaret.com/",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.mimosascabaret.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://www.themountainroomseattle.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.everout.com/seattle/venues/the-mountain-room-bar-at-the-r/e/17800790/",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "seattle-fog-room",
+      "name": "Fog Room",
+      "category": "brunch",
+      "neighborhood": "Downtown",
+      "address": "1610 2nd Ave, Seattle, WA 98101",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "mon": ["16:00", "00:00"],
+        "tue": ["16:00", "00:00"],
+        "wed": ["16:00", "00:00"],
+        "thu": ["16:00", "00:00"],
+        "fri": ["16:00", "00:00"],
+        "sat": ["16:00", "00:00"],
+        "sun": ["16:00", "00:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Weekly Saturday Rooftop Drag Brunch (11:00 to 13:30) with rotating local queens",
+        "16th-floor rooftop lounge and terrace at The Charter Hotel Seattle",
+        "Seasonal themed drag brunch series and Seattle Pride collaborations"
+      ],
+      "instagram": "fogroomseattle",
+      "events_url": "https://www.fogroomseattle.com/seattle-drag-brunch-at-fog-room/",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.fogroomseattle.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://www.fogroomseattle.com/seattle-drag-brunch-at-fog-room/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://visitseattle.org/partners/fog-room/",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    }
+  ],
+  "events": [
+    {
+      "name": "Seattle Pride Parade",
+      "type": "pride",
+      "start": "2026-06-28",
+      "end": "2026-06-28",
+      "source": "https://seattlepride.org/seattle-pride-month"
+    },
+    {
+      "name": "Seattle Pride Parade",
+      "type": "pride",
+      "start": "2027-06-27",
+      "end": "2027-06-27",
+      "source": "https://www.instagram.com/SeattlePride"
+    }
+  ]
+}

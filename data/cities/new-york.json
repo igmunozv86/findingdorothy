@@ -1,1 +1,468 @@
-{"meta":{"slug":"new-york","name":"New York City","country":"USA","region":"North America","gayborhood":"Chelsea / Hell's Kitchen","lat":40.7127281,"lon":-74.0060152,"status":"live","last_updated":"2026-10-06","tz":"America/New_York"},"venues":[{"id":"new-york-the-stonewall-inn","name":"The Stonewall Inn","category":"bar","neighborhood":"West Village","address":"53 Christopher St, New York, NY 10014","lat":40.733835,"lon":-74.002167,"hours":{"mon":["14:00","04:00"],"tue":["14:00","04:00"],"wed":["14:00","04:00"],"thu":["14:00","04:00"],"fri":["14:00","04:00"],"sat":["13:00","04:00"],"sun":["13:00","04:00"]},"hours_verified":true,"review_features":["National Historic Landmark","Nightly drag and variety shows","Site of the 1969 Stonewall riots"],"instagram":null,"sources":[{"tier":3,"url":"http://www.thestonewallinnnyc.com/","retrieved_at":"2026-10-06"},{"tier":0,"url":"https://www.openstreetmap.org/node/368043598","retrieved_at":"2026-10-06"}],"live_counter":null},{"id":"new-york-industry-bar","name":"Industry Bar","category":"club","neighborhood":"Hell's Kitchen","address":"355 W 52nd St, New York, NY","lat":40.764362,"lon":-73.986985,"hours":{"mon":["17:00","04:00"],"tue":["17:00","04:00"],"wed":["17:00","04:00"],"thu":["17:00","04:00"],"fri":["17:00","04:00"],"sat":["17:00","04:00"],"sun":["17:00","04:00"]},"hours_verified":true,"review_features":["Large multi-room nightclub","2-for-1 happy hour 17:00-21:00","Nightly drag revues"],"instagram":null,"sources":[{"tier":3,"url":"http://www.industry-bar.com/","retrieved_at":"2026-10-06"},{"tier":0,"url":"https://www.openstreetmap.org/node/4435477389","retrieved_at":"2026-10-06"}],"live_counter":null},{"id":"new-york-julius","name":"Julius'","category":"bar","neighborhood":"West Village","address":"159 W 10th St, New York, NY","lat":40.73444,"lon":-74.00139,"hours":{"mon":["16:00","02:00"],"tue":["16:00","02:00"],"wed":["16:00","02:00"],"thu":["16:00","02:00"],"fri":["16:00","04:00"],"sat":["12:00","04:00"],"sun":["12:00","02:00"]},"hours_verified":true,"review_features":["Oldest continuously operating gay bar in NYC","Site of the 1966 'Sip-In'","NYC landmark tavern"],"instagram":null,"sources":[{"tier":3,"url":"http://juliusbarny.com/","retrieved_at":"2026-10-06"},{"tier":1,"url":"https://en.wikipedia.org/wiki/Julius_(restaurant)","retrieved_at":"2026-10-06"}],"live_counter":null},{"id":"new-york-the-eagle-nyc","name":"The Eagle NYC","category":"bar","neighborhood":"Chelsea","address":"554 W 28th St, New York, NY 10001","lat":40.7517058,"lon":-74.0042924,"hours":{"mon":["22:00","03:00"],"tue":["22:00","04:00"],"wed":["22:00","04:00"],"thu":["22:00","04:00"],"fri":["22:00","04:00"],"sat":["22:00","04:00"],"sun":["17:00","04:00"]},"hours_verified":true,"review_features":["Leather bar","Rooftop bar","Operating since 1970"],"instagram":null,"sources":[{"tier":3,"url":"https://eagle-ny.com/","retrieved_at":"2026-10-06"},{"tier":0,"url":"https://www.openstreetmap.org/node/4395618692","retrieved_at":"2026-10-06"},{"tier":3,"url":"https://eagle-ny.com/location/","retrieved_at":"2026-10-05"}],"live_counter":null},{"id":"new-york-hardware","name":"Hardware","category":"bar","neighborhood":"Hell's Kitchen","address":"697 10th Ave, New York, NY","lat":40.763228,"lon":-73.993088,"hours":{"mon":["14:00","04:00"],"tue":["14:00","04:00"],"wed":["14:00","04:00"],"thu":["14:00","04:00"],"fri":["14:00","04:00"],"sat":["14:00","04:00"],"sun":["14:00","04:00"]},"hours_verified":true,"review_features":["Drag shows and go-go dancers","Spacious dance floor","Gay owned and operated"],"instagram":null,"sources":[{"tier":3,"url":"https://www.hardware-bar.com/","retrieved_at":"2026-10-06"},{"tier":2,"url":"https://www.mapquest.com/us/new-york/hardware-bar-346307929","retrieved_at":"2026-10-06"}],"live_counter":null},{"id":"new-york-vers","name":"VERS","category":"bar","neighborhood":"Hell's Kitchen","address":"714 9th Ave, New York, NY","lat":40.762544,"lon":-73.989181,"hours":{"sun":["14:00","02:00"],"mon":["17:00","02:00"],"tue":["17:00","02:00"],"wed":["17:00","02:00"],"thu":["17:00","02:00"],"fri":["16:00","04:00"],"sat":["14:00","04:00"]},"hours_verified":true,"review_features":["Craft cocktails and bar snacks","Drag entertainment","Happy hour"],"instagram":null,"sources":[{"tier":3,"url":"https://www.versnyc.com/","retrieved_at":"2026-10-06"},{"tier":0,"url":"https://www.openstreetmap.org/node/10212457222","retrieved_at":"2026-10-06"}],"live_counter":null},{"id":"new-york-east-side-club","name":"East Side Club","category":"sauna","neighborhood":"Midtown East","address":"227 E 56th St, New York, NY","lat":40.75932,"lon":-73.96683,"hours":"24h","hours_verified":true,"review_features":["24-hour men's sauna","Private cabins and lockers","Operating since 1976"],"instagram":null,"sources":[{"tier":3,"url":"http://eastsideclubnyc.com/","retrieved_at":"2026-10-06"},{"tier":0,"url":"https://mapcarta.com/N6821692765","retrieved_at":"2026-10-06"}],"live_counter":null}],"events":[{"name":"NYC Pride March","type":"pride","start":"2026-06-28","end":"2026-06-28","source":"https://nycpride.org/event/the-march/"}]}
+{
+  "meta": {
+    "slug": "new-york",
+    "name": "New York City",
+    "country": "USA",
+    "region": "North America",
+    "gayborhood": "Chelsea / Hell's Kitchen",
+    "lat": 40.7127281,
+    "lon": -74.0060152,
+    "status": "live",
+    "last_updated": "2026-12-01",
+    "tz": "America/New_York"
+  },
+  "venues": [
+    {
+      "id": "new-york-the-stonewall-inn",
+      "name": "The Stonewall Inn",
+      "category": "bar",
+      "neighborhood": "West Village",
+      "address": "53 Christopher St, New York, NY 10014",
+      "lat": 40.733835,
+      "lon": -74.002167,
+      "hours": {
+        "mon": ["14:00", "04:00"],
+        "tue": ["14:00", "04:00"],
+        "wed": ["14:00", "04:00"],
+        "thu": ["14:00", "04:00"],
+        "fri": ["14:00", "04:00"],
+        "sat": ["13:00", "04:00"],
+        "sun": ["13:00", "04:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "National Historic Landmark",
+        "Nightly drag and variety shows",
+        "Site of the 1969 Stonewall riots"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://www.thestonewallinnnyc.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/368043598",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "new-york-industry-bar",
+      "name": "Industry Bar",
+      "category": "club",
+      "neighborhood": "Hell's Kitchen",
+      "address": "355 W 52nd St, New York, NY",
+      "lat": 40.764362,
+      "lon": -73.986985,
+      "hours": {
+        "mon": ["17:00", "04:00"],
+        "tue": ["17:00", "04:00"],
+        "wed": ["17:00", "04:00"],
+        "thu": ["17:00", "04:00"],
+        "fri": ["17:00", "04:00"],
+        "sat": ["17:00", "04:00"],
+        "sun": ["17:00", "04:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Large multi-room nightclub",
+        "2-for-1 happy hour 17:00-21:00",
+        "Nightly drag revues"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://www.industry-bar.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/4435477389",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "new-york-julius",
+      "name": "Julius'",
+      "category": "bar",
+      "neighborhood": "West Village",
+      "address": "159 W 10th St, New York, NY",
+      "lat": 40.73444,
+      "lon": -74.00139,
+      "hours": {
+        "mon": ["16:00", "02:00"],
+        "tue": ["16:00", "02:00"],
+        "wed": ["16:00", "02:00"],
+        "thu": ["16:00", "02:00"],
+        "fri": ["16:00", "04:00"],
+        "sat": ["12:00", "04:00"],
+        "sun": ["12:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Oldest continuously operating gay bar in NYC",
+        "Site of the 1966 'Sip-In'",
+        "NYC landmark tavern"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://juliusbarny.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://en.wikipedia.org/wiki/Julius_(restaurant)",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "new-york-the-eagle-nyc",
+      "name": "The Eagle NYC",
+      "category": "bar",
+      "neighborhood": "Chelsea",
+      "address": "554 W 28th St, New York, NY 10001",
+      "lat": 40.7517058,
+      "lon": -74.0042924,
+      "hours": {
+        "mon": ["22:00", "03:00"],
+        "tue": ["22:00", "04:00"],
+        "wed": ["22:00", "04:00"],
+        "thu": ["22:00", "04:00"],
+        "fri": ["22:00", "04:00"],
+        "sat": ["22:00", "04:00"],
+        "sun": ["17:00", "04:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Leather bar",
+        "Rooftop bar",
+        "Operating since 1970"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://eagle-ny.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/4395618692",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 3,
+          "url": "https://eagle-ny.com/location/",
+          "retrieved_at": "2026-10-05"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "new-york-hardware",
+      "name": "Hardware",
+      "category": "bar",
+      "neighborhood": "Hell's Kitchen",
+      "address": "697 10th Ave, New York, NY",
+      "lat": 40.763228,
+      "lon": -73.993088,
+      "hours": {
+        "mon": ["14:00", "04:00"],
+        "tue": ["14:00", "04:00"],
+        "wed": ["14:00", "04:00"],
+        "thu": ["14:00", "04:00"],
+        "fri": ["14:00", "04:00"],
+        "sat": ["14:00", "04:00"],
+        "sun": ["14:00", "04:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Drag shows and go-go dancers",
+        "Spacious dance floor",
+        "Gay owned and operated"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.hardware-bar.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 2,
+          "url": "https://www.mapquest.com/us/new-york/hardware-bar-346307929",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "new-york-vers",
+      "name": "VERS",
+      "category": "bar",
+      "neighborhood": "Hell's Kitchen",
+      "address": "714 9th Ave, New York, NY",
+      "lat": 40.762544,
+      "lon": -73.989181,
+      "hours": {
+        "sun": ["14:00", "02:00"],
+        "mon": ["17:00", "02:00"],
+        "tue": ["17:00", "02:00"],
+        "wed": ["17:00", "02:00"],
+        "thu": ["17:00", "02:00"],
+        "fri": ["16:00", "04:00"],
+        "sat": ["14:00", "04:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Craft cocktails and bar snacks",
+        "Drag entertainment",
+        "Happy hour"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.versnyc.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/10212457222",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "new-york-east-side-club",
+      "name": "East Side Club",
+      "category": "sauna",
+      "neighborhood": "Midtown East",
+      "address": "227 E 56th St, New York, NY",
+      "lat": 40.75932,
+      "lon": -73.96683,
+      "hours": "24h",
+      "hours_verified": true,
+      "review_features": [
+        "24-hour men's sauna",
+        "Private cabins and lockers",
+        "Operating since 1976"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://eastsideclubnyc.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://mapcarta.com/N6821692765",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "new-york-lips-nyc",
+      "name": "Lips NYC",
+      "category": "brunch",
+      "neighborhood": "Midtown East",
+      "address": "227 E 56th St, New York, NY 10022",
+      "lat": 40.7593327,
+      "lon": -73.9668206,
+      "hours": {
+        "wed": ["19:00", "23:00"],
+        "thu": ["19:00", "23:00"],
+        "fri": ["19:30", "23:30"],
+        "sat": ["11:15", "01:00"],
+        "sun": ["11:15", "23:30"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Saturday and Sunday drag brunch",
+        "Broadway Drag Brunch on Sundays",
+        "Drag queen waitstaff and stage shows",
+        "30-year Midtown drag show palace"
+      ],
+      "instagram": "lipsnyc",
+      "events_url": "https://www.nycdragshow.com/dragbrunch",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.nycdragshow.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://www.nycdragshow.com/info",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/way/265430670",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "new-york-rise-bar",
+      "name": "Rise Bar",
+      "category": "brunch",
+      "neighborhood": "Hell's Kitchen",
+      "address": "859 9th Ave, New York, NY 10019",
+      "lat": 40.7672124,
+      "lon": -73.9864493,
+      "hours": {
+        "mon": ["16:00", "02:00"],
+        "tue": ["16:00", "02:00"],
+        "wed": ["16:00", "02:00"],
+        "thu": ["16:00", "02:00"],
+        "fri": ["15:00", "04:00"],
+        "sat": ["12:15", "04:00"],
+        "sun": ["12:15", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Saturday and Sunday drag brunch at 12:15 and 14:30",
+        "Hell's Kitchen neighborhood gay bar",
+        "Weekly drag shows and karaoke"
+      ],
+      "instagram": "risebarnyc",
+      "events_url": "https://www.risebarnyc.com/drag-brunch",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.risebarnyc.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 1,
+          "url": "https://www.wikidata.org/wiki/Q108966839",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 1,
+          "url": "https://en.wikipedia.org/wiki/Rise_Bar",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/2710195175",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "new-york-la-pulperia",
+      "name": "La Pulpería",
+      "category": "brunch",
+      "neighborhood": "Hell's Kitchen",
+      "address": "338 W 46th St, New York, NY 10036",
+      "lat": 40.7602318,
+      "lon": -73.989477,
+      "hours": {
+        "mon": ["16:00", "23:00"],
+        "tue": ["16:00", "23:00"],
+        "wed": ["11:45", "23:00"],
+        "thu": ["11:45", "23:00"],
+        "fri": ["11:45", "00:00"],
+        "sat": ["12:00", "00:00"],
+        "sun": ["12:00", "23:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Saturday and Sunday drag brunch",
+        "Bottomless mimosas and sangria packages",
+        "Restaurant Row Latin-Mediterranean kitchen"
+      ],
+      "instagram": "pulperiatheaterdistrict",
+      "events_url": "https://pulperianewyork.com/drag-brunch-nyc",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://pulperianewyork.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://pulperianewyork.com/drag-brunch-nyc",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/13281497564",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "new-york-the-dickens",
+      "name": "The Dickens",
+      "category": "brunch",
+      "neighborhood": "Hell's Kitchen",
+      "address": "783 8th Ave, New York, NY 10036",
+      "lat": 40.7609244,
+      "lon": -73.9874859,
+      "hours": {
+        "mon": ["16:00", "02:00"],
+        "tue": ["16:00", "02:00"],
+        "wed": ["12:00", "02:00"],
+        "thu": ["12:00", "02:00"],
+        "fri": ["12:00", "03:00"],
+        "sat": ["12:00", "03:00"],
+        "sun": ["12:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Weekend Bottomless Drag Bingo Brunch",
+        "Seatings at 13:00 and 15:00",
+        "Multi-level LGBTQ+ inclusive cocktail bar"
+      ],
+      "instagram": "thedickensnyc",
+      "events_url": "https://www.thedickensnyc.com/event/drag-brunch/",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.thedickensnyc.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://www.thedickensnyc.com/location/the-dickens-nyc/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/way/265322697",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    }
+  ],
+  "events": [
+    {
+      "name": "NYC Pride March",
+      "type": "pride",
+      "start": "2026-06-28",
+      "end": "2026-06-28",
+      "source": "https://nycpride.org/event/the-march/"
+    }
+  ]
+}

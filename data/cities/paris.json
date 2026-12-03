@@ -1,1 +1,427 @@
-{"meta":{"country":"France","gayborhood":"Le Marais","last_updated":"2026-10-06","lat":48.8566,"lon":2.3522,"name":"Paris","region":"Europe","slug":"paris","status":"live","tz":"Europe/Paris"},"venues":[{"address":"23 rue du Temple, 75004 Paris","category":"bar","hours":{"mon":["18:00","04:00"],"tue":["18:00","04:00"],"wed":["18:00","04:00"],"thu":["18:00","04:00"],"fri":["18:00","05:00"],"sat":["18:00","05:00"],"sun":["18:00","04:00"]},"hours_verified":true,"id":"paris-le-raidd","instagram":null,"lat":48.85889,"lon":2.35351,"name":"Le Raidd","neighborhood":"Le Marais","review_features":["Shower shows from midnight","Happy hour until 22:00","Open daily in Le Marais"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://raiddbar.com/en/index.html"},{"retrieved_at":"2026-10-06","tier":2,"url":"https://queer.paris/lieux"}],"live_counter":null},{"address":"15 rue des Archives, 75004 Paris","category":"bar","hours":{"mon":["17:00","02:00"],"tue":["17:00","02:00"],"wed":["17:00","02:00"],"thu":["17:00","02:00"],"fri":["17:00","02:00"],"sat":["17:00","02:00"],"sun":["17:00","02:00"]},"hours_verified":true,"id":"paris-cox","instagram":null,"lat":48.85826,"lon":2.35488,"name":"Cox","neighborhood":"Le Marais","review_features":["Open since 1995","Famous crowded terrace","Daily happy hour and resident DJs"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://www.cox.fr/"},{"retrieved_at":"2026-10-06","tier":2,"url":"https://parisjetaime.com/restaurant/le-cox-p395"}],"live_counter":null},{"address":"10 rue de la Verrerie, 75004 Paris","category":"bar","hours":{"mon":["17:00","02:00"],"tue":["17:00","02:00"],"wed":["17:00","02:00"],"thu":["17:00","02:00"],"fri":["17:00","02:00"],"sat":["17:00","02:00"],"sun":["17:00","02:00"]},"hours_verified":true,"id":"paris-quetzal","instagram":null,"lat":48.85723,"lon":2.35511,"name":"Quetzal","neighborhood":"Le Marais","review_features":["Gay bar in Le Marais since the late 1980s","Terrace and cocktails","Happy hour until midnight"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://www.facebook.com/quetzalbarparis"},{"retrieved_at":"2026-10-06","tier":2,"url":"https://www.misterbandb.com/fr/guide-gay/france/paris/50-bars-et-clubs/10201-quetzal-bar"}],"live_counter":null},{"address":"35 rue Sainte-Croix de la Bretonnerie, 75004 Paris","category":"bar","hours":{"mon":["18:00","03:00"],"tue":["18:00","03:00"],"wed":["18:00","03:00"],"thu":["18:00","03:00"],"fri":["18:00","04:00"],"sat":["18:00","04:00"],"sun":["18:00","03:00"]},"hours_verified":true,"id":"paris-freedj","instagram":null,"lat":48.85857,"lon":2.35489,"name":"Freedj","neighborhood":"Le Marais","review_features":["Bar upstairs, club dance floor below","DJ sets and parties","Active in 2026"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://freedj.fr/actualites/"},{"retrieved_at":"2026-10-06","tier":2,"url":"https://www.snegandco.fr/le-freedj/"}],"live_counter":null},{"address":"10 rue Saint-Marc, 75002 Paris","category":"sauna","hours":{"mon":["11:30","21:00"],"tue":["11:30","21:00"],"wed":["11:30","21:00"],"thu":["11:30","21:00"],"fri":["11:30","21:00"],"sat":["11:30","21:00"],"sun":["11:30","21:00"]},"hours_verified":true,"id":"paris-euro-mens-club","instagram":null,"lat":48.87042,"lon":2.34138,"name":"Euro Men's Club","neighborhood":"Paris 2e","review_features":["Roman-antiquity themed sauna","Sauna, hammam, jacuzzi, bar","Three floors"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://e-m-c.fr/"},{"retrieved_at":"2026-10-06","tier":2,"url":"https://www.misterbandb.com/fr/guide-gay/france/paris/58-saunas-et-cruising/13890-euro-men-s-club"}],"live_counter":null},{"address":"62 boulevard de Sébastopol, 75003 Paris","category":"sauna","hours":{"fri":["12:00","06:00"],"mon":["12:00","02:00"],"sat":["12:00","06:00"],"sun":["12:00","02:00"],"thu":["12:00","02:00"],"tue":["12:00","02:00"],"wed":["12:00","02:00"]},"hours_verified":true,"id":"paris-sun-city","instagram":null,"lat":48.86378,"lon":2.35139,"name":"Sun City","neighborhood":"Le Marais","review_features":["3000 m² on 3 floors","Pool, sauna, steam, cruising area","Cinema and bar"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://www.suncity-paris.fr/welcome-suncity-sauna-gay-paris/"},{"retrieved_at":"2026-10-06","tier":2,"url":"https://www.parislgbt.com/explore/"}],"live_counter":null},{"address":"12 rue Simon Lefranc, 75004 Paris","category":"cruise","hours":{"fri":["15:00","07:00"],"mon":["15:00","05:00"],"sat":["14:00","07:00"],"sun":["14:00","05:00"],"thu":["15:00","05:00"],"tue":["15:00","05:00"],"wed":["15:00","05:00"]},"hours_verified":true,"id":"paris-krash","instagram":null,"lat":48.8603,"lon":2.35352,"name":"Krash Bar","neighborhood":"Le Marais","review_features":["Cruising bar","Free entry with required drink","18+ only"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://www.krashbar.com/sex-club-paris/infos-pratiques/"},{"retrieved_at":"2026-10-06","tier":2,"url":"https://queer.paris/lieux"}],"live_counter":null},{"address":"9 rue du Pélican, 75001 Paris","category":"cruise","hours":{"mon":["18:00","04:00"],"tue":["18:00","04:00"],"wed":["18:00","04:00"],"thu":["18:00","04:00"],"fri":["18:00","04:00"],"sat":["18:00","04:00"],"sun":["18:00","04:00"]},"hours_verified":true,"id":"paris-redzone","instagram":null,"lat":48.86261,"lon":2.33966,"name":"Redzone","neighborhood":"Palais Royal","review_features":["Cruising bar on two levels","Underwear or naturist dress code","Near Palais Royal"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://redzone-bar.com/"},{"retrieved_at":"2026-10-06","tier":2,"url":"https://www.parislgbt.com/listing/redzone/"}],"live_counter":null}],"events":[{"name":"Marche des Fiertés LGBTQIA+ de Paris Île-de-France","type":"pride","start":"2026-10-03","end":"2026-10-03","source":"https://www.inter-lgbt.org/save-the-date-samedi-27-juin-2026-marche-des-fiertes-lgbtqia-de-paris-ile-de-france/"}]}
+{
+  "meta": {
+    "slug": "paris",
+    "name": "Paris",
+    "country": "France",
+    "region": "Europe",
+    "gayborhood": "Le Marais",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "status": "live",
+    "last_updated": "2026-12-01",
+    "tz": "Europe/Paris"
+  },
+  "venues": [
+    {
+      "id": "paris-lou-diprey",
+      "name": "Lou Diprey",
+      "category": "brunch",
+      "neighborhood": "Paris 10e",
+      "address": "77 rue du Faubourg du Temple, 75010 Paris",
+      "lat": 48.87019,
+      "lon": 2.37142,
+      "hours": {
+        "wed": ["19:30", "00:00"],
+        "thu": ["19:30", "03:00"],
+        "fri": ["19:30", "03:00"],
+        "sat": ["19:30", "00:00"],
+        "sun": ["11:00", "17:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Weekly Sunday Brunch & Queen drag brunch (11:00–17:00)",
+        "All-you-can-eat gourmet buffet with drinks included",
+        "Pop-modern cabaret with drag shows and live music",
+        "Evening dinner shows Wednesday through Saturday"
+      ],
+      "instagram": "lou.diprey",
+      "events_url": "https://www.loudiprey.com/brunch",
+      "live_counter": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.loudiprey.com/brunch",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://www.loudiprey.com/connect",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 2,
+          "url": "https://queer.paris/en/venues/lou-diprey",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/1288240974",
+          "retrieved_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "paris-titi-palacio",
+      "name": "Titi Palacio",
+      "category": "brunch",
+      "neighborhood": "Le Marais",
+      "address": "17 boulevard Morland, 75004 Paris",
+      "lat": 48.84996,
+      "lon": 2.3632,
+      "hours": {
+        "mon": ["07:00", "23:30"],
+        "tue": ["07:00", "23:30"],
+        "wed": ["07:00", "23:30"],
+        "thu": ["07:00", "01:00"],
+        "fri": ["07:00", "01:00"],
+        "sat": ["07:00", "01:00"],
+        "sun": ["07:00", "23:30"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Bi-weekly Gigi's Titi Drag Brunch with live drag shows",
+        "Weekend all-you-can-eat brunch buffet (12:00–15:00)",
+        "500 m² urban-jungle bar and restaurant near Le Marais",
+        "Hosts regular queer parties and Drag Race viewing nights"
+      ],
+      "instagram": "titi.palacio",
+      "events_url": "https://titipalacio.com/evenements/",
+      "live_counter": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://titipalacio.com/o/brunch/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://titipalacio.com/en/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 2,
+          "url": "https://www.parislgbt.com/listing/titi-palacio/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/way/1061393200",
+          "retrieved_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "paris-le-raidd",
+      "name": "Le Raidd",
+      "category": "bar",
+      "neighborhood": "Le Marais",
+      "address": "23 rue du Temple, 75004 Paris",
+      "lat": 48.85889,
+      "lon": 2.35351,
+      "hours": {
+        "mon": ["18:00", "04:00"],
+        "tue": ["18:00", "04:00"],
+        "wed": ["18:00", "04:00"],
+        "thu": ["18:00", "04:00"],
+        "fri": ["18:00", "05:00"],
+        "sat": ["18:00", "05:00"],
+        "sun": ["18:00", "04:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Shower shows from midnight",
+        "Happy hour until 22:00",
+        "Open daily in Le Marais"
+      ],
+      "instagram": null,
+      "live_counter": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://raiddbar.com/en/index.html",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 2,
+          "url": "https://queer.paris/lieux",
+          "retrieved_at": "2026-10-06"
+        }
+      ]
+    },
+    {
+      "id": "paris-cox",
+      "name": "Cox",
+      "category": "bar",
+      "neighborhood": "Le Marais",
+      "address": "15 rue des Archives, 75004 Paris",
+      "lat": 48.85826,
+      "lon": 2.35488,
+      "hours": {
+        "mon": ["17:00", "02:00"],
+        "tue": ["17:00", "02:00"],
+        "wed": ["17:00", "02:00"],
+        "thu": ["17:00", "02:00"],
+        "fri": ["17:00", "02:00"],
+        "sat": ["17:00", "02:00"],
+        "sun": ["17:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Open since 1995",
+        "Famous crowded terrace",
+        "Daily happy hour and resident DJs"
+      ],
+      "instagram": null,
+      "live_counter": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://www.cox.fr/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 2,
+          "url": "https://parisjetaime.com/restaurant/le-cox-p395",
+          "retrieved_at": "2026-10-06"
+        }
+      ]
+    },
+    {
+      "id": "paris-quetzal",
+      "name": "Quetzal",
+      "category": "bar",
+      "neighborhood": "Le Marais",
+      "address": "10 rue de la Verrerie, 75004 Paris",
+      "lat": 48.85723,
+      "lon": 2.35511,
+      "hours": {
+        "mon": ["17:00", "02:00"],
+        "tue": ["17:00", "02:00"],
+        "wed": ["17:00", "02:00"],
+        "thu": ["17:00", "02:00"],
+        "fri": ["17:00", "02:00"],
+        "sat": ["17:00", "02:00"],
+        "sun": ["17:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Gay bar in Le Marais since the late 1980s",
+        "Terrace and cocktails",
+        "Happy hour until midnight"
+      ],
+      "instagram": null,
+      "live_counter": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.facebook.com/quetzalbarparis",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 2,
+          "url": "https://www.misterbandb.com/fr/guide-gay/france/paris/50-bars-et-clubs/10201-quetzal-bar",
+          "retrieved_at": "2026-10-06"
+        }
+      ]
+    },
+    {
+      "id": "paris-freedj",
+      "name": "Freedj",
+      "category": "bar",
+      "neighborhood": "Le Marais",
+      "address": "35 rue Sainte-Croix de la Bretonnerie, 75004 Paris",
+      "lat": 48.85857,
+      "lon": 2.35489,
+      "hours": {
+        "mon": ["18:00", "03:00"],
+        "tue": ["18:00", "03:00"],
+        "wed": ["18:00", "03:00"],
+        "thu": ["18:00", "03:00"],
+        "fri": ["18:00", "04:00"],
+        "sat": ["18:00", "04:00"],
+        "sun": ["18:00", "03:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Bar upstairs, club dance floor below",
+        "DJ sets and parties",
+        "Active in 2026"
+      ],
+      "instagram": null,
+      "live_counter": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://freedj.fr/actualites/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 2,
+          "url": "https://www.snegandco.fr/le-freedj/",
+          "retrieved_at": "2026-10-06"
+        }
+      ]
+    },
+    {
+      "id": "paris-euro-mens-club",
+      "name": "Euro Men's Club",
+      "category": "sauna",
+      "neighborhood": "Paris 2e",
+      "address": "10 rue Saint-Marc, 75002 Paris",
+      "lat": 48.87042,
+      "lon": 2.34138,
+      "hours": {
+        "mon": ["11:30", "21:00"],
+        "tue": ["11:30", "21:00"],
+        "wed": ["11:30", "21:00"],
+        "thu": ["11:30", "21:00"],
+        "fri": ["11:30", "21:00"],
+        "sat": ["11:30", "21:00"],
+        "sun": ["11:30", "21:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Roman-antiquity themed sauna",
+        "Sauna, hammam, jacuzzi, bar",
+        "Three floors"
+      ],
+      "instagram": null,
+      "live_counter": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://e-m-c.fr/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 2,
+          "url": "https://www.misterbandb.com/fr/guide-gay/france/paris/58-saunas-et-cruising/13890-euro-men-s-club",
+          "retrieved_at": "2026-10-06"
+        }
+      ]
+    },
+    {
+      "id": "paris-sun-city",
+      "name": "Sun City",
+      "category": "sauna",
+      "neighborhood": "Le Marais",
+      "address": "62 boulevard de Sébastopol, 75003 Paris",
+      "lat": 48.86378,
+      "lon": 2.35139,
+      "hours": {
+        "mon": ["12:00", "02:00"],
+        "tue": ["12:00", "02:00"],
+        "wed": ["12:00", "02:00"],
+        "thu": ["12:00", "02:00"],
+        "fri": ["12:00", "06:00"],
+        "sat": ["12:00", "06:00"],
+        "sun": ["12:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "3000 m² on 3 floors",
+        "Pool, sauna, steam, cruising area",
+        "Cinema and bar"
+      ],
+      "instagram": null,
+      "live_counter": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.suncity-paris.fr/welcome-suncity-sauna-gay-paris/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 2,
+          "url": "https://www.parislgbt.com/explore/",
+          "retrieved_at": "2026-10-06"
+        }
+      ]
+    },
+    {
+      "id": "paris-krash",
+      "name": "Krash Bar",
+      "category": "cruise",
+      "neighborhood": "Le Marais",
+      "address": "12 rue Simon Lefranc, 75004 Paris",
+      "lat": 48.8603,
+      "lon": 2.35352,
+      "hours": {
+        "mon": ["15:00", "05:00"],
+        "tue": ["15:00", "05:00"],
+        "wed": ["15:00", "05:00"],
+        "thu": ["15:00", "05:00"],
+        "fri": ["15:00", "07:00"],
+        "sat": ["14:00", "07:00"],
+        "sun": ["14:00", "05:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Cruising bar",
+        "Free entry with required drink",
+        "18+ only"
+      ],
+      "instagram": null,
+      "live_counter": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.krashbar.com/sex-club-paris/infos-pratiques/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 2,
+          "url": "https://queer.paris/lieux",
+          "retrieved_at": "2026-10-06"
+        }
+      ]
+    },
+    {
+      "id": "paris-redzone",
+      "name": "Redzone",
+      "category": "cruise",
+      "neighborhood": "Palais Royal",
+      "address": "9 rue du Pélican, 75001 Paris",
+      "lat": 48.86261,
+      "lon": 2.33966,
+      "hours": {
+        "mon": ["18:00", "04:00"],
+        "tue": ["18:00", "04:00"],
+        "wed": ["18:00", "04:00"],
+        "thu": ["18:00", "04:00"],
+        "fri": ["18:00", "04:00"],
+        "sat": ["18:00", "04:00"],
+        "sun": ["18:00", "04:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Cruising bar on two levels",
+        "Underwear or naturist dress code",
+        "Near Palais Royal"
+      ],
+      "instagram": null,
+      "live_counter": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://redzone-bar.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 2,
+          "url": "https://www.parislgbt.com/listing/redzone/",
+          "retrieved_at": "2026-10-06"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Marche des Fiertés LGBTQIA+ de Paris Île-de-France",
+      "type": "pride",
+      "start": "2026-10-03",
+      "end": "2026-10-03",
+      "source": "https://www.inter-lgbt.org/save-the-date-samedi-27-juin-2026-marche-des-fiertes-lgbtqia-de-paris-ile-de-france/"
+    }
+  ]
+}

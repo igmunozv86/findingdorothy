@@ -1,394 +1,271 @@
 {
   "meta": {
+    "slug": "san-francisco",
+    "name": "San Francisco",
     "country": "USA",
+    "region": "North America",
     "gayborhood": "The Castro",
-    "last_updated": "2026-10-06",
     "lat": 37.7749,
     "lon": -122.4194,
-    "name": "San Francisco",
-    "region": "North America",
-    "slug": "san-francisco",
     "status": "live",
+    "last_updated": "2026-12-01",
     "tz": "America/Los_Angeles"
   },
   "venues": [
     {
-      "address": "401 Castro St, San Francisco, CA 94114",
-      "category": "bar",
-      "hours": {
-        "sun": [
-          "11:00",
-          "02:00"
-        ],
-        "mon": [
-          "12:00",
-          "02:00"
-        ],
-        "tue": [
-          "12:00",
-          "02:00"
-        ],
-        "wed": [
-          "12:00",
-          "02:00"
-        ],
-        "thu": [
-          "11:00",
-          "02:00"
-        ],
-        "fri": [
-          "11:00",
-          "02:00"
-        ],
-        "sat": [
-          "11:00",
-          "02:00"
-        ]
-      },
-      "hours_verified": true,
       "id": "san-francisco-twin-peaks-tavern",
-      "instagram": null,
+      "name": "Twin Peaks Tavern",
+      "category": "bar",
+      "neighborhood": "The Castro",
+      "address": "401 Castro St, San Francisco, CA 94114",
       "lat": 37.763076,
       "lon": -122.434955,
-      "name": "Twin Peaks Tavern",
-      "neighborhood": "The Castro",
+      "hours": {
+        "sun": ["11:00", "02:00"],
+        "mon": ["12:00", "02:00"],
+        "tue": ["12:00", "02:00"],
+        "wed": ["12:00", "02:00"],
+        "thu": ["11:00", "02:00"],
+        "fri": ["11:00", "02:00"],
+        "sat": ["11:00", "02:00"]
+      },
+      "hours_verified": true,
       "review_features": [
         "Historic gay bar operating since 1935",
         "San Francisco Designated Landmark",
         "Famous full-length corner windows"
       ],
+      "instagram": null,
       "sources": [
         {
-          "retrieved_at": "2026-10-06",
           "tier": 1,
-          "url": "https://en.wikipedia.org/wiki/Twin_Peaks_Tavern"
+          "url": "https://en.wikipedia.org/wiki/Twin_Peaks_Tavern",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-06",
           "tier": 0,
-          "url": "https://aroundus.com/p/5508192-twin-peaks-tavern"
+          "url": "https://aroundus.com/p/5508192-twin-peaks-tavern",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-05",
           "tier": 3,
-          "url": "https://www.twinpeakstavern.com/"
+          "url": "https://www.twinpeakstavern.com/",
+          "retrieved_at": "2026-10-05"
         },
         {
-          "retrieved_at": "2026-10-05",
           "tier": 0,
-          "url": "https://www.chamberofcommerce.com/business-directory/california/san-francisco/gay-bar/2000303803-twin-peaks-tavern"
+          "url": "https://www.chamberofcommerce.com/business-directory/california/san-francisco/gay-bar/2000303803-twin-peaks-tavern",
+          "retrieved_at": "2026-10-05"
         }
       ],
       "live_counter": null
     },
     {
-      "address": "4149 18th St, San Francisco, CA 94114",
-      "category": "bar",
-      "hours": {
-        "sun": [
-          "12:00",
-          "02:00"
-        ],
-        "mon": [
-          "14:00",
-          "02:00"
-        ],
-        "tue": [
-          "14:00",
-          "02:00"
-        ],
-        "wed": [
-          "14:00",
-          "02:00"
-        ],
-        "thu": [
-          "14:00",
-          "02:00"
-        ],
-        "fri": [
-          "14:00",
-          "02:00"
-        ],
-        "sat": [
-          "12:00",
-          "02:00"
-        ]
-      },
-      "hours_verified": true,
       "id": "san-francisco-the-edge",
-      "instagram": null,
+      "name": "The Edge",
+      "category": "bar",
+      "neighborhood": "The Castro",
+      "address": "4149 18th St, San Francisco, CA 94114",
       "lat": null,
       "lon": null,
-      "name": "The Edge",
-      "neighborhood": "The Castro",
+      "hours": {
+        "sun": ["12:00", "02:00"],
+        "mon": ["14:00", "02:00"],
+        "tue": ["14:00", "02:00"],
+        "wed": ["14:00", "02:00"],
+        "thu": ["14:00", "02:00"],
+        "fri": ["14:00", "02:00"],
+        "sat": ["12:00", "02:00"]
+      },
+      "hours_verified": true,
       "review_features": [
         "Castro neighborhood bar for 35+ years",
         "Pool table and jukebox"
       ],
+      "instagram": null,
       "sources": [
         {
-          "retrieved_at": "2026-10-06",
           "tier": 3,
-          "url": "http://edgesf.com/"
+          "url": "http://edgesf.com/",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-06",
           "tier": 0,
-          "url": "https://www.gaypinkspots.com/listing/the-edge-4a43bd8a9f167.html"
+          "url": "https://www.gaypinkspots.com/listing/the-edge-4a43bd8a9f167.html",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-05",
           "tier": 0,
-          "url": "https://www.top-rated.online/cities/San+Francisco/place/p/2333241/The+Edge"
+          "url": "https://www.top-rated.online/cities/San+Francisco/place/p/2333241/The+Edge",
+          "retrieved_at": "2026-10-05"
         }
       ],
       "live_counter": null
     },
     {
-      "address": "2247 Market St, San Francisco, CA 94114",
-      "category": "bar",
-      "hours": {
-        "mon": [
-          "12:00",
-          "00:00"
-        ],
-        "tue": [
-          "12:00",
-          "00:00"
-        ],
-        "wed": [
-          "12:00",
-          "00:00"
-        ],
-        "thu": [
-          "12:00",
-          "02:00"
-        ],
-        "fri": [
-          "12:00",
-          "02:00"
-        ],
-        "sat": [
-          "10:00",
-          "02:00"
-        ],
-        "sun": [
-          "10:00",
-          "00:00"
-        ]
-      },
-      "hours_verified": true,
       "id": "san-francisco-hi-tops",
-      "instagram": null,
+      "name": "Hi Tops",
+      "category": "bar",
+      "neighborhood": "The Castro",
+      "address": "2247 Market St, San Francisco, CA 94114",
       "lat": null,
       "lon": null,
-      "name": "Hi Tops",
-      "neighborhood": "The Castro",
+      "hours": {
+        "mon": ["12:00", "00:00"],
+        "tue": ["12:00", "00:00"],
+        "wed": ["12:00", "00:00"],
+        "thu": ["12:00", "02:00"],
+        "fri": ["12:00", "02:00"],
+        "sat": ["10:00", "02:00"],
+        "sun": ["10:00", "00:00"]
+      },
+      "hours_verified": true,
       "review_features": [
         "Gay sports bar on Market Street",
         "Big screens showing live sports"
       ],
+      "instagram": null,
       "sources": [
         {
-          "retrieved_at": "2026-10-06",
           "tier": 3,
-          "url": "https://www.hitopsbar.com/"
+          "url": "https://www.hitopsbar.com/",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-06",
           "tier": 0,
-          "url": "https://www.gaypinkspots.com/listing/hi-tops-527abdd593967.html"
+          "url": "https://www.gaypinkspots.com/listing/hi-tops-527abdd593967.html",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-05",
           "tier": 3,
-          "url": "https://hitopsbar.com/san-francisco/"
+          "url": "https://hitopsbar.com/san-francisco/",
+          "retrieved_at": "2026-10-05"
         }
       ],
       "live_counter": null
     },
     {
-      "address": "4121 18th St, San Francisco, CA 94114",
-      "category": "bar",
-      "hours": {
-        "mon": [
-          "17:00",
-          "02:00"
-        ],
-        "tue": [
-          "17:00",
-          "02:00"
-        ],
-        "wed": [
-          "17:00",
-          "02:00"
-        ],
-        "thu": [
-          "17:00",
-          "02:00"
-        ],
-        "fri": [
-          "16:00",
-          "02:00"
-        ],
-        "sat": [
-          "16:00",
-          "02:00"
-        ],
-        "sun": [
-          "16:00",
-          "02:00"
-        ]
-      },
-      "hours_verified": true,
       "id": "san-francisco-badlands",
-      "instagram": null,
+      "name": "Badlands",
+      "category": "bar",
+      "neighborhood": "The Castro",
+      "address": "4121 18th St, San Francisco, CA 94114",
       "lat": 37.76074,
       "lon": -122.435477,
-      "name": "Badlands",
-      "neighborhood": "The Castro",
+      "hours": {
+        "mon": ["17:00", "02:00"],
+        "tue": ["17:00", "02:00"],
+        "wed": ["17:00", "02:00"],
+        "thu": ["17:00", "02:00"],
+        "fri": ["16:00", "02:00"],
+        "sat": ["16:00", "02:00"],
+        "sun": ["16:00", "02:00"]
+      },
+      "hours_verified": true,
       "review_features": [
         "Dancing bar in the Castro",
         "Opened 1975, reopened 2023"
       ],
+      "instagram": null,
       "sources": [
         {
-          "retrieved_at": "2026-10-06",
           "tier": 1,
-          "url": "https://en.wikipedia.org/wiki/Badlands_(San_Francisco)"
+          "url": "https://en.wikipedia.org/wiki/Badlands_(San_Francisco)",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-06",
           "tier": 0,
-          "url": "https://www.gaypinkspots.com/listing/badlands.html"
+          "url": "https://www.gaypinkspots.com/listing/badlands.html",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-05",
           "tier": 3,
-          "url": "https://www.instagram.com/badlandscastro/"
+          "url": "https://www.instagram.com/badlandscastro/",
+          "retrieved_at": "2026-10-05"
         },
         {
-          "retrieved_at": "2026-10-05",
           "tier": 0,
-          "url": "https://www.bars10.com/US/San-Francisco/158245524202434/Badlands-San-Francisco"
+          "url": "https://www.bars10.com/US/San-Francisco/158245524202434/Badlands-San-Francisco",
+          "retrieved_at": "2026-10-05"
         }
       ],
       "live_counter": null
     },
     {
-      "address": "3600 16th St, San Francisco, CA 94114",
-      "category": "bar",
-      "hours": {
-        "sun": [
-          "13:00",
-          "00:00"
-        ],
-        "mon": [
-          "15:30",
-          "02:00"
-        ],
-        "tue": [
-          "15:30",
-          "00:00"
-        ],
-        "wed": [
-          "15:30",
-          "00:00"
-        ],
-        "thu": [
-          "15:30",
-          "02:00"
-        ],
-        "fri": [
-          "15:30",
-          "02:00"
-        ],
-        "sat": [
-          "12:00",
-          "02:00"
-        ]
-      },
-      "hours_verified": true,
       "id": "san-francisco-lookout",
-      "instagram": null,
+      "name": "Lookout",
+      "category": "bar",
+      "neighborhood": "The Castro",
+      "address": "3600 16th St, San Francisco, CA 94114",
       "lat": null,
       "lon": null,
-      "name": "Lookout",
-      "neighborhood": "The Castro",
+      "hours": {
+        "sun": ["13:00", "00:00"],
+        "mon": ["15:30", "02:00"],
+        "tue": ["15:30", "00:00"],
+        "wed": ["15:30", "00:00"],
+        "thu": ["15:30", "02:00"],
+        "fri": ["15:30", "02:00"],
+        "sat": ["12:00", "02:00"]
+      },
+      "hours_verified": true,
       "review_features": [
         "Gay bar in the Castro",
         "At 16th Street and Market"
       ],
+      "instagram": null,
       "sources": [
         {
-          "retrieved_at": "2026-10-06",
           "tier": 3,
-          "url": "http://www.lookoutsf.com/"
+          "url": "http://www.lookoutsf.com/",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-06",
           "tier": 0,
-          "url": "https://www.gaypinkspots.com/listing/lookout-4a43bd8ab58bc.html"
+          "url": "https://www.gaypinkspots.com/listing/lookout-4a43bd8ab58bc.html",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-05",
           "tier": 0,
-          "url": "https://www.restaurantji.com/ca/san-francisco/lookout-/"
+          "url": "https://www.restaurantji.com/ca/san-francisco/lookout-/",
+          "retrieved_at": "2026-10-05"
         }
       ],
       "live_counter": null
     },
     {
-      "address": "398 12th St, San Francisco, CA 94103",
-      "category": "cruise",
-      "hours": {
-        "fri": [
-          "14:00",
-          "02:00"
-        ],
-        "mon": [
-          "18:00",
-          "00:00"
-        ],
-        "sat": [
-          "14:00",
-          "02:00"
-        ],
-        "sun": [
-          "13:00",
-          "00:00"
-        ],
-        "thu": [
-          "18:00",
-          "00:00"
-        ],
-        "wed": [
-          "18:00",
-          "00:00"
-        ]
-      },
-      "hours_verified": true,
       "id": "san-francisco-sf-eagle",
-      "instagram": null,
+      "name": "SF Eagle",
+      "category": "cruise",
+      "neighborhood": "SoMa",
+      "address": "398 12th St, San Francisco, CA 94103",
       "lat": 37.77,
       "lon": -122.4134,
-      "name": "SF Eagle",
-      "neighborhood": "SoMa",
+      "hours": {
+        "mon": ["18:00", "00:00"],
+        "wed": ["18:00", "00:00"],
+        "thu": ["18:00", "00:00"],
+        "fri": ["14:00", "02:00"],
+        "sat": ["14:00", "02:00"],
+        "sun": ["13:00", "00:00"]
+      },
+      "hours_verified": true,
       "review_features": [
         "Leather/Levi/fetish bar",
         "San Francisco Landmark No. 295",
         "Established 1981"
       ],
+      "instagram": null,
       "sources": [
         {
-          "retrieved_at": "2026-10-06",
           "tier": 3,
-          "url": "http://sf-eagle.com/the-bar/"
+          "url": "http://sf-eagle.com/the-bar/",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-06",
           "tier": 1,
-          "url": "https://en.wikipedia.org/wiki/San_Francisco_Eagle"
+          "url": "https://en.wikipedia.org/wiki/San_Francisco_Eagle",
+          "retrieved_at": "2026-10-06"
         }
       ],
       "live_counter": null
@@ -423,6 +300,181 @@
         }
       ],
       "events_url": "https://www.steamworksbaths.com/berkeley-events",
+      "live_counter": null
+    },
+    {
+      "id": "san-francisco-beaux",
+      "name": "Beaux",
+      "category": "brunch",
+      "neighborhood": "The Castro",
+      "address": "2344 Market St, San Francisco, CA 94114",
+      "lat": 37.7636268,
+      "lon": -122.434306,
+      "hours": {
+        "mon": ["15:00", "02:00"],
+        "tue": ["15:00", "02:00"],
+        "wed": ["15:00", "02:00"],
+        "thu": ["15:00", "02:00"],
+        "fri": ["15:00", "02:00"],
+        "sat": ["12:00", "02:00"],
+        "sun": ["12:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Weekly Saturday and Sunday drag brunches at 12:30pm and 2:30pm",
+        "Rotating Bay Area drag casts and first-Saturday Lady Camden shows",
+        "Taqueria-style brunch from Taco Boys with mimosas and bottle specials",
+        "Castro cocktail lounge by day and dance club at night"
+      ],
+      "instagram": "beauxnightclub",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://beauxsf.com/contact",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://beauxsf.com/drag-brunch",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/way/266132793",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.sfgayhistory.com/neighborhoods/castro/castro-gay-bars/84-2/",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "events_url": "https://beauxsf.com/drag-brunch",
+      "live_counter": null
+    },
+    {
+      "id": "san-francisco-620-jones",
+      "name": "620 Jones",
+      "category": "brunch",
+      "neighborhood": "Union Square",
+      "address": "620 Jones St, San Francisco, CA 94102",
+      "lat": 37.7870952,
+      "lon": -122.4128807,
+      "hours": {
+        "tue": ["09:00", "22:00"],
+        "wed": ["09:00", "22:00"],
+        "thu": ["09:00", "22:00"],
+        "fri": ["09:00", "00:00"],
+        "sat": ["11:00", "00:00"],
+        "sun": ["11:00", "15:30"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Weekly Sundays Are a Drag brunch party from 11:00am to 3:30pm",
+        "Heated open-air garden patio near Union Square",
+        "Rotating local drag performers, DJs, and full brunch menu"
+      ],
+      "instagram": "620jones",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://620-jones.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/1626468365",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "san-francisco-starbelly",
+      "name": "Starbelly",
+      "category": "brunch",
+      "neighborhood": "The Castro",
+      "address": "3583 16th St, San Francisco, CA 94114",
+      "lat": 37.7641395,
+      "lon": -122.4325631,
+      "hours": {
+        "mon": ["11:30", "21:00"],
+        "tue": ["11:30", "21:00"],
+        "wed": ["11:30", "21:00"],
+        "thu": ["11:30", "21:00"],
+        "fri": ["11:30", "22:00"],
+        "sat": ["10:00", "22:00"],
+        "sun": ["10:00", "21:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Monthly Saturday Bacon & Leggs drag brunch hosted by Bobby Friday",
+        "Two drag brunch seatings at 11:00am and 1:30pm",
+        "Castro neighborhood restaurant with California comfort food and patio"
+      ],
+      "instagram": "starbellysf",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.starbellysf.com/location/starbellysf/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://www.starbellysf.com/monthly-drag-brunch/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/2330907328",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "events_url": "https://www.starbellysf.com/monthly-drag-brunch/",
+      "live_counter": null
+    },
+    {
+      "id": "san-francisco-the-detour",
+      "name": "The Detour",
+      "category": "brunch",
+      "neighborhood": "The Castro",
+      "address": "2200 Market St, Suite A, San Francisco, CA 94114",
+      "lat": 37.7658057,
+      "lon": -122.4314466,
+      "hours": {
+        "mon": ["17:00", "23:30"],
+        "tue": ["17:00", "23:30"],
+        "wed": ["17:00", "23:30"],
+        "thu": ["17:00", "23:30"],
+        "fri": ["17:00", "01:00"],
+        "sat": ["14:00", "01:00"],
+        "sun": ["13:00", "00:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Monthly Sunday Funday Drag Brunch with ticketed seating",
+        "Queer arcade bar and restaurant on Market Street",
+        "Weekly Drag Bingo and Drag Race viewing parties"
+      ],
+      "instagram": "thedetoursf",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.detoursf.com/location/the-detour/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://www.detoursf.com/store/event/sunday-funday-drag-brunch-14/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/6698412416",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "events_url": "https://www.detoursf.com/happenings/",
       "live_counter": null
     }
   ],

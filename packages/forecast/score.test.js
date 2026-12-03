@@ -23,6 +23,16 @@ test('bar weekend prior is Beta(6.6, 3.4), a starting assumption', () => {
   assert.ok(Math.abs(cellMean(cell) - 0.66) < 1e-9);
 });
 
+test('brunch starting priors are Beta(7.2, 2.8) weekend and Beta(2.5, 7.5) weeknight', () => {
+  const cells = startingCells();
+  assert.equal(cells['category:brunch:weekend'].alpha, 7.2);
+  assert.equal(cells['category:brunch:weekend'].beta, 2.8);
+  assert.equal(cells['category:brunch:weekend'].assumption, true);
+  assert.equal(cells['category:brunch:weeknight'].alpha, 2.5);
+  assert.equal(cells['category:brunch:weeknight'].beta, 7.5);
+  assert.equal(cells['category:brunch:weeknight'].assumption, true);
+});
+
 test('a busy observation raises the mean and a quiet one lowers it', () => {
   const start = betaFromMean(0.66);
   const busy = observeCell(start, true, '2026-10-06T00:00:00Z');

@@ -8,10 +8,59 @@
     "lat": 35.68944444444445,
     "lon": 139.69166666666666,
     "status": "live",
-    "last_updated": "2026-10-08",
+    "last_updated": "2026-12-01",
     "tz": "Asia/Tokyo"
   },
   "venues": [
+    {
+      "id": "tokyo-tencups",
+      "name": "TENCUPS",
+      "category": "brunch",
+      "neighborhood": "Shibuya",
+      "address": "Tokyu Stay Shibuya Shin-Minamiguchi 1F, 3-26-21 Shibuya, Shibuya-ku, Tokyo",
+      "lat": 35.6544501,
+      "lon": 139.7053356,
+      "hours": {
+        "mon": ["08:00", "18:00"],
+        "tue": ["08:00", "18:00"],
+        "wed": ["08:00", "23:00"],
+        "thu": ["08:00", "23:00"],
+        "fri": ["08:00", "03:00"],
+        "sat": ["08:00", "03:00"],
+        "sun": ["08:00", "23:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Cafe, bar, and lounge on the 1st floor of Tokyu Stay Shibuya Shin-Minamiguchi",
+        "Hosts the recurring Brunch is a Drag supper club series with local drag queens and DJs",
+        "Serves a daytime brunch and cafe menu alongside evening cocktails",
+        "Publishes monthly event and DJ calendars on the venue site and Instagram"
+      ],
+      "instagram": "tencupslounge",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://tencupsjp.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://tencupsjp.com/tencups-home-jp",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/5088377221",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/way/93185595",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
     {
       "id": "tokyo-aisotope-lounge",
       "name": "AiSOTOPE LOUNGE",

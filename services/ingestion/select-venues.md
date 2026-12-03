@@ -1,6 +1,8 @@
 # Select venues for a city
 
-Use this with `.cursor/rules/city-research.mdc`. That brief is the contract. Run `node scripts/select-venues.mjs` before `node scripts/merge-cities.mjs`.
+The contract is `.agents/skills/research-city/SKILL.md` (Antigravity) and `.cursor/rules/city-research.mdc` (Cursor). Where this note disagrees with that skill or with `packages/cities/validate.js`, the skill and the validator win. Open-only hours (`["HH:MM"]`, `hours_verified: false`) are a real state. `"no recent data"` is only for when no open time is published.
+
+Run `node scripts/select-venues.mjs` before `node scripts/merge-cities.mjs`.
 
 The city file is `data/cities/<slug>.json` after a passing merge. There is no `data/cities.json` index. `id` is `<slug>-<name-slug>`.
 
@@ -38,9 +40,9 @@ Coordinates come from Nominatim for that street address, one request at a time, 
 
 ## Hours
 
-`hours_verified` is true only when the venue's own site, official Instagram, or own Facebook page states a full open and a full close for each open day. Store that window. `source_url` is required in that case.
+`hours_verified` is true only when the venue's own site, official Instagram, or own Facebook page states a full open and a full close for each open day. Store that window, and cite the page as a tier-3 source.
 
-A tourism page, a guide, or an open time with no close does not verify hours. Set `hours` to `"no recent data"` and `hours_verified` to false. Do not store `{}` or a phone number.
+A published open time with no trustworthy close is stored as `["HH:MM"]` on each open day, with `hours_verified` false. Do not invent the close. `"no recent data"` is only for when no open time is published after the venue site, public Instagram or Facebook, and the Google listing were all checked. A tourism page or a guide does not verify hours. Do not store `{}` or a phone number.
 
 `00:00` as an end means midnight. An end earlier than the start crosses midnight. A window that starts at `00:00` is stored as written.
 

@@ -1,1 +1,441 @@
-{"meta":{"country":"USA","gayborhood":"Northalsted (Boystown)","last_updated":"2026-10-06","lat":41.88425,"lon":-87.63245,"name":"Chicago","region":"North America","slug":"chicago","status":"live","tz":"America/Chicago"},"venues":[{"address":"3349 N Halsted St","category":"bar","hours":{"fri":["15:00","02:00"],"mon":["15:00","02:00"],"sat":["13:00","03:00"],"sun":["12:00","02:00"],"thu":["15:00","02:00"],"tue":["15:00","02:00"],"wed":["15:00","02:00"]},"hours_verified":true,"id":"chicago-sidetrack","instagram":null,"lat":41.94299,"lon":-87.64917,"name":"Sidetrack","neighborhood":"Northalsted","review_features":["Multi-level gay video bar","Famous Musical Monday show tunes","Rooftop deck in summer","Monthly Dog Day parties"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://www.sidetrackchicago.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://www.tripadvisor.ca/Attraction_Review-g35805-d563924-Reviews-Sidetrack-Chicago_Illinois.html"}],"live_counter":null},{"address":"3246 N Halsted St","category":"sauna","hours":"24h","hours_verified":true,"id":"chicago-steamworks","instagram":null,"lat":41.94133,"lon":-87.64972,"name":"Steamworks","neighborhood":"Northalsted","review_features":["24/7 men's bathhouse","Four floors with gym and play spaces","Private club for men 18 and over","In the heart of Northalsted"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://www.steamworksbaths.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://www.cruisinggays.com/chicago/bathhouses/833-steamworks-n-halsted-st/"}],"live_counter":null},{"address":"3356 N Halsted St","category":"bar","hours":{"mon":["15:00","02:00"],"tue":["15:00","02:00"],"wed":["15:00","02:00"],"thu":["15:00","02:00"],"fri":["15:00","02:00"],"sat":["12:00","03:00"],"sun":["12:00","02:00"]},"hours_verified":true,"id":"chicago-roscoes-tavern","instagram":"@roscoestavern","lat":41.94345,"lon":-87.64969,"name":"Roscoe's Tavern","neighborhood":"Northalsted","review_features":["Gay bar open since 1987","Drag shows and viewing parties","Dance floor and outdoor patio","Multiple bars across rooms"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://roscoes.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://en.wikipedia.org/wiki/Roscoe%27s"}],"live_counter":null},{"address":"3458 N Halsted St","category":"club","hours":{"mon":["20:00","02:00"],"thu":["20:00","04:00"],"fri":["20:00","04:00"],"sat":["20:00","05:00"],"sun":["14:00","04:00"]},"hours_verified":true,"id":"chicago-hydrate","instagram":"@hydratenightclub","lat":41.94516,"lon":-87.64963,"name":"Hydrate","neighborhood":"Northalsted","review_features":["Late-night LGBTQ+ dance club","Open until 4AM, 5AM Saturdays","Drag revues and top DJs","Northalsted staple for 20+ years"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://www.hydratechicago.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://pridechicago.org/services/hydrate-nightclub/"}],"live_counter":null},{"address":"6406 N Clark St","category":"bar","hours":{"wed":["19:00","02:00"],"thu":["19:00","04:00"],"fri":["19:00","04:00"],"sat":["19:00","05:00"],"sun":["15:00","04:00"]},"hours_verified":true,"id":"chicago-jackhammer","instagram":null,"lat":41.99842,"lon":-87.67112,"name":"Jackhammer","neighborhood":"Rogers Park","review_features":["Leather and fetish bar","The Hole downstairs play space","Free pool and darts","Open late until 5AM weekends"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://jackhammerchicago.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://chicago.gopride.com/directory/business.cfm/ID/6964884"}],"live_counter":null},{"address":"6412 N Clark St","category":"bar","hours":{"fri":["17:00","04:00"],"mon":["17:00","04:00"],"sat":["14:00","05:00"],"sun":["14:00","04:00"],"thu":["17:00","04:00"],"tue":["17:00","04:00"],"wed":["17:00","04:00"]},"hours_verified":true,"id":"chicago-touche","instagram":null,"lat":41.99847,"lon":-87.67106,"name":"Touche","neighborhood":"Rogers Park","review_features":["Leather bar open since 1977","Back room and gear nights","Pool, darts and cheap drafts","Oldest leather bar in Chicago"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://touchechicago.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://pridechicago.org/services/touche/"}],"live_counter":null},{"address":"3726 N Broadway","category":"bar","hours":{"fri":["15:00","04:00"],"mon":["15:00","04:00"],"sat":["15:00","05:00"],"sun":["15:00","04:00"],"thu":["15:00","04:00"],"tue":["15:00","04:00"],"wed":["15:00","04:00"]},"hours_verified":true,"id":"chicago-charlies","instagram":null,"lat":41.94992,"lon":-87.64919,"name":"Charlie's","neighborhood":"Lakeview","review_features":["Country-western gay bar","Free line-dance lessons","Late-night drag shows","Open since 1993"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://www.charlieschicago.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://windycitytimes.com/listings/places/charlies/"}],"live_counter":null}],"events":[{"name":"Chicago Pride Parade","type":"pride","start":"2026-06-28","end":"2026-06-28","source":"https://pridechicago.org/pridechicago-invites-community-grand-marshal-nominations-for-2026-chicago-pride-parade/"}]}
+{
+  "meta": {
+    "country": "USA",
+    "gayborhood": "Northalsted (Boystown)",
+    "last_updated": "2026-12-01",
+    "lat": 41.88425,
+    "lon": -87.63245,
+    "name": "Chicago",
+    "region": "North America",
+    "slug": "chicago",
+    "status": "live",
+    "tz": "America/Chicago"
+  },
+  "venues": [
+    {
+      "id": "chicago-sidetrack",
+      "name": "Sidetrack",
+      "category": "bar",
+      "neighborhood": "Northalsted",
+      "address": "3349 N Halsted St",
+      "lat": 41.94299,
+      "lon": -87.64917,
+      "hours": {
+        "mon": ["15:00", "02:00"],
+        "tue": ["15:00", "02:00"],
+        "wed": ["15:00", "02:00"],
+        "thu": ["15:00", "02:00"],
+        "fri": ["15:00", "02:00"],
+        "sat": ["13:00", "03:00"],
+        "sun": ["12:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Multi-level gay video bar",
+        "Famous Musical Monday show tunes",
+        "Rooftop deck in summer",
+        "Monthly Dog Day parties"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.sidetrackchicago.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://www.tripadvisor.ca/Attraction_Review-g35805-d563924-Reviews-Sidetrack-Chicago_Illinois.html",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "chicago-steamworks",
+      "name": "Steamworks",
+      "category": "sauna",
+      "neighborhood": "Northalsted",
+      "address": "3246 N Halsted St",
+      "lat": 41.94133,
+      "lon": -87.64972,
+      "hours": "24h",
+      "hours_verified": true,
+      "review_features": [
+        "24/7 men's bathhouse",
+        "Four floors with gym and play spaces",
+        "Private club for men 18 and over",
+        "In the heart of Northalsted"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://www.steamworksbaths.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://www.cruisinggays.com/chicago/bathhouses/833-steamworks-n-halsted-st/",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "chicago-roscoes-tavern",
+      "name": "Roscoe's Tavern",
+      "category": "bar",
+      "neighborhood": "Northalsted",
+      "address": "3356 N Halsted St",
+      "lat": 41.94345,
+      "lon": -87.64969,
+      "hours": {
+        "mon": ["15:00", "02:00"],
+        "tue": ["15:00", "02:00"],
+        "wed": ["15:00", "02:00"],
+        "thu": ["15:00", "02:00"],
+        "fri": ["15:00", "02:00"],
+        "sat": ["12:00", "03:00"],
+        "sun": ["12:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Gay bar open since 1987",
+        "Drag shows and viewing parties",
+        "Dance floor and outdoor patio",
+        "Multiple bars across rooms"
+      ],
+      "instagram": "@roscoestavern",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://roscoes.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://en.wikipedia.org/wiki/Roscoe%27s",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "chicago-hydrate",
+      "name": "Hydrate",
+      "category": "club",
+      "neighborhood": "Northalsted",
+      "address": "3458 N Halsted St",
+      "lat": 41.94516,
+      "lon": -87.64963,
+      "hours": {
+        "mon": ["20:00", "02:00"],
+        "thu": ["20:00", "04:00"],
+        "fri": ["20:00", "04:00"],
+        "sat": ["20:00", "05:00"],
+        "sun": ["14:00", "04:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Late-night LGBTQ+ dance club",
+        "Open until 4AM, 5AM Saturdays",
+        "Drag revues and top DJs",
+        "Northalsted staple for 20+ years"
+      ],
+      "instagram": "@hydratenightclub",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://www.hydratechicago.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://pridechicago.org/services/hydrate-nightclub/",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "chicago-jackhammer",
+      "name": "Jackhammer",
+      "category": "bar",
+      "neighborhood": "Rogers Park",
+      "address": "6406 N Clark St",
+      "lat": 41.99842,
+      "lon": -87.67112,
+      "hours": {
+        "wed": ["19:00", "02:00"],
+        "thu": ["19:00", "04:00"],
+        "fri": ["19:00", "04:00"],
+        "sat": ["19:00", "05:00"],
+        "sun": ["15:00", "04:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Leather and fetish bar",
+        "The Hole downstairs play space",
+        "Free pool and darts",
+        "Open late until 5AM weekends"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://jackhammerchicago.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://chicago.gopride.com/directory/business.cfm/ID/6964884",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "chicago-touche",
+      "name": "Touche",
+      "category": "bar",
+      "neighborhood": "Rogers Park",
+      "address": "6412 N Clark St",
+      "lat": 41.99847,
+      "lon": -87.67106,
+      "hours": {
+        "mon": ["17:00", "04:00"],
+        "tue": ["17:00", "04:00"],
+        "wed": ["17:00", "04:00"],
+        "thu": ["17:00", "04:00"],
+        "fri": ["17:00", "04:00"],
+        "sat": ["14:00", "05:00"],
+        "sun": ["14:00", "04:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Leather bar open since 1977",
+        "Back room and gear nights",
+        "Pool, darts and cheap drafts",
+        "Oldest leather bar in Chicago"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://touchechicago.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://pridechicago.org/services/touche/",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "chicago-charlies",
+      "name": "Charlie's",
+      "category": "bar",
+      "neighborhood": "Lakeview",
+      "address": "3726 N Broadway",
+      "lat": 41.94992,
+      "lon": -87.64919,
+      "hours": {
+        "mon": ["15:00", "04:00"],
+        "tue": ["15:00", "04:00"],
+        "wed": ["15:00", "04:00"],
+        "thu": ["15:00", "04:00"],
+        "fri": ["15:00", "04:00"],
+        "sat": ["15:00", "05:00"],
+        "sun": ["15:00", "04:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Country-western gay bar",
+        "Free line-dance lessons",
+        "Late-night drag shows",
+        "Open since 1993"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://www.charlieschicago.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://windycitytimes.com/listings/places/charlies/",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "chicago-kit-kat-club",
+      "name": "Kit Kat Club",
+      "category": "brunch",
+      "neighborhood": "Northalsted",
+      "address": "3524 N Halsted St",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "tue": ["16:00", "00:00"],
+        "wed": ["16:00", "00:00"],
+        "thu": ["16:00", "00:00"],
+        "fri": ["16:00", "02:00"],
+        "sat": ["11:00", "02:00"],
+        "sun": ["11:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Saturday and Sunday drag brunch",
+        "Kit Kat Divas live performances",
+        "Prix fixe brunch and drink packages",
+        "Art Deco lounge on Halsted"
+      ],
+      "instagram": "@kitkatchicago",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://kitkatchicago.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 1,
+          "url": "https://northalsted.com/directory/kit-kat-club/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 1,
+          "url": "https://www.choosechicago.com/listing/kit-kat-club/",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "chicago-lark",
+      "name": "Lark",
+      "category": "brunch",
+      "neighborhood": "Northalsted",
+      "address": "3441 N Halsted St",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "tue": ["17:00", "23:00"],
+        "wed": ["17:00", "23:00"],
+        "thu": ["17:00", "23:00"],
+        "fri": ["17:00", "02:00"],
+        "sat": ["11:00", "02:00"],
+        "sun": ["11:00", "23:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Weekly Sat and Sun drag brunch",
+        "Bottomless mimosas and Bellinis",
+        "Rotating themed drag shows",
+        "Wood-fired pizzas and patio"
+      ],
+      "instagram": "@larkchicago",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://larkchicago.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 1,
+          "url": "https://northalsted.com/directory/lark/",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "chicago-lips-chicago",
+      "name": "Lips Chicago",
+      "category": "brunch",
+      "neighborhood": "South Loop",
+      "address": "2229 S Michigan Ave",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "wed": ["19:00"],
+        "thu": ["19:00"],
+        "fri": ["18:30"],
+        "sat": ["12:00"],
+        "sun": ["11:00"]
+      },
+      "hours_verified": false,
+      "review_features": [
+        "Drag show palace and restaurant",
+        "Saturday Dragalicious Brunch",
+        "Sunday Gospel Drag Brunch",
+        "South Loop Motor Row location"
+      ],
+      "instagram": "@lipschicago",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.lipschicago.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 1,
+          "url": "https://www.choosechicago.com/listing/lips-restaurant-and-show-palace/",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "chicago-hamburger-marys",
+      "name": "Hamburger Mary's Chicago",
+      "category": "brunch",
+      "neighborhood": "Edgewater",
+      "address": "1055 W Bryn Mawr Ave, Suite E",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "wed": ["17:00"],
+        "thu": ["17:00"],
+        "fri": ["17:00"],
+        "sat": ["12:00"],
+        "sun": ["12:00"]
+      },
+      "hours_verified": false,
+      "review_features": [
+        "Weekend Divas and Camp Mary's brunch",
+        "Reopened in Edgewater on Bryn Mawr",
+        "Gourmet burgers and bottomless mimosas",
+        "Weekly drag shows and HamBINGO"
+      ],
+      "instagram": "@hamburgermaryschicago",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://chicago.hamburgermarys.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 1,
+          "url": "https://www.the48thward.org/six-new-businesses-coming-to-bryn-mawr",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    }
+  ],
+  "events": [
+    {
+      "name": "Chicago Pride Parade",
+      "type": "pride",
+      "start": "2026-06-28",
+      "end": "2026-06-28",
+      "source": "https://pridechicago.org/pridechicago-invites-community-grand-marshal-nominations-for-2026-chicago-pride-parade/"
+    }
+  ]
+}

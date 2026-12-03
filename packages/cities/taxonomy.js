@@ -1,12 +1,19 @@
 // The only category list. The build imports this. Do not copy it into the page.
-// Stored values stay bar | club | sauna | cruise | sex. The names are what the page shows.
+// Stored values stay brunch | bar | club | sauna | cruise | sex. The names are what the page shows.
 // Events is not a stored venue category. It is a chip for dated events.
 
-export const STORED_CATEGORIES = ['bar', 'club', 'sauna', 'cruise', 'sex'];
+export const STORED_CATEGORIES = ['brunch', 'bar', 'club', 'sauna', 'cruise', 'sex'];
 
 export const EVENT_TYPES = ['pride'];
 
 export const GROUPS = [
+  {
+    id: 'brunch',
+    name: 'Drag Brunch',
+    categories: ['brunch'],
+    icon: 'brunch',
+    copy: 'Weekend drag brunches — when the room fills and shows start.',
+  },
   {
     id: 'dance',
     name: 'Dance and drinks',
@@ -63,7 +70,9 @@ export const FLAGS = {
 };
 
 export function groupForCategory(category) {
-  return GROUPS.find((group) => group.categories.includes(category)) || GROUPS[0];
+  return GROUPS.find((group) => group.categories.includes(category))
+    || GROUPS.find((group) => group.id === 'dance')
+    || GROUPS[0];
 }
 
 // Locked busyness bands. The build and the page both use this function.

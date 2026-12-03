@@ -112,6 +112,7 @@ function weekHtml(v, when, shut) {
 }
 
 const ICONS = {
+  brunch: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.5 3h7l-.7 6.2a2.8 2.8 0 0 1-2.8 2.5 2.8 2.8 0 0 1-2.8-2.5L8.5 3zm2.7 10.6v5.9H8.8a.9.9 0 0 0 0 1.8h6.4a.9.9 0 1 0 0-1.8h-2.4v-5.9h-1.6z"/><circle cx="17.8" cy="4.4" r="1.1"/><circle cx="19.4" cy="7.2" r="0.8"/></svg>`,
   music: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7.4" cy="17.4" rx="2.8" ry="2.15" transform="rotate(-18 7.4 17.4)"/><ellipse cx="16.6" cy="15.3" rx="2.8" ry="2.15" transform="rotate(-18 16.6 15.3)"/><path d="M9.7 5.1v11.2M18.9 3.1v11.1M9.7 5.1 18.9 3.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square"/></svg>`,
   sauna: `<svg viewBox="0 0 248.914 248.914" fill="currentColor" aria-hidden="true"><path d="M185.05,137.067c0.905,0.784,2.016,1.167,3.127,1.167c1.335,0,2.669-0.561,3.612-1.643c0.737-0.859,17.978-21.112,4.909-37.563c-7.257-9.126-1.899-14.433-0.728-15.422c2.035-1.647,2.361-4.63,0.728-6.681c-1.643-2.067-4.662-2.403-6.72-0.758c-5.013,3.991-11.621,15.145-0.766,28.808c8.139,10.242-4.527,25.214-4.648,25.359C182.838,132.321,183.052,135.341,185.05,137.067z"/><path d="M226.381,130.328c-1.727,1.993-1.512,5.013,0.485,6.739c0.905,0.784,2.017,1.167,3.127,1.167c1.335,0,2.67-0.561,3.612-1.643c0.738-0.859,17.979-21.112,4.91-37.563c-7.258-9.126-1.899-14.433-0.729-15.422c2.035-1.647,2.362-4.63,0.729-6.681c-1.643-2.067-4.662-2.403-6.721-0.758c-5.013,3.991-11.621,15.145-0.766,28.808C239.169,115.216,226.503,130.184,226.381,130.328z"/><path d="M55.165,76.162c-2.065-1.641-5.076-1.305-6.721,0.758c-1.634,2.051-1.305,5.034,0.716,6.681c1.176,0.989,6.524,6.293-0.716,15.422c-13.065,16.456,4.163,36.709,4.907,37.559c0.943,1.092,2.28,1.652,3.615,1.652c1.108,0,2.221-0.393,3.125-1.167c1.998-1.731,2.212-4.751,0.488-6.744c-0.128-0.145-12.788-15.116-4.651-25.358C66.776,91.307,60.168,80.152,55.165,76.162z"/><path d="M11.535,136.592c0.943,1.092,2.28,1.643,3.615,1.643c1.108,0,2.221-0.383,3.125-1.167c1.998-1.727,2.212-4.746,0.488-6.739c-0.128-0.145-12.788-15.117-4.651-25.358c10.849-13.663,4.24-24.817-0.763-28.808c-2.065-1.641-5.075-1.305-6.721,0.758c-1.633,2.051-1.304,5.034,0.717,6.681c1.176,0.989,6.524,6.296-0.717,15.422C-6.443,115.479,10.79,135.732,11.535,136.592z"/><circle cx="124.165" cy="56.452" r="24.468"/><path d="M14.337,194.454h72.188c5.276,0,9.558-4.284,9.558-9.559v-11.71v-6.356c0-0.145,0.037-0.275,0.037-0.42c-0.028-7.892,6.394-14.313,14.3-14.313c6.55,0,12.031,4.452,13.74,10.463c1.696-6.011,7.18-10.463,13.742-10.463c7.893,0,14.314,6.422,14.328,14.313c-0.032,0.145,0.01,0.275,0.01,0.42v6.356v11.71c0,5.274,4.274,9.559,9.558,9.559h72.778c7.925,0,14.338-6.272,14.338-14.021c0-7.747-6.413-14.024-14.338-14.024h-54.623c2.212-2.739,2.847-6.585,1.27-9.997l-25.688-55.557c-0.438-0.938-1.036-1.736-1.699-2.457c-2.623-9.29-11.92-13.581-23.083-13.581h-13.189c-10.79,0-19.81,4.042-22.766,12.701c-1.076,0.884-1.988,1.988-2.616,3.337l-25.688,55.557c-1.575,3.412-0.94,7.258,1.271,9.997H14.337C6.422,166.409,0,172.687,0,180.434C0,188.182,6.422,194.454,14.337,194.454z M154.648,162.904v-18.416l9.227,19.942c0.331,0.732,0.803,1.372,1.288,1.979h-10.818C154.518,165.266,154.648,164.1,154.648,162.904z M83.849,164.431l9.819-21.24v19.714c0,1.195,0.131,2.361,0.306,3.505H82.549C83.046,165.803,83.503,165.163,83.849,164.431z"/><path d="M100.867,166.461v40.911c0,5.274,4.277,9.559,9.558,9.559c5.276,0,9.558-4.284,9.558-9.559v-40.911c0-5.283-4.282-9.559-9.558-9.559C105.14,156.902,100.867,161.178,100.867,166.461z"/><path d="M128.347,166.461v40.911c0,5.274,4.277,9.559,9.556,9.559c5.279,0,9.559-4.284,9.559-9.559v-40.911c0-5.283-4.279-9.559-9.559-9.559C132.619,156.902,128.347,161.178,128.347,166.461z"/></svg>`,
   fire: `<svg viewBox="0 0 92.27 122.88" aria-hidden="true"><path fill="#EC6F59" d="M18.61,54.89C15.7,28.8,30.94,10.45,59.52,0C42.02,22.71,74.44,47.31,76.23,70.89c4.19-7.15,6.57-16.69,7.04-29.45c21.43,33.62,3.66,88.57-43.5,80.67c-4.33-0.72-8.5-2.09-12.3-4.13C10.27,108.8,0,88.79,0,69.68C0,57.5,5.21,46.63,11.95,37.99C12.85,46.45,14.77,52.76,18.61,54.89z"/><path fill="#FAD15C" d="M33.87,92.58c-4.86-12.55-4.19-32.82,9.42-39.93c0.1,23.3,23.05,26.27,18.8,51.14c3.92-4.44,5.9-11.54,6.25-17.15c6.22,14.24,1.34,25.63-7.53,31.43c-26.97,17.64-50.19-18.12-34.75-37.72C26.53,84.73,31.89,91.49,33.87,92.58z"/></svg>`,
@@ -325,7 +326,7 @@ function scenesHtml() {
   }).join('\n');
   return `    <section class="scenes" aria-labelledby="scenes-title">
       <div class="scenes-inner">
-        <h2 id="scenes-title">Every city, three scenes</h2>
+        <h2 id="scenes-title">Every city, four scenes</h2>
         <div class="scene-grid">
 ${cards}
         </div>
@@ -627,6 +628,7 @@ function sceneGroupName(category) {
 }
 
 const NIGHT_HOURS = [18, 19, 20, 21, 22, 23, 0, 1, 2];
+const BRUNCH_HOURS = [10, 11, 12, 13, 14, 15, 16];
 
 function peakClock(hour) {
   const suffix = hour >= 12 ? 'pm' : 'am';
@@ -652,14 +654,22 @@ function forecastAt(venue, city, dow, hour, eventTonight) {
   });
 }
 
-function nightPeak(venue, city, dow) {
+function windowPeak(venue, city, dow, hours, fallbackHour) {
   let best = null;
-  for (const hour of NIGHT_HOURS) {
+  for (const hour of hours) {
     const forecast = forecastAt(venue, city, dow, hour, false);
     if (!forecast.status.open) continue;
     if (!best || forecast.percent >= best.percent) best = { percent: forecast.percent, hour };
   }
-  return best || { percent: 0, hour: 21 };
+  return best || { percent: 0, hour: fallbackHour };
+}
+
+function nightPeak(venue, city, dow) {
+  return windowPeak(venue, city, dow, NIGHT_HOURS, 21);
+}
+
+function brunchPeak(venue, city, dow) {
+  return windowPeak(venue, city, dow, BRUNCH_HOURS, 12);
 }
 
 function isoInZone(timeZone, days) {
@@ -746,9 +756,16 @@ function snapshotVenue(venue, city) {
   for (let hour = 0; hour < 24; hour += 1) {
     if (open[hour] && curve[hour] >= curve[peak]) peak = hour;
   }
-  const fri = nightPeak(venue, city, 5);
-  const sat = nightPeak(venue, city, 6);
-  const weekend = fri.percent >= sat.percent ? { ...fri, day: 'Fri' } : { ...sat, day: 'Sat' };
+  let weekend;
+  if (venue.category === 'brunch') {
+    const sat = brunchPeak(venue, city, 6);
+    const sun = brunchPeak(venue, city, 0);
+    weekend = sat.percent >= sun.percent ? { ...sat, day: 'Sat' } : { ...sun, day: 'Sun' };
+  } else {
+    const fri = nightPeak(venue, city, 5);
+    const sat = nightPeak(venue, city, 6);
+    weekend = fri.percent >= sat.percent ? { ...fri, day: 'Fri' } : { ...sat, day: 'Sat' };
+  }
   return {
     id: venue.id,
     name: venue.name,
@@ -773,6 +790,7 @@ function snapshotVenue(venue, city) {
     eventUrl: venue.events_url || null,
     hours: venue.hours == null ? 'no recent data' : venue.hours,
     hoursText,
+    sourcesCount: Array.isArray(venue.sources) ? venue.sources.length : 0,
     lat: typeof venue.lat === 'number' ? venue.lat : null,
     lon: typeof venue.lon === 'number' ? venue.lon : null,
   };
@@ -789,6 +807,7 @@ function buildTonight() {
       id: city.id,
       name: city.name,
       country: city.country,
+      gayborhood: city.gayborhood || '',
       lat: city.lat,
       lon: city.lon,
       tz: city.tz,
@@ -1099,79 +1118,157 @@ function nowLineHtml(city) {
 
 function homeTonightHtml() {
   const city = tonightData.cities.find((item) => item.id === tonightData.defaultCity) || tonightData.cities[0];
-  const inDance = (venue) => (venue.vibes || []).includes('dance');
-  const tonightVenues = city.venues
-    .filter((venue) => inDance(venue) && venue.open[city.hour])
-    .sort((a, b) => b.curve[city.hour] - a.curve[city.hour]);
-  const weekendVenues = city.venues
-    .filter((venue) => inDance(venue) && venue.weekend.percent > 0)
-    .sort((a, b) => b.weekend.percent - a.weekend.percent);
-  const closedVenues = city.venues
-    .filter((venue) => inDance(venue) && !venue.open[city.hour])
-    .sort((a, b) => a.name.localeCompare(b.name));
-  const chips = vibeChips(city);
-  return `    <section class="hero tonight-hero">
-      <img class="tonight-hero-photo" src="assets/home-hero.jpg" alt="">
-      <div class="tonight-hero-shade" aria-hidden="true"></div>
-      <div class="tonight-hero-inner">
-        <img class="hero-mark" src="assets/icon-mark.png" alt="">
-        <h1>Know where the <span class="fun">fun</span><br>is going.</h1>
-        <p class="subhead">Gay travel intel, powered by real data.</p>
-${nowLineHtml(city)}
+  const totalVenues = LIVE.reduce((sum, item) => sum + item.venues.length, 0);
+  const totalBrunch = LIVE.reduce((sum, item) => sum + item.venues.filter((v) => v.category === 'brunch').length, 0);
+  const when = barWhen(city.tz);
+  return `    <div class="cx-subbar" id="cx-subbar">
+      <div class="cx-subbar-inner">
+        <div class="cx-mobile-progress">
+          <span class="cx-step-label" id="cx-step-label">Step 1 of 3 · Location</span>
+          <div class="cx-dots" aria-label="Step progress">
+            <span class="cx-dot is-active" id="cx-dot-1"></span>
+            <span class="cx-dot" id="cx-dot-2"></span>
+            <span class="cx-dot" id="cx-dot-3"></span>
+          </div>
+        </div>
+        <div class="cx-desk-bar">
+          <div class="cx-breadcrumbs" id="cx-breadcrumbs"></div>
+          <button type="button" class="cx-start-over" id="cx-start-over">Start over</button>
+        </div>
       </div>
-    </section>
-    <div id="city-rails">
-    <section class="tonight-block" id="tonight">
-      <p class="now-facts" id="now-facts" data-weather data-lat="${city.lat}" data-lon="${city.lon}">
-        <span class="now-facts-text">
-          <span class="now-facts-when">
-            <span class="now-day" data-day>${escapeHtml(barWhen(city.tz).dayName)}</span>
-            <span class="now-date" data-date>${escapeHtml(barWhen(city.tz).shortDate)}</span>
-            <span class="now-time" data-clock data-tz="${escapeHtml(city.tz)}">${escapeHtml(zonedNow(new Date(), city.tz).timeLabel)}</span>
-          </span>
-          <span class="now-facts-wxrow">
-            <span class="now-temp" data-temp>${escapeHtml(city.weather.temp)}</span>
-            ${skyMark(city)}
-          </span>
-        </span>
-      </p>
-      <div class="tonight-head">
-        <h2 id="tonight-title">Right now</h2>
-      </div>
-      <div class="vibe-row" id="vibe-row">
-${chips}
-      </div>
-      <div id="tonight-list">
-${tonightRail(tonightVenues, city.hour, 'tonight')}
-      </div>
-${closedListHtml(closedVenues)}
-    </section>
-    <section class="tonight-block" id="for-you" hidden>
-      <div class="tonight-head">
-        <h2>For You</h2>
-        <p class="rank-note">Tonight at your saved spots</p>
-      </div>
-      <div id="for-you-list"></div>
-    </section>
-    <section class="tonight-block" id="weekend">
-      <div class="tonight-head">
-        <h2>This weekend</h2>
-        <p class="rank-note" id="weekend-dates">${escapeHtml(city.weekend)}</p>
-        <p class="rank-note" id="weekend-peak">ranked by the weekend peak</p>
-      </div>
-      <div class="vibe-row" id="weekend-groups">
-${chips}
-      </div>
-      <div id="weekend-list">
-${tonightRail(weekendVenues, city.hour, 'weekend')}
-      </div>
-${closedListHtml(city.venues.filter((venue) => inDance(venue) && venue.weekend.percent === 0).sort((a, b) => a.name.localeCompare(b.name)), 'weekend-closed', 'Closed this weekend')}
-    </section>
     </div>
+
+    <div class="cx-stage" id="city-rails">
+      <!-- STEP 1: LOCATION -->
+      <section class="cx-step cx-step-1" id="cx-step-1">
+        <div class="cx-step1-grid">
+          <div class="cx-opener">
+            <p class="cx-eyebrow">Hey there · Welcome to FindingDorothy</p>
+            <h1>Ready to have some <span class="fun">fun</span>?</h1>
+            <p class="cx-subhead">Pick a city to see what’s busy right now — powered by verified venue hours, honest patterns, and live headcounts.</p>
+            <div class="cx-loc-wrap">
+              <button type="button" class="cx-loc-btn" id="cx-use-location">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg>
+                <span>Use my current location</span>
+              </button>
+              <p class="cx-privacy">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3l7 4v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V7l7-4z"/></svg>
+                <span>Used once on your device · never stored · no account needed</span>
+              </p>
+            </div>
+            <div class="cx-stats">
+              <div><strong>${LIVE.length}</strong><span>Cities</span></div>
+              <div><strong>${totalVenues}</strong><span>Verified venues</span></div>
+              <div><strong>${totalBrunch}</strong><span>Drag brunches</span></div>
+            </div>
+          </div>
+
+          <div class="cx-picker-card">
+            <div class="cx-picker-head">
+              <h2>Or pick a city</h2>
+              <span>Step 1 of 2</span>
+            </div>
+            <form class="cx-search-form" id="cx-city-form" role="search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input id="cx-city-search" type="search" placeholder="Search ${LIVE.length} cities (San Francisco, Mexico City, Madrid…)" autocomplete="off" enterkeyhint="search">
+            </form>
+            <div class="cx-city-list" id="cx-city-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 2: MOOD / ACTIVITY -->
+      <section class="cx-step cx-step-2" id="cx-step-2" hidden>
+        <div class="cx-step2-wrap">
+          <div class="cx-city-bar" id="now-facts" data-weather data-lat="${city.lat}" data-lon="${city.lon}">
+            <div class="cx-city-summary">
+              <span class="cx-city-flag" data-flag>${city.flag}</span>
+              <div class="cx-city-meta">
+                <p class="cx-city-name" data-place>${escapeHtml(city.name)}, ${escapeHtml(city.country)}</p>
+                <p class="cx-city-facts">
+                  <span data-day>${escapeHtml(when.dayName)}</span>,
+                  <span data-date>${escapeHtml(when.shortDate)}</span> ·
+                  <span data-clock data-tz="${escapeHtml(city.tz)}">${escapeHtml(zonedNow(new Date(), city.tz).timeLabel)}</span>
+                  <span class="cx-temp-wrap">· <span data-temp>${escapeHtml(city.weather.temp)}</span> ${skyMark(city)}</span>
+                </p>
+              </div>
+              <button type="button" class="cx-change-link" id="cx-change-city-2">Change</button>
+            </div>
+            <div class="cx-when-toggle" role="group" aria-label="Timeframe">
+              <button type="button" class="cx-when-btn is-on" data-cx-when="now" aria-pressed="true">Right now</button>
+              <button type="button" class="cx-when-btn" data-cx-when="weekend" aria-pressed="false">This weekend</button>
+            </div>
+          </div>
+
+          <div class="cx-mood-head">
+            <h2>What are you in the mood for?</h2>
+            <p id="cx-mood-sub">Live counts preview how many verified spots are open right now.</p>
+          </div>
+
+          <div class="cx-mood-grid" id="cx-mood-grid"></div>
+          <div id="cx-mood-all-wrap"></div>
+        </div>
+      </section>
+
+      <!-- STEP 3: RESULTS + DESKTOP INSPECTOR -->
+      <section class="cx-step cx-step-3" id="cx-step-3" hidden>
+        <div class="cx-sticky-bar">
+          <div class="cx-sticky-inner">
+            <button type="button" class="cx-city-pill" id="cx-change-city-3" aria-label="Change city">
+              <span class="cx-pill-flag" id="cx-pill-flag">${city.flag}</span>
+              <span class="cx-pill-name" id="cx-pill-name">${escapeHtml(city.name)}</span>
+              <span class="cx-pill-temp" id="cx-pill-temp">${city.weather.temp ? '· ' + escapeHtml(city.weather.temp.split('/')[0].trim()) : ''}</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="cx-mood-chips" id="cx-mood-chips"></div>
+            <div class="cx-when-toggle is-compact" role="group" aria-label="Timeframe">
+              <button type="button" class="cx-when-btn is-on" data-cx-when="now" aria-pressed="true">Right now</button>
+              <button type="button" class="cx-when-btn" data-cx-when="weekend" aria-pressed="false">Weekend</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cx-results-grid" id="tonight">
+          <div class="cx-results-main">
+            <section class="cx-foryou-box" id="for-you" hidden>
+              <div class="cx-section-head">
+                <h3>For You</h3>
+                <span>Tonight at your saved spots</span>
+              </div>
+              <div id="for-you-list"></div>
+            </section>
+
+            <div class="cx-results-head">
+              <h2>Plan your fun!</h2>
+              <span class="cx-results-meta" id="cx-results-meta"></span>
+            </div>
+
+            <div id="tonight-list"></div>
+
+            <div class="cx-closed-wrap" id="cx-closed-wrap" hidden>
+              <button type="button" class="cx-closed-toggle" id="cx-closed-toggle" aria-expanded="false">
+                <span id="cx-closed-title">Closed right now</span>
+                <span id="cx-closed-arrow">Show ▼</span>
+              </button>
+              <div class="closed-block" id="closed-list" hidden></div>
+            </div>
+          </div>
+
+          <aside class="cx-inspector" id="cx-inspector" aria-label="Venue details"></aside>
+        </div>
+      </section>
+    </div>
+
     <div class="sheet-back" id="sheet-back" hidden>
       <aside class="sheet" id="venue-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
         <button type="button" class="sheet-handle" id="sheet-handle" aria-label="Drag to close"></button>
         <div class="sheet-body" id="sheet-body"></div>
+      </aside>
+    </div>
+    <div class="sheet-back" id="checkin-back" hidden>
+      <aside class="sheet cx-ci-sheet" id="checkin-sheet" role="dialog" aria-modal="true" aria-labelledby="ci-title">
+        <button type="button" class="sheet-handle" id="checkin-handle" aria-label="Close check-in"></button>
+        <div class="sheet-body" id="checkin-body"></div>
       </aside>
     </div>`;
 }
@@ -2579,7 +2676,7 @@ ${LIVE.map((_, index) => `    .world.is-open .acc-item:nth-child(${index + 1}) {
       .scenes-inner { width: min(1120px, 100%); }
       .scenes h2 { font-size: 34px; margin-bottom: 1.25rem; }
       .scene-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(4, minmax(0, 1fr));
         gap: 1rem;
       }
       .home-venue { margin-top: 4rem; margin-bottom: 6.5rem; }
@@ -3715,6 +3812,677 @@ ${LIVE.map((_, index) => `    .world.is-open .acc-item:nth-child(${index + 1}) {
       .yd-steps ol { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .yd-block h2, .yd-steps h2, .yd-final h2 { font-size: 48px; }
     }
+
+    /* Guided 3-step Mobile-First & Desktop CX */
+    .cx-subbar {
+      background: #f9f9fb;
+      border-bottom: 1px solid #ececf1;
+    }
+    .cx-subbar-inner {
+      width: min(1160px, calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 0.5rem 0;
+    }
+    .cx-mobile-progress {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 12px;
+      font-weight: 600;
+      color: #111;
+    }
+    .cx-dots { display: flex; align-items: center; gap: 5px; }
+    .cx-dot {
+      height: 6px;
+      width: 6px;
+      border-radius: 999px;
+      background: #dcdce3;
+      transition: width 200ms ease, background 200ms ease;
+    }
+    .cx-dot.is-done { width: 10px; background: #ffc531; }
+    .cx-dot.is-active { width: 24px; background: #ff7a18; }
+    .cx-desk-bar { display: none; align-items: center; justify-content: space-between; gap: 1rem; }
+    .cx-breadcrumbs { display: flex; align-items: center; gap: 0.45rem; font-size: 13px; }
+    .cx-crumb {
+      border: 0;
+      border-radius: 999px;
+      padding: 0.25rem 0.7rem;
+      background: transparent;
+      color: #9b9ba6;
+      font: inherit;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .cx-crumb.is-done { color: #111; }
+    .cx-crumb.is-done:hover { background: #ececf1; }
+    .cx-crumb.is-active { background: #111; color: #fff; font-weight: 600; }
+    .cx-crumb-sep { color: #d0d0d8; }
+    .cx-start-over {
+      border: 0;
+      background: transparent;
+      color: #6b6b76;
+      font: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .cx-start-over:hover { color: #111; }
+    .cx-stage {
+      background: #fbfbfc;
+      min-height: 62vh;
+    }
+    .cx-step { animation: cxFade 200ms ease-out; }
+    .cx-step[hidden] { display: none; }
+    @keyframes cxFade {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Step 1: Location */
+    .cx-step-1 {
+      width: min(1060px, calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 1.75rem 0 3rem;
+    }
+    .cx-step1-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.75rem;
+      align-items: center;
+    }
+    .cx-eyebrow {
+      margin: 0 0 0.45rem;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #ff7a18;
+    }
+    .cx-opener h1 {
+      margin: 0;
+      font-size: clamp(32px, 8vw, 46px);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: #111;
+    }
+    .cx-opener h1 .fun {
+      background: var(--grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .cx-subhead {
+      margin: 0.7rem 0 0;
+      font-size: 15px;
+      line-height: 1.5;
+      color: #6b6b76;
+    }
+    .cx-loc-wrap { margin-top: 1.35rem; }
+    .cx-loc-btn {
+      width: 100%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.9rem 1.4rem;
+      border: 0;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #ff7a18, #ff962e);
+      color: #fff;
+      font: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(255, 122, 24, 0.25);
+    }
+    .cx-loc-btn:hover { opacity: 0.94; }
+    .cx-loc-btn svg { width: 17px; height: 17px; flex: none; }
+    .cx-privacy {
+      margin: 0.55rem 0 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      font-size: 12px;
+      color: #6b6b76;
+    }
+    .cx-privacy svg { width: 14px; height: 14px; color: #1f9d55; flex: none; }
+    .cx-stats {
+      display: none;
+      margin-top: 1.75rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid #ececf1;
+      gap: 2rem;
+    }
+    .cx-stats strong {
+      display: block;
+      font-family: Poppins, sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: #111;
+      line-height: 1.1;
+    }
+    .cx-stats span { font-size: 12px; color: #6b6b76; }
+    .cx-picker-card {
+      background: #fff;
+      border: 1px solid #ececf1;
+      border-radius: 24px;
+      padding: 1.2rem;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+    }
+    .cx-picker-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.85rem;
+    }
+    .cx-picker-head h2 { margin: 0; font-size: 16px; font-weight: 700; color: #111; }
+    .cx-picker-head span { font-size: 12px; color: #6b6b76; }
+    .cx-search-form {
+      position: relative;
+      margin-bottom: 0.9rem;
+    }
+    .cx-search-form svg {
+      position: absolute;
+      left: 0.9rem;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: #6b6b76;
+      pointer-events: none;
+    }
+    .cx-search-form input {
+      width: 100%;
+      padding: 0.78rem 1rem 0.78rem 2.55rem;
+      border: 1px solid #ececf1;
+      border-radius: 16px;
+      background: #f7f7f9;
+      color: #111;
+      font: inherit;
+      font-size: 14px;
+    }
+    .cx-search-form input:focus {
+      outline: none;
+      border-color: #ff7a18;
+      background: #fff;
+    }
+    .cx-city-list {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.55rem;
+      max-height: 370px;
+      overflow-y: auto;
+      padding-right: 2px;
+    }
+    .cx-city-option {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.7rem;
+      padding: 0.75rem 0.9rem;
+      border: 1px solid #ececf1;
+      border-radius: 16px;
+      background: #fff;
+      color: inherit;
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+      transition: border-color 140ms ease, background 140ms ease;
+    }
+    .cx-city-option:hover { border-color: #ff7a18; background: #fffaf5; }
+    .cx-city-opt-left { display: flex; align-items: center; gap: 0.7rem; min-width: 0; }
+    .cx-city-opt-flag { font-size: 20px; line-height: 1; flex: none; }
+    .cx-city-opt-text { min-width: 0; }
+    .cx-city-opt-name {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: #111;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .cx-city-opt-sub {
+      display: block;
+      font-size: 12px;
+      color: #6b6b76;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .cx-city-opt-arrow { width: 15px; height: 15px; color: #6b6b76; flex: none; }
+    .cx-city-empty { margin: 0.5rem 0; font-size: 13px; color: #6b6b76; text-align: center; }
+
+    /* Step 2: Mood */
+    .cx-step-2 {
+      width: min(880px, calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 1.5rem 0 3.25rem;
+    }
+    .cx-step2-wrap { display: flex; flex-direction: column; gap: 1.15rem; }
+    .cx-city-bar {
+      background: #fff;
+      border: 1px solid #ececf1;
+      border-radius: 20px;
+      padding: 0.9rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+    }
+    .cx-city-summary {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      min-width: 0;
+    }
+    .cx-city-flag { font-size: 24px; line-height: 1; flex: none; }
+    .cx-city-meta { min-width: 0; flex: 1; }
+    .cx-city-name { margin: 0; font-size: 15px; font-weight: 700; color: #111; }
+    .cx-city-facts {
+      margin: 0.1rem 0 0;
+      font-size: 12px;
+      color: #6b6b76;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    .cx-temp-wrap { display: inline-flex; align-items: center; gap: 0.2rem; }
+    .cx-change-link {
+      border: 0;
+      background: transparent;
+      color: #ff7a18;
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 0.25rem 0.4rem;
+      cursor: pointer;
+      flex: none;
+    }
+    .cx-change-link:hover { text-decoration: underline; }
+    .cx-when-toggle {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 999px;
+      background: #f4f4f7;
+      border: 1px solid #ececf1;
+    }
+    .cx-when-btn {
+      flex: 1;
+      border: 0;
+      border-radius: 999px;
+      padding: 0.42rem 0.9rem;
+      background: transparent;
+      color: #6b6b76;
+      font: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .cx-when-btn.is-on { background: #111; color: #fff; }
+    .cx-mood-head h2 { margin: 0; font-size: clamp(22px, 5vw, 28px); font-weight: 800; color: #111; }
+    .cx-mood-head p { margin: 0.25rem 0 0; font-size: 13px; color: #6b6b76; }
+    .cx-mood-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.7rem;
+    }
+    .cx-mood-card {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      padding: 0.95rem 1.05rem;
+      border: 1px solid #ececf1;
+      border-radius: 20px;
+      background: #fff;
+      color: inherit;
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+      transition: border-color 140ms ease, box-shadow 140ms ease, background 140ms ease;
+    }
+    .cx-mood-card:hover { border-color: #ff7a18; background: #fffaf5; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04); }
+    .cx-mood-card.is-empty { opacity: 0.72; background: #fafafa; }
+    .cx-mood-left { display: flex; align-items: center; gap: 0.8rem; min-width: 0; }
+    .cx-mood-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #ffc531, #ff7a18);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: none;
+    }
+    .cx-mood-icon svg { width: 20px; height: 20px; display: block; }
+    .cx-mood-icon.is-sexy svg path { fill: #fff; }
+    .cx-mood-title { display: block; font-family: Poppins, sans-serif; font-size: 16px; font-weight: 700; color: #111; line-height: 1.2; }
+    .cx-mood-desc { display: block; font-size: 12px; color: #6b6b76; margin-top: 0.15rem; }
+    .cx-mood-pill {
+      flex: none;
+      padding: 0.28rem 0.65rem;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: #f4f4f7;
+      color: #6b6b76;
+    }
+    .cx-mood-pill.is-live { background: #fff3e8; color: #d95f02; }
+    .cx-mood-all {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      padding: 0.95rem 1.15rem;
+      border: 1px solid #111;
+      border-radius: 20px;
+      background: #111;
+      color: #fff;
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+    }
+    .cx-mood-all:hover { background: #222; }
+    .cx-mood-all .cx-mood-icon { background: rgba(255, 255, 255, 0.14); color: #ffc531; border-radius: 999px; }
+    .cx-mood-all .cx-mood-title { color: #fff; }
+    .cx-mood-all .cx-mood-desc { color: rgba(255, 255, 255, 0.72); }
+    .cx-mood-all .cx-mood-pill { background: rgba(255, 255, 255, 0.15); color: #fff; }
+
+    /* Step 3: Sticky Bar + Results + Desktop Inspector */
+    .cx-sticky-bar {
+      position: sticky;
+      top: 68px;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid #ececf1;
+    }
+    .cx-sticky-inner {
+      width: min(1160px, calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 0.65rem 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+    .cx-city-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.75rem;
+      border: 1px solid #ececf1;
+      border-radius: 999px;
+      background: #f7f7f9;
+      color: #111;
+      font: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .cx-city-pill:hover { border-color: #ff7a18; }
+    .cx-city-pill svg { width: 14px; height: 14px; color: #6b6b76; }
+    .cx-pill-temp { font-weight: 400; color: #6b6b76; font-size: 12px; }
+    .cx-mood-chips {
+      order: 3;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }
+    .cx-mood-chips::-webkit-scrollbar { display: none; }
+    .cx-chip {
+      flex: none;
+      padding: 0.38rem 0.8rem;
+      border: 1px solid #ececf1;
+      border-radius: 999px;
+      background: #fff;
+      color: #111;
+      font: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .cx-chip:hover { border-color: #ff7a18; }
+    .cx-chip[aria-pressed="true"] { background: #111; color: #fff; border-color: #111; }
+    .cx-chip[hidden] { display: none; }
+    .cx-when-toggle.is-compact .cx-when-btn { padding: 0.3rem 0.7rem; }
+
+    .cx-results-grid {
+      width: min(1160px, calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 1.25rem 0 3.5rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.5rem;
+      align-items: start;
+    }
+    .cx-results-main { min-width: 0; }
+    .cx-results-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.85rem;
+    }
+    .cx-results-head h2 { margin: 0; font-size: 20px; font-weight: 800; color: #111; }
+    .cx-results-meta { font-size: 12px; color: #6b6b76; }
+    .cx-foryou-box { margin-bottom: 1.5rem; }
+    .cx-section-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 0.6rem; }
+    .cx-section-head h3 { margin: 0; font-size: 16px; font-weight: 700; color: #111; }
+    .cx-section-head span { font-size: 12px; color: #6b6b76; }
+
+    /* Venue Card (Step 3) */
+    .cx-card-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+    .cx-venue-card {
+      background: #fff;
+      border: 1px solid #ececf1;
+      border-radius: 20px;
+      padding: 1rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      transition: border-color 140ms ease, box-shadow 140ms ease;
+    }
+    .cx-venue-card:hover { border-color: #d6d6df; }
+    .cx-venue-card.is-selected { border-color: #ff7a18; box-shadow: 0 0 0 2px rgba(255, 122, 24, 0.14); }
+    .cx-card-hit {
+      width: 100%;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      color: inherit;
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+      display: block;
+    }
+    .cx-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+    .cx-card-title-wrap { min-width: 0; }
+    .cx-card-name { margin: 0; font-family: Poppins, sans-serif; font-size: 16px; font-weight: 700; color: #111; line-height: 1.25; }
+    .cx-card-sub { margin: 0.12rem 0 0; font-size: 12px; color: #6b6b76; }
+    .cx-card-score { text-align: right; flex: none; }
+    .cx-card-score .forecast-badge { font-size: 18px; line-height: 1; display: block; }
+    .cx-card-score .forecast-note { display: block; margin-top: 0.15rem; }
+    .cx-pattern-line { margin: 0.4rem 0 0; font-size: 12px; color: #6b6b76; }
+    .cx-card-hours { margin: 0.3rem 0 0; font-size: 13px; font-weight: 500; color: #111; }
+    .cx-card-actions {
+      margin-top: 0.75rem;
+      padding-top: 0.65rem;
+      border-top: 1px solid #f3f3f6;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .cx-checkin-pill {
+      padding: 0.35rem 0.9rem;
+      border: 1px solid #ff7a18;
+      border-radius: 999px;
+      background: #fff;
+      color: #ff7a18;
+      font: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .cx-checkin-pill:hover { background: #fff3e8; }
+    .cx-checkin-pill.is-on { background: rgba(31, 157, 85, 0.12); border-color: rgba(31, 157, 85, 0.32); color: #1f9d55; }
+    .cx-card-more {
+      border: 0;
+      background: transparent;
+      color: #6b6b76;
+      font: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .cx-card-more:hover { color: #111; }
+
+    .cx-empty-card {
+      background: #fff;
+      border: 1px dashed #d8d8e0;
+      border-radius: 22px;
+      padding: 1.75rem 1.25rem;
+      text-align: center;
+    }
+    .cx-empty-card h3 { margin: 0; font-size: 15px; font-weight: 700; color: #111; }
+    .cx-empty-card p { margin: 0.35rem 0 0; font-size: 13px; color: #6b6b76; }
+    .cx-empty-actions { margin-top: 0.9rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+    .cx-btn-dark {
+      padding: 0.45rem 0.95rem;
+      border: 0;
+      border-radius: 999px;
+      background: #111;
+      color: #fff;
+      font: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .cx-btn-outline {
+      padding: 0.45rem 0.95rem;
+      border: 1px solid #ff7a18;
+      border-radius: 999px;
+      background: #fff;
+      color: #ff7a18;
+      font: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .cx-closed-wrap { margin-top: 1.25rem; }
+    .cx-closed-toggle {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.65rem 0;
+      border: 0;
+      background: transparent;
+      color: #6b6b76;
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .cx-closed-toggle:hover { color: #111; }
+
+    /* Desktop Inspector Panel */
+    .cx-inspector { display: none; }
+    .cx-inspector-card {
+      background: #fff;
+      border: 1px solid #ececf1;
+      border-radius: 24px;
+      padding: 1.35rem;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+    .cx-insp-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.85rem; }
+    .cx-insp-cat { margin: 0; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #ff7a18; }
+    .cx-insp-title { margin: 0.2rem 0 0; font-family: Poppins, sans-serif; font-size: 22px; font-weight: 800; color: #111; line-height: 1.15; }
+    .cx-insp-addr { margin: 0.25rem 0 0; font-size: 13px; color: #6b6b76; }
+    .cx-insp-score { text-align: right; flex: none; }
+    .cx-insp-score .forecast-badge { font-size: 28px; line-height: 1; display: block; }
+    .cx-insp-status {
+      margin: 0.85rem 0 0;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid #ececf1;
+      font-size: 13px;
+      font-weight: 600;
+      color: #111;
+    }
+    .cx-ci-box {
+      margin-top: 1rem;
+      padding: 0.9rem;
+      border: 1px solid #ececf1;
+      border-radius: 18px;
+      background: #fbfbfc;
+      transition: border-color 150ms ease, box-shadow 150ms ease;
+    }
+    .cx-ci-box.is-highlight { border-color: #ff7a18; background: #fffaf5; box-shadow: 0 0 0 3px rgba(255, 122, 24, 0.16); }
+    .cx-ci-head { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.65rem; }
+    .cx-ci-head strong { font-size: 13px; color: #111; }
+    .cx-ci-head span { font-size: 11px; color: #6b6b76; }
+    .cx-ci-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; }
+    .cx-ci-opt {
+      padding: 0.65rem 0.4rem;
+      border: 1px solid #ececf1;
+      border-radius: 14px;
+      background: #fff;
+      color: #111;
+      font: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.15rem;
+    }
+    .cx-ci-opt:hover { border-color: #ff7a18; background: #fffaf5; }
+    .cx-ci-opt.is-picked { border-color: #1f9d55; background: rgba(31, 157, 85, 0.1); color: #1f9d55; }
+    .cx-ci-opt small { font-size: 11px; font-weight: 500; color: #6b6b76; }
+    .cx-ci-opt.is-picked small { color: #1f9d55; }
+
+    @media (min-width: 760px) {
+      .cx-mobile-progress { display: none; }
+      .cx-desk-bar { display: flex; }
+      .cx-city-bar { flex-direction: row; align-items: center; justify-content: space-between; padding: 0.95rem 1.25rem; }
+      .cx-mood-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; }
+      .cx-mood-card { flex-direction: column; align-items: stretch; padding: 1.2rem; gap: 1rem; border-radius: 22px; }
+      .cx-mood-card .cx-mood-left { justify-content: space-between; align-items: flex-start; }
+      .cx-sticky-inner { flex-wrap: nowrap; }
+      .cx-mood-chips { order: 0; width: auto; flex: 1; justify-content: center; }
+      .cx-city-list { grid-template-columns: repeat(2, minmax(0, 1fr)); max-height: 410px; }
+    }
+    @media (min-width: 960px) {
+      .cx-step-1 { padding: 3.25rem 0 4rem; }
+      .cx-step1-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2.5rem; }
+      .cx-loc-btn { width: auto; }
+      .cx-privacy { justify-content: flex-start; }
+      .cx-stats { display: flex; }
+      .cx-results-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1.75rem; }
+      .cx-inspector { display: block; position: sticky; top: 136px; }
+    }
   </style>
 </head>
 <body>
@@ -3779,6 +4547,8 @@ ${pridePageHtml()}
     const continentNames = ${continentNames};
     const rainIcon = ${JSON.stringify(RAIN_ICON)};
     const snowIcon = ${JSON.stringify(SNOW_ICON)};
+    const cxGroups = ${JSON.stringify(GROUPS)};
+    const cxIcons = ${JSON.stringify(ICONS)};
     const authConfig = ${JSON.stringify(AUTH)};
     const header = document.querySelector('.site-header');
     const toggle = document.querySelector('.nav-toggle');
@@ -3860,6 +4630,7 @@ ${pridePageHtml()}
       closeMenu();
       if (id === 'home') {
         if (location.hash) history.pushState(null, '', location.pathname + location.search);
+        if (typeof goStep === 'function') goStep(1, false);
       } else if (location.hash !== '#' + id) {
         history.pushState(null, '', '#' + id);
       }
@@ -3919,6 +4690,8 @@ ${pridePageHtml()}
         const c = Math.round(report.tempC);
         const f = Math.round(report.tempC * 9 / 5 + 32);
         temp.textContent = c + '°C / ' + f + '°F';
+        const pillTemp = document.getElementById('cx-pill-temp');
+        if (pillTemp) pillTemp.textContent = '· ' + c + '°C';
       }
       const snowing = isSnowCode(report.code);
       const raining = !snowing && (report.precipMm >= 0.3 || isRainCode(report.code));
@@ -3999,12 +4772,15 @@ ${pridePageHtml()}
       let anchor = null;
       if (cityLink) {
         const match = tonight.cities.find((city) => city.id === cityLink[1]);
-        if (match && match.id !== homeCityId) {
+        if (match) {
+          const changed = match.id !== homeCityId;
           homeCityId = match.id;
-          nowGroup = 'dance';
-          weekendGroup = 'dance';
           try { localStorage.setItem('fd-city', match.id); } catch (err) {}
-          renderHome(true);
+          if (cxStep === 1 || changed) {
+            cxStep = 2;
+            cxSelectedId = null;
+          }
+          renderHome(changed);
         }
         current = 'home';
       } else if (raw === 'cities' || raw === 'more-cities') {
@@ -4584,15 +5360,61 @@ ${pridePageHtml()}
 
     const WEEK_DOW = [1, 2, 3, 4, 5, 6, 0];
     const WEEK_LABELS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+    const POPULAR_CITIES = ['san-francisco', 'new-york', 'miami', 'mexico-city', 'madrid', 'paris', 'london', 'sao-paulo'];
+    const DESK_SPLIT = window.matchMedia('(min-width: 960px)');
     let homeCityId = tonight.defaultCity;
-    let nowGroup = 'dance';
-    let weekendGroup = 'dance';
+    let nowGroup = 'all';
+    let weekendGroup = 'all';
+    let cxStep = 1;
+    let cxWhen = 'now';
+    let cxGroup = 'all';
+    let cxSelectedId = null;
+    let cxShowClosed = false;
+    let cxHighlightCheckin = false;
     try {
       const storedCity = localStorage.getItem('fd-city');
       if (storedCity && tonight.cities.some((city) => city.id === storedCity)) homeCityId = storedCity;
     } catch (err) {}
     const hashCity = /^#city\\/([a-z0-9-]+)$/.exec(location.hash);
-    if (hashCity && tonight.cities.some((city) => city.id === hashCity[1])) homeCityId = hashCity[1];
+    if (hashCity && tonight.cities.some((city) => city.id === hashCity[1])) {
+      homeCityId = hashCity[1];
+      cxStep = 2;
+    }
+
+    function readAnonCheckins() {
+      try {
+        const raw = JSON.parse(localStorage.getItem('fd-anon-checkins') || '{}');
+        const cutoff = Date.now() - 4 * 60 * 60 * 1000;
+        const fresh = {};
+        Object.keys(raw || {}).forEach((id) => {
+          if (raw[id] && raw[id].at >= cutoff) fresh[id] = raw[id];
+        });
+        return fresh;
+      } catch (err) {
+        return {};
+      }
+    }
+    let anonCheckins = readAnonCheckins();
+    function saveAnonCheckin(venueId, level) {
+      anonCheckins[venueId] = { level: level, at: Date.now() };
+      try { localStorage.setItem('fd-anon-checkins', JSON.stringify(anonCheckins)); } catch (err) {}
+      if (typeof account !== 'undefined' && account.user && typeof checkIn === 'function') checkIn(venueId);
+    }
+    function checkinLabelFor(venueId) {
+      const anon = anonCheckins[venueId];
+      if (anon) {
+        const text = anon.level === 'packed' ? 'Packed' : anon.level === 'ok' ? 'OK' : 'Dead';
+        return 'Checked in · ' + text + ' ✓';
+      }
+      if (typeof account !== 'undefined' && account.checkins && account.checkins.some((row) => row.venueId === venueId)) {
+        return 'Checked in ✓';
+      }
+      return 'Check In';
+    }
+    function isVenueCheckedIn(venueId) {
+      return Boolean(anonCheckins[venueId])
+        || (typeof account !== 'undefined' && account.checkins && account.checkins.some((row) => row.venueId === venueId));
+    }
 
     function peakText(hour) {
       return (hour % 12 || 12) + (hour >= 12 ? 'pm' : 'am');
@@ -4791,63 +5613,100 @@ ${pridePageHtml()}
     }
 
     function renderPicker() {
-      const list = document.getElementById('city-picker-list');
-      const query = foldName(document.getElementById('city-picker-search').value.trim());
+      const list = document.getElementById('cx-city-list');
+      const input = document.getElementById('cx-city-search');
+      if (!list || !input) return;
+      const query = foldName(input.value.trim());
       const ranked = tonight.cities.slice().sort((a, b) => {
-        const ap = a.id === account.profile.homeCity || account.cities.indexOf(a.id) !== -1;
-        const bp = b.id === account.profile.homeCity || account.cities.indexOf(b.id) !== -1;
-        if (ap !== bp) return ap ? -1 : 1;
-        if (ap && bp) {
-          if (a.id === account.profile.homeCity) return -1;
-          if (b.id === account.profile.homeCity) return 1;
-          return account.cities.indexOf(a.id) - account.cities.indexOf(b.id);
+        if (!query) {
+          const ap = typeof account !== 'undefined' && (a.id === account.profile.homeCity || account.cities.indexOf(a.id) !== -1);
+          const bp = typeof account !== 'undefined' && (b.id === account.profile.homeCity || account.cities.indexOf(b.id) !== -1);
+          if (ap !== bp) return ap ? -1 : 1;
+          const ai = POPULAR_CITIES.indexOf(a.id);
+          const bi = POPULAR_CITIES.indexOf(b.id);
+          if (ai !== -1 || bi !== -1) {
+            if (ai === -1) return 1;
+            if (bi === -1) return -1;
+            return ai - bi;
+          }
         }
         return a.name.localeCompare(b.name, 'en');
       });
       list.replaceChildren();
       let shown = 0;
       ranked.forEach((city) => {
-        if (query && foldName(city.name + ' ' + city.country).indexOf(query) === -1) return;
+        const hay = foldName(city.name + ' ' + city.country + ' ' + (city.gayborhood || ''));
+        if (query && hay.indexOf(query) === -1) return;
         shown += 1;
-        const item = document.createElement('li');
         const button = document.createElement('button');
         button.type = 'button';
+        button.className = 'cx-city-option';
+        button.setAttribute('data-pick-city', city.id);
+        const left = document.createElement('span');
+        left.className = 'cx-city-opt-left';
+        const flag = document.createElement('span');
+        flag.className = 'cx-city-opt-flag';
+        flag.textContent = city.flag || '';
+        const text = document.createElement('span');
+        text.className = 'cx-city-opt-text';
         const name = document.createElement('span');
-        name.className = 'picker-city';
-        name.textContent = city.name;
-        const place = document.createElement('span');
-        place.className = 'picker-country';
-        place.textContent = city.country;
-        button.append(name, place);
+        name.className = 'cx-city-opt-name';
+        name.textContent = city.name + ', ' + city.country;
+        const sub = document.createElement('span');
+        sub.className = 'cx-city-opt-sub';
+        sub.textContent = (city.gayborhood ? city.gayborhood + ' · ' : '') + city.venues.length + ' verified spots';
+        text.append(name, sub);
+        left.append(flag, text);
+        const arrow = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        arrow.setAttribute('class', 'cx-city-opt-arrow');
+        arrow.setAttribute('viewBox', '0 0 24 24');
+        arrow.setAttribute('fill', 'none');
+        arrow.setAttribute('stroke', 'currentColor');
+        arrow.setAttribute('stroke-width', '2');
+        arrow.setAttribute('aria-hidden', 'true');
+        const path = document.createElementNS(arrow.namespaceURI, 'path');
+        path.setAttribute('d', 'm9 6 6 6-6 6');
+        arrow.append(path);
+        button.append(left, arrow);
         button.addEventListener('click', () => chooseCity(city.id, true));
-        item.append(button);
-        list.append(item);
+        list.append(button);
       });
       if (!shown) {
-        const empty = document.createElement('li');
-        empty.className = 'picker-empty';
+        const empty = document.createElement('p');
+        empty.className = 'cx-city-empty';
         empty.textContent = 'No city matches that.';
         list.append(empty);
       }
     }
 
     function paintNow(city) {
-      const line = document.getElementById('now-line');
       const facts = document.getElementById('now-facts');
-      facts.dataset.lat = String(city.lat);
-      facts.dataset.lon = String(city.lon);
-      facts.querySelector('[data-clock]').dataset.tz = city.tz;
-      line.querySelector('[data-place]').textContent = city.name + ', ' + city.country;
-      line.querySelector('[data-flag]').textContent = city.flag;
-      facts.querySelector('[data-temp]').textContent = city.weather.temp;
-      paintSky(facts, city.weather.snowing ? 'snow' : city.weather.raining ? 'rain' : '');
+      if (facts) {
+        facts.dataset.lat = String(city.lat);
+        facts.dataset.lon = String(city.lon);
+        const clock = facts.querySelector('[data-clock]');
+        if (clock) clock.dataset.tz = city.tz;
+        const place = facts.querySelector('[data-place]');
+        if (place) place.textContent = city.name + ', ' + city.country;
+        const flag = facts.querySelector('[data-flag]');
+        if (flag) flag.textContent = city.flag || '';
+        const temp = facts.querySelector('[data-temp]');
+        if (temp) temp.textContent = city.weather.temp || '';
+        paintSky(facts, city.weather.snowing ? 'snow' : city.weather.raining ? 'rain' : '');
+      }
+      const pFlag = document.getElementById('cx-pill-flag');
+      const pName = document.getElementById('cx-pill-name');
+      const pTemp = document.getElementById('cx-pill-temp');
+      if (pFlag) pFlag.textContent = city.flag || '';
+      if (pName) pName.textContent = city.name;
+      if (pTemp) pTemp.textContent = city.weather.temp ? '· ' + city.weather.temp.split('/')[0].trim() : '';
       paintClock();
       paintWeather();
     }
 
     let homeFade = 0;
     function motionNodes() {
-      return [document.getElementById('now-line'), document.getElementById('city-rails')].filter(Boolean);
+      return [document.getElementById('city-rails')].filter(Boolean);
     }
     function renderHome(fade) {
       const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -5202,68 +6061,692 @@ ${pridePageHtml()}
       );
     }
 
+    function hasCityEvents(city) {
+      const span = weekendWindow(city.tz);
+      return (city.events || []).some((event) => overlaps(event, span.today, span.today) || overlaps(event, span.fri, span.sun));
+    }
+
+    function filterCxVenues(city, groupId, whenMode) {
+      const hour = activeHour(city);
+      const list = groupId === 'all' ? city.venues.slice() : city.venues.filter((venue) => inGroup(venue, groupId));
+      if (whenMode === 'weekend') {
+        return {
+          open: list.filter((venue) => venue.weekend.percent > 0).sort((a, b) => b.weekend.percent - a.weekend.percent || a.name.localeCompare(b.name)),
+          closed: list.filter((venue) => venue.weekend.percent === 0).sort((a, b) => a.name.localeCompare(b.name)),
+        };
+      }
+      return {
+        open: list.filter((venue) => venue.open[hour]).sort((a, b) => b.curve[hour] - a.curve[hour] || a.name.localeCompare(b.name)),
+        closed: list.filter((venue) => !venue.open[hour]).sort((a, b) => a.name.localeCompare(b.name)),
+      };
+    }
+
+    function groupNameFor(id) {
+      if (id === 'all') return 'Show me all!';
+      if (id === 'events') return 'Events';
+      const found = cxGroups.find((g) => g.id === id);
+      return found ? found.name : 'All';
+    }
+
+    function goStep(step, scrollTop = true) {
+      cxStep = step;
+      cxHighlightCheckin = false;
+      closeSheet();
+      closeCheckInSheet();
+      paintHome();
+      if (scrollTop) window.scrollTo({ top: 0, left: 0, behavior: 'smooth' });
+    }
+
+    function paintSubbar(city) {
+      const labels = { 1: 'Step 1 of 3 · Location', 2: 'Step 2 of 3 · Mood', 3: 'Step 3 of 3 · Plan your fun' };
+      const stepLabel = document.getElementById('cx-step-label');
+      if (stepLabel) stepLabel.textContent = labels[cxStep] || labels[1];
+      [1, 2, 3].forEach((n) => {
+        const dot = document.getElementById('cx-dot-' + n);
+        if (!dot) return;
+        dot.classList.toggle('is-active', n === cxStep);
+        dot.classList.toggle('is-done', n < cxStep);
+      });
+      const crumbs = document.getElementById('cx-breadcrumbs');
+      if (crumbs) {
+        crumbs.replaceChildren();
+        const items = [
+          { n: 1, text: cxStep > 1 ? (city.flag ? city.flag + ' ' : '') + city.name : '1. Choose city' },
+          { n: 2, text: cxStep > 2 ? groupNameFor(cxGroup) : '2. Pick mood' },
+          { n: 3, text: '3. Plan your fun' },
+        ];
+        items.forEach((item, idx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'cx-crumb' + (cxStep === item.n ? ' is-active' : item.n < cxStep ? ' is-done' : '');
+          btn.textContent = item.text;
+          btn.addEventListener('click', () => {
+            if (item.n === 3 && cxStep === 1) {
+              cxGroup = 'all';
+            }
+            goStep(item.n, true);
+          });
+          crumbs.append(btn);
+          if (idx < 2) {
+            const sep = document.createElement('span');
+            sep.className = 'cx-crumb-sep';
+            sep.textContent = '→';
+            crumbs.append(sep);
+          }
+        });
+      }
+      document.querySelectorAll('[data-cx-when]').forEach((btn) => {
+        const on = btn.getAttribute('data-cx-when') === cxWhen;
+        btn.classList.toggle('is-on', on);
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+
+    function paintStep2(city) {
+      const grid = document.getElementById('cx-mood-grid');
+      const allWrap = document.getElementById('cx-mood-all-wrap');
+      const sub = document.getElementById('cx-mood-sub');
+      if (!grid || !allWrap) return;
+      if (sub) {
+        sub.textContent = cxWhen === 'weekend'
+          ? 'Counts preview verified weekend spots in ' + city.name + '.'
+          : 'Live counts preview how many verified spots are open right now in ' + city.name + '.';
+      }
+      grid.replaceChildren();
+      const showEvents = hasCityEvents(city);
+      const list = cxGroups.slice();
+      if (showEvents) {
+        list.push({ id: 'events', name: 'Events', icon: 'fire', copy: 'Pride dates overlapping today or this weekend.' });
+      }
+      list.forEach((g) => {
+        const card = document.createElement('button');
+        card.type = 'button';
+        let total = 0;
+        let openCount = 0;
+        if (g.id === 'events') {
+          const span = weekendWindow(city.tz);
+          const evs = (city.events || []).filter((e) => overlaps(e, span.today, span.today) || overlaps(e, span.fri, span.sun));
+          total = evs.length;
+          openCount = evs.length;
+        } else {
+          const filtered = filterCxVenues(city, g.id, cxWhen);
+          openCount = filtered.open.length;
+          total = filtered.open.length + filtered.closed.length;
+        }
+        const empty = total === 0;
+        card.className = 'cx-mood-card' + (empty ? ' is-empty' : '');
+        const left = document.createElement('span');
+        left.className = 'cx-mood-left';
+        const iconWrap = document.createElement('span');
+        iconWrap.className = 'cx-mood-icon' + (g.id === 'sexy' ? ' is-sexy' : '');
+        iconWrap.innerHTML = cxIcons[g.icon] || '';
+        const text = document.createElement('span');
+        const title = document.createElement('span');
+        title.className = 'cx-mood-title';
+        title.textContent = g.name;
+        const desc = document.createElement('span');
+        desc.className = 'cx-mood-desc';
+        desc.textContent = g.copy || '';
+        text.append(title, desc);
+        left.append(iconWrap, text);
+        const pill = document.createElement('span');
+        const live = !empty && (openCount > 0 || cxWhen === 'weekend');
+        pill.className = 'cx-mood-pill' + (live ? ' is-live' : '');
+        pill.textContent = empty
+          ? '0 spots yet'
+          : (cxWhen === 'weekend'
+            ? total + (total === 1 ? ' spot' : ' spots')
+            : (openCount > 0 ? openCount + ' open now' : total + ' open later'));
+        card.append(left, pill);
+        card.addEventListener('click', () => {
+          cxGroup = g.id;
+          cxSelectedId = null;
+          cxShowClosed = false;
+          goStep(3, true);
+        });
+        grid.append(card);
+      });
+
+      allWrap.replaceChildren();
+      const allFiltered = filterCxVenues(city, 'all', cxWhen);
+      const allBtn = document.createElement('button');
+      allBtn.type = 'button';
+      allBtn.className = 'cx-mood-all';
+      const allLeft = document.createElement('span');
+      allLeft.className = 'cx-mood-left';
+      const allIcon = document.createElement('span');
+      allIcon.className = 'cx-mood-icon';
+      allIcon.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>';
+      const allText = document.createElement('span');
+      const allTitle = document.createElement('span');
+      allTitle.className = 'cx-mood-title';
+      allTitle.textContent = 'Show me all!';
+      const allDesc = document.createElement('span');
+      allDesc.className = 'cx-mood-desc';
+      allDesc.textContent = 'Rank every open spot across all scenes';
+      allText.append(allTitle, allDesc);
+      allLeft.append(allIcon, allText);
+      const allPill = document.createElement('span');
+      allPill.className = 'cx-mood-pill';
+      allPill.textContent = cxWhen === 'weekend'
+        ? city.venues.length + ' spots →'
+        : allFiltered.open.length + ' open now →';
+      allBtn.append(allLeft, allPill);
+      allBtn.addEventListener('click', () => {
+        cxGroup = 'all';
+        cxSelectedId = null;
+        cxShowClosed = false;
+        goStep(3, true);
+      });
+      allWrap.append(allBtn);
+    }
+
+    function paintMoodChips(city) {
+      const host = document.getElementById('cx-mood-chips');
+      if (!host) return;
+      const showEvents = hasCityEvents(city);
+      if (!showEvents && cxGroup === 'events') cxGroup = 'all';
+      host.replaceChildren();
+      const entries = cxGroups.map((g) => ({ id: g.id, name: g.name }));
+      if (showEvents) entries.push({ id: 'events', name: 'Events' });
+      entries.push({ id: 'all', name: 'Show all' });
+      entries.forEach((entry) => {
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = 'cx-chip';
+        chip.setAttribute('data-cx-chip', entry.id);
+        chip.setAttribute('aria-pressed', cxGroup === entry.id ? 'true' : 'false');
+        chip.textContent = entry.name;
+        chip.addEventListener('click', () => {
+          cxGroup = entry.id;
+          cxSelectedId = null;
+          cxShowClosed = false;
+          cxHighlightCheckin = false;
+          paintLists();
+        });
+        host.append(chip);
+      });
+    }
+
+    function buildVenueCardEl(venue, city, hour, isWeekend) {
+      const li = document.createElement('li');
+      const card = document.createElement('article');
+      const selected = DESK_SPLIT.matches && cxSelectedId === venue.id;
+      card.className = 'cx-venue-card' + (selected ? ' is-selected' : '');
+      card.setAttribute('data-venue', venue.id);
+      const percent = isWeekend ? venue.weekend.percent : venue.curve[hour];
+      const note = bandLabel(percent);
+      const statusLine = cardStatus(venue, isWeekend ? 'weekend' : 'tonight');
+      const openNow = Boolean(venue.open[hour]);
+
+      const hit = document.createElement('button');
+      hit.type = 'button';
+      hit.className = 'cx-card-hit';
+      const top = document.createElement('div');
+      top.className = 'cx-card-top';
+      const titleWrap = document.createElement('div');
+      titleWrap.className = 'cx-card-title-wrap';
+      const h3 = document.createElement('h3');
+      h3.className = 'cx-card-name';
+      h3.textContent = venue.name;
+      if (here && distanceKm(here, city) <= 50 && typeof venue.lat === 'number' && typeof venue.lon === 'number') {
+        const dist = document.createElement('span');
+        dist.className = 'tonight-distance';
+        dist.textContent = ' · ' + distanceLabel(distanceKm(here, venue));
+        h3.append(dist);
+      }
+      const sub = document.createElement('p');
+      sub.className = 'cx-card-sub';
+      sub.textContent = venue.area ? venue.cat + ' · ' + venue.area : venue.cat;
+      titleWrap.append(h3, sub);
+
+      const score = document.createElement('div');
+      score.className = 'cx-card-score';
+      const badge = document.createElement('span');
+      badge.className = 'forecast-badge';
+      badge.textContent = percent + '%';
+      const band = document.createElement('span');
+      band.className = 'forecast-note';
+      band.textContent = note;
+      score.append(badge, band);
+      top.append(titleWrap, score);
+      hit.append(top);
+
+      if (!isWeekend && venue.live && Number.isInteger(venue.live.count)) {
+        appendLiveLine(hit, venue);
+      } else {
+        const pat = document.createElement('p');
+        pat.className = 'cx-pattern-line';
+        pat.textContent = isWeekend
+          ? 'Weekend pattern · no live count'
+          : (venue.conf === 'low' ? 'Usual for this hour · no live count' : 'Live signals in');
+        hit.append(pat);
+      }
+
+      const hrs = document.createElement('p');
+      hrs.className = 'cx-card-hours';
+      hrs.textContent = statusLine;
+      hit.append(hrs);
+
+      const concepts = (venue.features || []).slice(0, 3);
+      if (concepts.length) {
+        const row = document.createElement('span');
+        row.className = 'tonight-concepts';
+        concepts.forEach((f) => {
+          const pill = document.createElement('span');
+          pill.textContent = f;
+          row.append(pill);
+        });
+        hit.append(row);
+      }
+
+      hit.addEventListener('click', () => {
+        cxSelectedId = venue.id;
+        cxHighlightCheckin = false;
+        if (DESK_SPLIT.matches) paintLists();
+        else openSheet(venue.id, percent + '%');
+      });
+      card.append(hit);
+
+      const actions = document.createElement('div');
+      actions.className = 'cx-card-actions';
+      if (!isWeekend && openNow) {
+        const ci = document.createElement('button');
+        ci.type = 'button';
+        ci.className = 'cx-checkin-pill check-in' + (isVenueCheckedIn(venue.id) ? ' is-on' : '');
+        ci.setAttribute('data-checkin', venue.id);
+        ci.textContent = checkinLabelFor(venue.id);
+        ci.addEventListener('click', (event) => {
+          event.stopPropagation();
+          if (DESK_SPLIT.matches) {
+            cxSelectedId = venue.id;
+            cxHighlightCheckin = true;
+            paintLists();
+          } else {
+            openCheckInSheet(venue);
+          }
+        });
+        actions.append(ci);
+      } else {
+        const sp = document.createElement('span');
+        sp.className = 'cx-card-sub';
+        sp.textContent = venue.verified ? 'Verified hours' : 'Schedule note';
+        actions.append(sp);
+      }
+      const more = document.createElement('button');
+      more.type = 'button';
+      more.className = 'cx-card-more';
+      more.textContent = 'Hours & curve →';
+      more.addEventListener('click', (event) => {
+        event.stopPropagation();
+        cxSelectedId = venue.id;
+        cxHighlightCheckin = false;
+        if (DESK_SPLIT.matches) paintLists();
+        else openSheet(venue.id, percent + '%');
+      });
+      actions.append(more);
+      card.append(actions);
+      li.append(card);
+      return li;
+    }
+
+    function paintInspector(city, venue) {
+      const host = document.getElementById('cx-inspector');
+      if (!host) return;
+      host.replaceChildren();
+      if (!venue) {
+        const empty = document.createElement('div');
+        empty.className = 'cx-inspector-card';
+        empty.innerHTML = '<p class="cx-insp-title" style="font-size:16px">Select a spot to inspect</p><p class="cx-insp-addr">See its 24-hour busyness curve, verified hours, sources, and 1-tap anonymous Check-In.</p>';
+        host.append(empty);
+        return;
+      }
+      const hour = activeHour(city);
+      const isWeekend = cxWhen === 'weekend';
+      const percent = isWeekend ? venue.weekend.percent : venue.curve[hour];
+      const closedNow = !venue.open[hour];
+      const card = document.createElement('div');
+      card.className = 'cx-inspector-card';
+
+      const top = document.createElement('div');
+      top.className = 'cx-insp-top';
+      const left = document.createElement('div');
+      const cat = document.createElement('p');
+      cat.className = 'cx-insp-cat';
+      cat.textContent = venue.area ? venue.cat + ' · ' + venue.area : venue.cat;
+      const title = document.createElement('h3');
+      title.className = 'cx-insp-title';
+      title.textContent = venue.name;
+      left.append(cat, title);
+      if (venue.addr) {
+        const addr = document.createElement('p');
+        addr.className = 'cx-insp-addr';
+        addr.textContent = venue.addr;
+        left.append(addr);
+      }
+      const right = document.createElement('div');
+      right.className = 'cx-insp-score';
+      const badge = document.createElement('span');
+      badge.className = 'forecast-badge';
+      badge.textContent = percent + '%';
+      const band = document.createElement('span');
+      band.className = 'forecast-note';
+      band.textContent = bandLabel(percent);
+      right.append(badge, band);
+      top.append(left, right);
+      card.append(top);
+
+      const status = document.createElement('p');
+      status.className = 'cx-insp-status';
+      status.textContent = hoursLabel(venue.hours, city.tz);
+      card.append(status);
+      if (!closedNow) appendLiveLine(card, venue);
+
+      const explain = document.createElement('p');
+      explain.className = 'forecast-explain';
+      explain.textContent = closedNow
+        ? 'Closed right now, so this is not a live crowd.'
+        : (venue.conf === 'low'
+          ? 'How busy it usually is at this hour. Not a live count.'
+          : 'Expected busyness right now.');
+      card.append(explain);
+
+      const todayLabel = document.createElement('p');
+      todayLabel.className = 'rank-note';
+      todayLabel.textContent = 'Today';
+      card.append(todayLabel, curveSvg(venue.curve, hour));
+
+      const weekLabel = document.createElement('p');
+      weekLabel.className = 'rank-note';
+      weekLabel.textContent = 'This week';
+      card.append(weekLabel, weekSvg(venue.week, city.weekday));
+
+      if (!closedNow) {
+        const ciBox = document.createElement('div');
+        ciBox.className = 'cx-ci-box' + (cxHighlightCheckin ? ' is-highlight' : '');
+        const head = document.createElement('div');
+        head.className = 'cx-ci-head';
+        const strong = document.createElement('strong');
+        strong.textContent = 'There right now? Anonymous Check-In';
+        const hint = document.createElement('span');
+        hint.textContent = anonCheckins[venue.id] ? 'Logged ✓' : 'No account needed';
+        head.append(strong, hint);
+        const grid = document.createElement('div');
+        grid.className = 'cx-ci-grid';
+        [
+          { id: 'dead', emoji: '🧊', label: 'Dead', sub: 'Easy seat' },
+          { id: 'ok', emoji: '✨', label: 'OK', sub: 'Good buzz' },
+          { id: 'packed', emoji: '🔥', label: 'Packed', sub: 'Full floor' },
+        ].forEach((opt) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'cx-ci-opt' + (anonCheckins[venue.id] && anonCheckins[venue.id].level === opt.id ? ' is-picked' : '');
+          btn.innerHTML = '<span>' + opt.emoji + ' ' + opt.label + '</span><small>' + opt.sub + '</small>';
+          btn.addEventListener('click', () => {
+            saveAnonCheckin(venue.id, opt.id);
+            cxHighlightCheckin = false;
+            if (typeof toast === 'function') toast('Anonymous check-in saved for ' + venue.name + '.');
+            paintLists();
+          });
+          grid.append(btn);
+        });
+        ciBox.append(head, grid);
+        card.append(ciBox);
+      }
+
+      const actions = document.createElement('div');
+      actions.className = 'sheet-actions';
+      actions.style.marginTop = '1rem';
+      const gate = document.createElement('div');
+      gate.className = 'inline-auth';
+      gate.hidden = true;
+      const fav = document.createElement('button');
+      fav.type = 'button';
+      fav.setAttribute('data-action', 'favorite');
+      fav.setAttribute('data-save', venue.id);
+      fav.textContent = '+ Favorite';
+      fav.classList.toggle('is-on', savedIds().indexOf(venue.id) !== -1);
+      fav.addEventListener('click', () => {
+        if (!requireLogin(gate, 'favorite', venue.id)) return;
+        toggleVenue(venue.id);
+        gate.hidden = true;
+        gate.replaceChildren();
+        paintLists();
+      });
+      const rev = document.createElement('button');
+      rev.type = 'button';
+      rev.setAttribute('data-action', 'review');
+      rev.textContent = '+ Review';
+      rev.addEventListener('click', () => {
+        if (!requireLogin(gate, 'review', venue.id)) return;
+        showReviewForm(gate, venue.id);
+      });
+      actions.append(fav, rev);
+      card.append(actions, gate);
+
+      if (venue.verified) {
+        const verified = document.createElement('p');
+        verified.className = 'verified';
+        verified.textContent = venue.sourcesCount ? 'verified · ' + venue.sourcesCount + ' sources cited' : 'verified';
+        card.append(verified);
+      }
+      if (venue.features.length) {
+        const fl = document.createElement('p');
+        fl.className = 'sheet-section';
+        fl.textContent = 'From reviews';
+        const ul = document.createElement('ul');
+        ul.className = 'features';
+        venue.features.slice(0, 5).forEach((f) => {
+          const li = document.createElement('li');
+          li.textContent = f;
+          ul.append(li);
+        });
+        card.append(fl, ul);
+      }
+      if (venue.addr) {
+        const query = encodeURIComponent(venue.name + ' ' + venue.addr);
+        const ml = document.createElement('p');
+        ml.className = 'sheet-section is-map';
+        ml.textContent = 'Find it in the map';
+        const maps = document.createElement('p');
+        maps.className = 'maps';
+        const g = document.createElement('a');
+        g.href = 'https://www.google.com/maps/search/?api=1&query=' + query;
+        g.target = '_blank';
+        g.rel = 'noopener noreferrer';
+        g.textContent = 'Google Maps';
+        const a = document.createElement('a');
+        a.href = 'https://maps.apple.com/?q=' + query;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.textContent = 'Apple Maps';
+        maps.append(g, a);
+        card.append(ml, maps);
+      }
+      host.append(card);
+    }
+
+    function openCheckInSheet(venue) {
+      const body = document.getElementById('checkin-body');
+      const back = document.getElementById('checkin-back');
+      if (!body || !back) return;
+      body.replaceChildren();
+      const kicker = document.createElement('p');
+      kicker.className = 'cx-insp-cat';
+      kicker.textContent = 'Anonymous Check-In';
+      const title = document.createElement('h3');
+      title.id = 'ci-title';
+      title.className = 'cx-insp-title';
+      title.style.fontSize = '20px';
+      title.textContent = 'How’s ' + venue.name + ' right now?';
+      const sub = document.createElement('p');
+      sub.className = 'cx-insp-addr';
+      sub.textContent = 'One tap, no account needed. Aggregated anonymously to sharpen tonight’s forecast.';
+      const grid = document.createElement('div');
+      grid.className = 'cx-ci-grid';
+      grid.style.marginTop = '1rem';
+      [
+        { id: 'dead', emoji: '🧊', label: 'Dead', sub: 'Easy seat' },
+        { id: 'ok', emoji: '✨', label: 'OK', sub: 'Good buzz' },
+        { id: 'packed', emoji: '🔥', label: 'Packed', sub: 'Full floor' },
+      ].forEach((opt) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'cx-ci-opt' + (anonCheckins[venue.id] && anonCheckins[venue.id].level === opt.id ? ' is-picked' : '');
+        btn.innerHTML = '<span>' + opt.emoji + ' ' + opt.label + '</span><small>' + opt.sub + '</small>';
+        btn.addEventListener('click', () => {
+          saveAnonCheckin(venue.id, opt.id);
+          closeCheckInSheet();
+          if (typeof toast === 'function') toast('Thanks! Anonymous report logged for ' + venue.name + '.');
+          paintLists();
+        });
+        grid.append(btn);
+      });
+      const cancel = document.createElement('button');
+      cancel.type = 'button';
+      cancel.className = 'cx-btn-dark';
+      cancel.style.width = '100%';
+      cancel.style.marginTop = '1rem';
+      cancel.style.background = '#f4f4f7';
+      cancel.style.color = '#6b6b76';
+      cancel.textContent = 'Cancel';
+      cancel.addEventListener('click', closeCheckInSheet);
+      body.append(kicker, title, sub, grid, cancel);
+      back.hidden = false;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) back.classList.add('is-on');
+      else requestAnimationFrame(() => back.classList.add('is-on'));
+    }
+
+    function closeCheckInSheet() {
+      const back = document.getElementById('checkin-back');
+      if (!back || back.hidden) return;
+      back.classList.remove('is-on');
+      const finish = () => { back.hidden = true; };
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) finish();
+      else window.setTimeout(finish, 240);
+    }
+
     function paintLists() {
       const city = homeCity();
       const hour = activeHour(city);
-      const span = weekendWindow(city.tz);
-      paintEventChips(city);
-      paintGroups(document.getElementById('vibe-row'), nowGroup);
-      paintGroups(document.getElementById('weekend-groups'), weekendGroup);
-      document.getElementById('weekend-peak').hidden = weekendGroup === 'events';
-      const events = withCity(city).sort((a, b) => a.start.localeCompare(b.start) || a.name.localeCompare(b.name));
-      const cards = events.map((event) => ({ name: event.name, start: event.start, end: event.end, source: event.source }));
-      const tonightEvents = cards.filter((event) => overlaps(event, span.today, span.today));
-      const weekendEvents = cards.filter((event) => overlaps(event, span.fri, span.sun));
-      if (nowGroup === 'events') {
-        fillEvents(document.getElementById('tonight-list'), tonightEvents, cards, span.today, span.today, span.today);
-        paintClosedList(document.getElementById('closed-list'), [], 'Closed');
-      } else {
-        const nowShown = city.venues.filter((venue) => inGroup(venue, nowGroup));
-        fillRail(document.getElementById('tonight-list'), nowShown.filter((venue) => venue.open[hour]).sort((a, b) => b.curve[hour] - a.curve[hour]), (venue) => ({
-          percent: venue.curve[hour],
-          note: bandLabel(venue.curve[hour]),
-          line: cardStatus(venue, 'tonight'),
-        }), true, true);
-        paintClosedList(document.getElementById('closed-list'), nowShown.filter((venue) => !venue.open[hour]).sort((a, b) => a.name.localeCompare(b.name)), 'Closed');
+      const isWeekend = cxWhen === 'weekend';
+      paintSubbar(city);
+      paintStep2(city);
+      paintMoodChips(city);
+
+      const meta = document.getElementById('cx-results-meta');
+      if (meta) {
+        meta.textContent = isWeekend
+          ? city.weekend + ' · ranked by weekend peak'
+          : (document.querySelector('#now-facts [data-day]')?.textContent || '') + ' · ' + (document.querySelector('#now-facts [data-clock]')?.textContent || '');
       }
-      if (weekendGroup === 'events') {
-        fillEvents(document.getElementById('weekend-list'), weekendEvents, cards, span.today, span.fri, span.sun);
-        paintClosedList(document.getElementById('weekend-closed'), [], 'Closed this weekend');
-      } else {
-        const weekendShown = city.venues.filter((venue) => inGroup(venue, weekendGroup));
-        fillRail(document.getElementById('weekend-list'), weekendShown.filter((venue) => venue.weekend.percent > 0).sort((a, b) => b.weekend.percent - a.weekend.percent), (venue) => ({
-          percent: venue.weekend.percent,
-          note: bandLabel(venue.weekend.percent),
-          line: cardStatus(venue, 'weekend'),
-        }), false, false);
-        paintClosedList(document.getElementById('weekend-closed'), weekendShown.filter((venue) => venue.weekend.percent === 0).sort((a, b) => a.name.localeCompare(b.name)), 'Closed this weekend');
+
+      const listHost = document.getElementById('tonight-list');
+      const closedWrap = document.getElementById('cx-closed-wrap');
+      const closedList = document.getElementById('closed-list');
+      const closedTitle = document.getElementById('cx-closed-title');
+      const closedArrow = document.getElementById('cx-closed-arrow');
+      if (!listHost) return;
+
+      if (cxGroup === 'events') {
+        const span = weekendWindow(city.tz);
+        const events = withCity(city).sort((a, b) => a.start.localeCompare(b.start) || a.name.localeCompare(b.name));
+        const cards = events.map((event) => ({ name: event.name, start: event.start, end: event.end, source: event.source }));
+        const matched = isWeekend
+          ? cards.filter((event) => overlaps(event, span.fri, span.sun))
+          : cards.filter((event) => overlaps(event, span.today, span.today));
+        fillEvents(listHost, matched, cards, span.today, isWeekend ? span.fri : span.today, isWeekend ? span.sun : span.today);
+        if (closedWrap) closedWrap.hidden = true;
+        paintInspector(city, null);
+        return;
       }
-      document.getElementById('weekend-dates').textContent = city.weekend;
+
+      const { open, closed } = filterCxVenues(city, cxGroup, cxWhen);
+      const pool = open.concat(closed);
+      let selected = pool.find((v) => v.id === cxSelectedId) || open[0] || closed[0] || null;
+      cxSelectedId = selected ? selected.id : null;
+
+      listHost.replaceChildren();
+      if (open.length) {
+        const ol = document.createElement('ol');
+        ol.className = 'cx-card-list';
+        open.forEach((venue) => ol.append(buildVenueCardEl(venue, city, hour, isWeekend)));
+        listHost.append(ol);
+      } else {
+        const empty = document.createElement('div');
+        empty.className = 'cx-empty-card';
+        const hasAnyInCat = closed.length > 0;
+        const h3 = document.createElement('h3');
+        h3.textContent = isWeekend ? 'Nothing listed in this category yet' : 'Nothing open in this category right now';
+        const p = document.createElement('p');
+        p.textContent = !hasAnyInCat
+          ? 'We haven’t verified a ' + groupNameFor(cxGroup) + ' spot in ' + city.name + ' yet.'
+          : 'Switch to Weekend to preview peak schedules, or browse all open spots.';
+        const acts = document.createElement('div');
+        acts.className = 'cx-empty-actions';
+        if (!isWeekend && hasAnyInCat) {
+          const wk = document.createElement('button');
+          wk.type = 'button';
+          wk.className = 'cx-btn-dark';
+          wk.textContent = 'See Weekend';
+          wk.addEventListener('click', () => { cxWhen = 'weekend'; paintLists(); });
+          acts.append(wk);
+        }
+        if (cxGroup !== 'all') {
+          const all = document.createElement('button');
+          all.type = 'button';
+          all.className = 'cx-btn-outline';
+          all.textContent = 'Show me all';
+          all.addEventListener('click', () => { cxGroup = 'all'; cxSelectedId = null; paintLists(); });
+          acts.append(all);
+        }
+        empty.append(h3, p, acts);
+        listHost.append(empty);
+      }
+
+      if (closedWrap && closedList) {
+        if (!closed.length) {
+          closedWrap.hidden = true;
+        } else {
+          closedWrap.hidden = false;
+          if (closedTitle) closedTitle.textContent = (isWeekend ? 'Closed this weekend' : 'Closed right now') + ' (' + closed.length + ')';
+          if (closedArrow) closedArrow.textContent = cxShowClosed ? 'Hide ▲' : 'Show ▼';
+          const toggleBtn = document.getElementById('cx-closed-toggle');
+          if (toggleBtn) toggleBtn.setAttribute('aria-expanded', cxShowClosed ? 'true' : 'false');
+          paintClosedList(closedList, closed, '');
+          closedList.hidden = !cxShowClosed;
+        }
+      }
+
+      paintInspector(city, selected);
     }
 
     function paintHome() {
       const city = homeCity();
+      const s1 = document.getElementById('cx-step-1');
+      const s2 = document.getElementById('cx-step-2');
+      const s3 = document.getElementById('cx-step-3');
+      if (s1) s1.hidden = cxStep !== 1;
+      if (s2) s2.hidden = cxStep !== 2;
+      if (s3) s3.hidden = cxStep !== 3;
+      renderPicker();
       paintNow(city);
       paintLists();
       paintForYou();
       paintOutlook();
-      if (!document.getElementById('city-picker').hidden) renderPicker();
     }
 
     function chooseCity(id) {
-      const same = id === homeCityId;
       homeCityId = id;
-      nowGroup = 'dance';
-      weekendGroup = 'dance';
+      cxStep = 2;
+      cxSelectedId = null;
+      cxShowClosed = false;
+      cxHighlightCheckin = false;
       try { localStorage.setItem('fd-city', id); } catch (err) {}
-      closePicker();
       closeSheet();
+      closeCheckInSheet();
       const next = '#city/' + id;
-      if (location.hash !== next) location.hash = next;
-      if (same) {
-        window.scrollTo({ top: 0, left: 0, behavior: 'smooth' });
-        return;
-      }
+      if (location.hash !== next) history.pushState(null, '', next);
       renderHome(true);
     }
 
@@ -5407,7 +6890,8 @@ ${pridePageHtml()}
         armSheet('review');
         showReviewForm(gate, venue.id);
       });
-      actions.append(favorite, check, review);
+      if (closedNow) actions.append(favorite, review);
+      else actions.append(favorite, check, review);
       const title = document.createElement('h3');
       title.id = 'sheet-title';
       title.textContent = venue.name;
@@ -5503,81 +6987,114 @@ ${pridePageHtml()}
     }
 
     function openPicker() {
-      const picker = document.getElementById('city-picker');
-      document.getElementById('now-line').setAttribute('aria-expanded', 'true');
-      picker.hidden = false;
-      renderPicker();
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) picker.classList.add('is-on');
-      else requestAnimationFrame(() => picker.classList.add('is-on'));
-      const input = document.getElementById('city-picker-search');
-      window.setTimeout(() => {
-        if (picker.hidden) return;
-        input.focus();
-        input.select();
-      }, 0);
+      goStep(1, true);
+      const input = document.getElementById('cx-city-search');
+      if (input) window.setTimeout(() => input.focus(), 60);
     }
 
-    function closePicker() {
-      const picker = document.getElementById('city-picker');
-      if (picker.hidden) return;
-      document.getElementById('now-line').setAttribute('aria-expanded', 'false');
-      picker.classList.remove('is-on');
-      const finish = () => { picker.hidden = true; };
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) finish();
-      else window.setTimeout(finish, 180);
-    }
+    function closePicker() {}
 
     function onVenueClick(event) {
-      if (event.target.closest('.check-in, .inline-auth, .card-actions')) return;
+      if (event.target.closest('.check-in, .inline-auth, .card-actions, .cx-card-actions')) return;
       const row = event.target.closest('[data-venue]');
       if (!row) return;
+      const id = row.getAttribute('data-venue');
+      if (DESK_SPLIT.matches) {
+        cxSelectedId = id;
+        cxHighlightCheckin = false;
+        paintLists();
+        return;
+      }
       const badge = row.querySelector('.forecast-badge');
-      openSheet(row.getAttribute('data-venue'), badge ? badge.textContent : '');
+      openSheet(id, badge ? badge.textContent : '');
     }
 
-    document.getElementById('tonight-list').addEventListener('click', onVenueClick);
-    document.getElementById('for-you-list').addEventListener('click', onVenueClick);
-    document.getElementById('closed-list').addEventListener('click', onVenueClick);
-    document.getElementById('weekend-list').addEventListener('click', onVenueClick);
-    document.getElementById('weekend-closed').addEventListener('click', onVenueClick);
-    document.getElementById('city-rails').addEventListener('mousedown', (event) => {
-      if (event.target.closest('[data-group]')) event.preventDefault();
+    const forYouList = document.getElementById('for-you-list');
+    if (forYouList) forYouList.addEventListener('click', onVenueClick);
+    const closedListEl = document.getElementById('closed-list');
+    if (closedListEl) closedListEl.addEventListener('click', onVenueClick);
+
+    const cxCitySearch = document.getElementById('cx-city-search');
+    if (cxCitySearch) {
+      cxCitySearch.addEventListener('input', renderPicker);
+      cxCitySearch.form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const first = document.querySelector('#cx-city-list button');
+        if (first) first.click();
+      });
+    }
+
+    const cxUseLoc = document.getElementById('cx-use-location');
+    if (cxUseLoc) {
+      cxUseLoc.addEventListener('click', () => {
+        if (!navigator.geolocation) {
+          if (typeof toast === 'function') toast('Location unavailable in this browser — pick a city instead.');
+          return;
+        }
+        const label = cxUseLoc.querySelector('span');
+        if (label) label.textContent = 'Finding your nearest city…';
+        navigator.geolocation.getCurrentPosition((pos) => {
+          here = { lat: pos.coords.latitude, lon: pos.coords.longitude };
+          const nearest = tonight.cities.slice().sort((a, b) => distanceKm(here, a) - distanceKm(here, b))[0];
+          if (label) label.textContent = 'Use my current location';
+          if (nearest) {
+            chooseCity(nearest.id);
+            if (typeof toast === 'function') toast('Located: ' + nearest.name + ' (used once on device)');
+          }
+        }, () => {
+          if (label) label.textContent = 'Use my current location';
+          if (typeof toast === 'function') toast('Couldn’t read location — pick a city below.');
+        }, { enableHighAccuracy: false, timeout: 8000, maximumAge: 300000 });
+      });
+    }
+
+    const cxStartOver = document.getElementById('cx-start-over');
+    if (cxStartOver) cxStartOver.addEventListener('click', () => {
+      if (cxCitySearch) cxCitySearch.value = '';
+      if (location.hash) history.pushState(null, '', location.pathname + location.search);
+      goStep(1, true);
     });
-    document.getElementById('city-rails').addEventListener('click', (event) => {
-      const chip = event.target.closest('[data-group]');
-      if (!chip) return;
-      const id = chip.getAttribute('data-group');
-      const weekend = Boolean(chip.closest('#weekend-groups'));
-      if (weekend) weekendGroup = id;
-      else nowGroup = id;
-      paintLists();
+    const cxChange2 = document.getElementById('cx-change-city-2');
+    if (cxChange2) cxChange2.addEventListener('click', openPicker);
+    const cxChange3 = document.getElementById('cx-change-city-3');
+    if (cxChange3) cxChange3.addEventListener('click', openPicker);
+
+    document.querySelectorAll('[data-cx-when]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        cxWhen = btn.getAttribute('data-cx-when') === 'weekend' ? 'weekend' : 'now';
+        cxHighlightCheckin = false;
+        paintLists();
+      });
     });
-    document.getElementById('now-line').addEventListener('mousedown', (event) => {
-      event.preventDefault();
+
+    const cxClosedToggle = document.getElementById('cx-closed-toggle');
+    if (cxClosedToggle) {
+      cxClosedToggle.addEventListener('click', () => {
+        cxShowClosed = !cxShowClosed;
+        paintLists();
+      });
+    }
+
+    DESK_SPLIT.addEventListener('change', () => {
+      if (cxStep === 3) paintLists();
     });
-    document.getElementById('now-line').addEventListener('click', () => {
-      if (document.getElementById('city-picker').hidden) openPicker();
-      else closePicker();
-    });
-    document.getElementById('city-picker-search').addEventListener('input', renderPicker);
-    document.getElementById('city-picker-search').form.addEventListener('submit', (event) => {
-      event.preventDefault();
-      const button = document.querySelector('#city-picker-list button');
-      if (button) button.click();
-    });
-    document.addEventListener('click', (event) => {
-      const picker = document.getElementById('city-picker');
-      if (picker.hidden) return;
-      if (event.target.closest('.now-bar')) return;
-      closePicker();
-    });
+
     document.getElementById('sheet-back').addEventListener('click', (event) => {
       if (event.target.id === 'sheet-back') closeSheet();
     });
+    const checkinBack = document.getElementById('checkin-back');
+    if (checkinBack) {
+      checkinBack.addEventListener('click', (event) => {
+        if (event.target.id === 'checkin-back') closeCheckInSheet();
+      });
+    }
+    const checkinHandle = document.getElementById('checkin-handle');
+    if (checkinHandle) checkinHandle.addEventListener('click', closeCheckInSheet);
+
     document.addEventListener('keydown', (event) => {
       if (event.key !== 'Escape') return;
       closeSheet();
-      closePicker();
+      closeCheckInSheet();
       closeAccount();
     });
     const sheetHandle = document.getElementById('sheet-handle');
@@ -5619,40 +7136,13 @@ ${pridePageHtml()}
 
     /* ACCOUNT */
     renderHome(false);
-    let railsEntered = false;
-    const riseObserver = new IntersectionObserver((entries) => {
-      if (railsEntered || !entries.some((entry) => entry.isIntersecting)) return;
-      railsEntered = true;
-      document.querySelectorAll('#tonight-list .tonight-row, #weekend-list .tonight-row').forEach((node, index) => {
-        node.style.animationDelay = (index * 40) + 'ms';
-        node.classList.add('rise');
-      });
-    }, { threshold: 0.15 });
-    riseObserver.observe(document.getElementById('tonight'));
     let seenHour = activeHour(homeCity());
     setInterval(() => {
       const hour = activeHour(homeCity());
       if (hour === seenHour) return;
       seenHour = hour;
-      renderHome();
+      renderHome(false);
     }, 60000);
-    let hadCity = false;
-    try { hadCity = Boolean(localStorage.getItem('fd-city')); } catch (err) {}
-    if (navigator.geolocation) {
-      const place = document.querySelector('[data-place]');
-      if (!hadCity && !hashCity) place.textContent = 'Detecting…';
-      navigator.geolocation.getCurrentPosition((pos) => {
-        here = { lat: pos.coords.latitude, lon: pos.coords.longitude };
-        const nearest = tonight.cities.slice().sort((a, b) => distanceKm(here, a) - distanceKm(here, b))[0];
-        if (!hadCity && !hashCity && nearest && nearest.id !== homeCityId) chooseCity(nearest.id);
-        else {
-          if (!hadCity && !hashCity) place.textContent = homeCity().name + ', ' + homeCity().country;
-          paintLists();
-        }
-      }, () => {
-        if (!hadCity && !hashCity) place.textContent = homeCity().name + ', ' + homeCity().country;
-      }, { enableHighAccuracy: false, timeout: 8000, maximumAge: 300000 });
-    }
 
     window.addEventListener('hashchange', showView);
     if (location.hash === '#home') history.replaceState(null, '', location.pathname + location.search);

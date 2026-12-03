@@ -1,1 +1,409 @@
-{"meta":{"country":"USA","gayborhood":"Wilton Manors","last_updated":"2026-10-06","lat":26.12401,"lon":-80.14357,"name":"Fort Lauderdale","region":"North America","slug":"fort-lauderdale","status":"live","tz":"America/New_York"},"venues":[{"address":"2266 Wilton Dr, Wilton Manors, FL 33305","category":"bar","hours":{"mon":["11:00","02:00"],"tue":["11:00","02:00"],"wed":["11:00","02:00"],"thu":["11:00","02:00"],"fri":["11:00","03:00"],"sat":["11:00","03:00"],"sun":["11:00","02:00"]},"hours_verified":true,"id":"fort-lauderdale-georgies-alibi","instagram":null,"lat":26.1561,"lon":-80.1375,"name":"Georgie's Alibi Monkey Bar","neighborhood":"Wilton Manors","review_features":["four distinct spaces incl. outdoor patio","drag shows and live entertainment","cornerstone of South Florida gay community 28+ years"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://www.alibiwiltonmanors.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"http://nomadicboys.com/best-gay-bars-and-clubs-fort-lauderdale/"}],"live_counter":null},{"address":"2232-2238 Wilton Dr, Wilton Manors, FL 33305","category":"club","hours":{"fri":["15:00","03:00"],"mon":["15:00","02:00"],"sat":["14:00","03:00"],"sun":["14:00","02:00"],"thu":["15:00","02:00"],"tue":["15:00","02:00"],"wed":["15:00","02:00"]},"hours_verified":true,"id":"fort-lauderdale-hunters","instagram":null,"lat":26.15597,"lon":-80.1383,"name":"Hunters Nightclub","neighborhood":"Wilton Manors","review_features":["multi-level club with large dance floor","Sunday Classic T-Dance","open since 1980"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://www.huntersftlauderdale.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://Wanderlog.com/place/details/405854"}],"live_counter":null},{"address":"2345 Wilton Dr, Wilton Manors, FL 33305","category":"club","hours":{"fri":["23:00","05:00"],"sat":["23:00","05:00"]},"hours_verified":true,"id":"fort-lauderdale-the-manor","instagram":null,"lat":26.15787,"lon":-80.13611,"name":"The Manor Complex","neighborhood":"Wilton Manors","review_features":["24000 sq ft event space","hosts large-scale gay dance events","bottle service and VIP areas"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://www.themanorcomplex.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://www.bars10.com/US/Wilton-Manors/132794890099206/The-Manor"}],"live_counter":null},{"address":"2449 Wilton Dr, Wilton Manors, FL 33305","category":"bar","hours":{"mon":["11:00","23:00"],"tue":["11:00","23:00"],"wed":["11:00","23:00"],"thu":["11:00","23:00"],"fri":["11:00","00:00"],"sat":["11:00","00:00"],"sun":["10:00","23:00"]},"hours_verified":true,"id":"fort-lauderdale-rosies","instagram":"@rosiesbarandgrill","lat":26.15903,"lon":-80.13368,"name":"Rosie's Bar & Grill","neighborhood":"Wilton Manors","review_features":["Key West-style patio bar and grill","famous Sunday brunch","open since 2006"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://www.rosiesbarandgrill.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://wiltondrive.org/business-directory/rosies-bar-grill/"}],"live_counter":null},{"address":"2209 Wilton Dr, Wilton Manors, FL 33305","category":"bar","hours":{"mon":["19:00","02:00"],"tue":["19:00","02:00"],"wed":["19:00","02:00"],"thu":["19:00","02:00"],"fri":["17:00","03:00"],"sat":["17:00","03:00"],"sun":["17:00","02:00"]},"hours_verified":true,"id":"fort-lauderdale-eagle","instagram":null,"lat":26.15641,"lon":-80.1385,"name":"Eagle Wilton Manors","neighborhood":"Wilton Manors","review_features":["classic leather and fetish bar","underground Berlin-inspired setting","Bear Cave and CODE Bar rooms"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://eaglebarwm.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://www.misterbandb.com/gay-guide/united-states/wilton-manors/58-saunas-cruising/20598-the-eagle-wilton-manors"}],"live_counter":null},{"address":"110 NW 5th Ave, Fort Lauderdale, FL 33311","category":"sauna","hours":"24h","hours_verified":true,"id":"fort-lauderdale-the-club","instagram":null,"lat":26.12327,"lon":-80.1483,"name":"The Club Fort Lauderdale","neighborhood":"Fort Lauderdale","review_features":["24/7 men's bathhouse","pool, gym, steam room, dry sauna","membership required"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://www.the-clubs.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://spartacus.gayguide.travel/saunas/northamerica/usa/florida/fortlauderdale/72_The+Club"}],"live_counter":null},{"address":"2255 Wilton Dr, Wilton Manors, FL 33305","category":"bar","hours":{"fri":["14:00","03:00"],"mon":["14:00","02:00"],"sat":["14:00","03:00"],"sun":["13:00","02:00"],"thu":["14:00","02:00"],"tue":["14:00","02:00"],"wed":["14:00","02:00"]},"hours_verified":true,"id":"fort-lauderdale-drynk","instagram":"@drynkftl","lat":26.15705,"lon":-80.13763,"name":"DrYnk Bar & Lounge","neighborhood":"Wilton Manors","review_features":["craft cocktail lounge","The Backyard garden escape","daily happy hour"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://www.drynkftl.com/"},{"retrieved_at":"2026-10-06","tier":1,"url":"https://gathryapp.com/venues/drynk-bar-lounge"}],"live_counter":null}],"events":[{"name":"Stonewall Pride Parade & Street Festival","type":"pride","start":"2026-06-20","end":"2026-06-20","source":"https://y100.iheart.com/calendar/content/2026-06-20-wilton-manors-stonewall-pride/"},{"name":"Stonewall Pride Parade & Street Festival","type":"pride","start":"2027-06-19","end":"2027-06-19","source":"https://www.findglocal.com/US/Wilton-Manors/573711962781132/Wilton-Manors-Stonewall-Pride-Parade-%26-Street-Festival"}]}
+{
+  "meta": {
+    "slug": "fort-lauderdale",
+    "name": "Fort Lauderdale",
+    "country": "USA",
+    "region": "North America",
+    "gayborhood": "Wilton Manors",
+    "lat": 26.12401,
+    "lon": -80.14357,
+    "status": "live",
+    "last_updated": "2026-12-01",
+    "tz": "America/New_York"
+  },
+  "venues": [
+    {
+      "id": "fort-lauderdale-georgies-alibi",
+      "name": "Georgie's Alibi Monkey Bar",
+      "category": "bar",
+      "neighborhood": "Wilton Manors",
+      "address": "2266 Wilton Dr, Wilton Manors, FL 33305",
+      "lat": 26.1561,
+      "lon": -80.1375,
+      "hours": {
+        "mon": ["11:00", "02:00"],
+        "tue": ["11:00", "02:00"],
+        "wed": ["11:00", "02:00"],
+        "thu": ["11:00", "02:00"],
+        "fri": ["11:00", "03:00"],
+        "sat": ["11:00", "03:00"],
+        "sun": ["11:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "four distinct spaces incl. outdoor patio",
+        "drag shows and live entertainment",
+        "cornerstone of South Florida gay community 28+ years"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://www.alibiwiltonmanors.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "http://nomadicboys.com/best-gay-bars-and-clubs-fort-lauderdale/",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "fort-lauderdale-hunters",
+      "name": "Hunters Nightclub",
+      "category": "club",
+      "neighborhood": "Wilton Manors",
+      "address": "2232-2238 Wilton Dr, Wilton Manors, FL 33305",
+      "lat": 26.15597,
+      "lon": -80.1383,
+      "hours": {
+        "mon": ["15:00", "02:00"],
+        "tue": ["15:00", "02:00"],
+        "wed": ["15:00", "02:00"],
+        "thu": ["15:00", "02:00"],
+        "fri": ["15:00", "03:00"],
+        "sat": ["14:00", "03:00"],
+        "sun": ["14:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "multi-level club with large dance floor",
+        "Sunday Classic T-Dance",
+        "open since 1980"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.huntersftlauderdale.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://Wanderlog.com/place/details/405854",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "fort-lauderdale-the-manor",
+      "name": "The Manor Complex",
+      "category": "club",
+      "neighborhood": "Wilton Manors",
+      "address": "2345 Wilton Dr, Wilton Manors, FL 33305",
+      "lat": 26.15787,
+      "lon": -80.13611,
+      "hours": {
+        "fri": ["23:00", "05:00"],
+        "sat": ["23:00", "05:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "24000 sq ft event space",
+        "hosts large-scale gay dance events",
+        "bottle service and VIP areas"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://www.themanorcomplex.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://www.bars10.com/US/Wilton-Manors/132794890099206/The-Manor",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "fort-lauderdale-rosies",
+      "name": "Rosie's Bar & Grill",
+      "category": "bar",
+      "neighborhood": "Wilton Manors",
+      "address": "2449 Wilton Dr, Wilton Manors, FL 33305",
+      "lat": 26.15903,
+      "lon": -80.13368,
+      "hours": {
+        "mon": ["11:00", "23:00"],
+        "tue": ["11:00", "23:00"],
+        "wed": ["11:00", "23:00"],
+        "thu": ["11:00", "23:00"],
+        "fri": ["11:00", "00:00"],
+        "sat": ["11:00", "00:00"],
+        "sun": ["10:00", "23:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Key West-style patio bar and grill",
+        "famous Sunday brunch",
+        "open since 2006"
+      ],
+      "instagram": "@rosiesbarandgrill",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.rosiesbarandgrill.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://wiltondrive.org/business-directory/rosies-bar-grill/",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "fort-lauderdale-eagle",
+      "name": "Eagle Wilton Manors",
+      "category": "bar",
+      "neighborhood": "Wilton Manors",
+      "address": "2209 Wilton Dr, Wilton Manors, FL 33305",
+      "lat": 26.15641,
+      "lon": -80.1385,
+      "hours": {
+        "mon": ["19:00", "02:00"],
+        "tue": ["19:00", "02:00"],
+        "wed": ["19:00", "02:00"],
+        "thu": ["19:00", "02:00"],
+        "fri": ["17:00", "03:00"],
+        "sat": ["17:00", "03:00"],
+        "sun": ["17:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "classic leather and fetish bar",
+        "underground Berlin-inspired setting",
+        "Bear Cave and CODE Bar rooms"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://eaglebarwm.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://www.misterbandb.com/gay-guide/united-states/wilton-manors/58-saunas-cruising/20598-the-eagle-wilton-manors",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "fort-lauderdale-the-club",
+      "name": "The Club Fort Lauderdale",
+      "category": "sauna",
+      "neighborhood": "Fort Lauderdale",
+      "address": "110 NW 5th Ave, Fort Lauderdale, FL 33311",
+      "lat": 26.12327,
+      "lon": -80.1483,
+      "hours": "24h",
+      "hours_verified": true,
+      "review_features": [
+        "24/7 men's bathhouse",
+        "pool, gym, steam room, dry sauna",
+        "membership required"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.the-clubs.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://spartacus.gayguide.travel/saunas/northamerica/usa/florida/fortlauderdale/72_The+Club",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "fort-lauderdale-drynk",
+      "name": "DrYnk Bar & Lounge",
+      "category": "bar",
+      "neighborhood": "Wilton Manors",
+      "address": "2255 Wilton Dr, Wilton Manors, FL 33305",
+      "lat": 26.15705,
+      "lon": -80.13763,
+      "hours": {
+        "mon": ["14:00", "02:00"],
+        "tue": ["14:00", "02:00"],
+        "wed": ["14:00", "02:00"],
+        "thu": ["14:00", "02:00"],
+        "fri": ["14:00", "03:00"],
+        "sat": ["14:00", "03:00"],
+        "sun": ["13:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "craft cocktail lounge",
+        "The Backyard garden escape",
+        "daily happy hour"
+      ],
+      "instagram": "@drynkftl",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://www.drynkftl.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 1,
+          "url": "https://gathryapp.com/venues/drynk-bar-lounge",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "fort-lauderdale-the-well",
+      "name": "The Well",
+      "category": "brunch",
+      "neighborhood": "Wilton Manors",
+      "address": "2426 Wilton Dr, Wilton Manors, FL 33305",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "mon": ["12:00", "00:00"],
+        "tue": ["12:00", "00:00"],
+        "wed": ["12:00", "00:00"],
+        "thu": ["12:00", "02:00"],
+        "fri": ["12:00", "03:00"],
+        "sat": ["12:00", "03:00"],
+        "sun": ["12:00", "00:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "weekly Sunday Drag Brunch",
+        "breakfast buffet and bottomless cocktails",
+        "LGBTQ+ bar and restaurant on Wilton Drive"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://drinkatthewell.com/wilton/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 1,
+          "url": "https://www.wiltonmanorsflorida.com/directory/the-well/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 1,
+          "url": "https://outxout.com/venues/the-well-wilton-manors/",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "fort-lauderdale-pub-on-the-drive",
+      "name": "Pub on the Drive",
+      "category": "brunch",
+      "neighborhood": "Wilton Manors",
+      "address": "2283 Wilton Dr, Wilton Manors, FL 33305",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "mon": ["09:00", "00:00"],
+        "tue": ["09:00", "00:00"],
+        "wed": ["09:00", "00:00"],
+        "thu": ["09:00", "00:00"],
+        "fri": ["09:00", "01:00"],
+        "sat": ["09:00", "01:00"],
+        "sun": ["09:00", "00:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "recurring Sunday drag brunch on Wilton Drive",
+        "weekend brunch served Saturday and Sunday",
+        "neighborhood LGBTQ+ pub with live drag shows"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.thepubwm.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 1,
+          "url": "https://wiltondrive.org/the-pub-wilton-manors/",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "fort-lauderdale-senor-frogs",
+      "name": "Señor Frog's Fort Lauderdale",
+      "category": "brunch",
+      "neighborhood": "Fort Lauderdale Beach",
+      "address": "225 S Fort Lauderdale Beach Blvd, Fort Lauderdale, FL 33316",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "mon": ["11:00", "02:00"],
+        "tue": ["11:00", "02:00"],
+        "wed": ["11:00", "02:00"],
+        "thu": ["11:00", "02:00"],
+        "fri": ["10:00", "02:00"],
+        "sat": ["10:00", "02:00"],
+        "sun": ["10:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "weekly Sunday Drag Brunch on the Beach",
+        "beachfront drag show with bottomless mimosas",
+        "rotating Florida queens and Drag Race guests"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://senorfrogs.com/fort-lauderdale",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://senorfrogs.com/drag-brunch-on-the-beach-terms-and-conditions/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 1,
+          "url": "https://www.visitlauderdale.com/listing/senor-frogs/36979/",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    }
+  ],
+  "events": [
+    {
+      "name": "Stonewall Pride Parade & Street Festival",
+      "type": "pride",
+      "start": "2026-06-20",
+      "end": "2026-06-20",
+      "source": "https://y100.iheart.com/calendar/content/2026-06-20-wilton-manors-stonewall-pride/"
+    },
+    {
+      "name": "Stonewall Pride Parade & Street Festival",
+      "type": "pride",
+      "start": "2027-06-19",
+      "end": "2027-06-19",
+      "source": "https://www.findglocal.com/US/Wilton-Manors/573711962781132/Wilton-Manors-Stonewall-Pride-Parade-%26-Street-Festival"
+    }
+  ]
+}

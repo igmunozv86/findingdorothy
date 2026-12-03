@@ -2,6 +2,18 @@
   "note": "Starting assumptions from the old category priors. Effective sample size alpha+beta = 10. Not learned. Zero observation updates.",
   "updated_at": null,
   "cells": {
+    "category:brunch:weekend": {
+      "alpha": 7.2,
+      "beta": 2.8,
+      "assumption": true,
+      "updated_at": null
+    },
+    "category:brunch:weeknight": {
+      "alpha": 2.5,
+      "beta": 7.5,
+      "assumption": true,
+      "updated_at": null
+    },
     "category:bar:weekend": {
       "alpha": 6.6,
       "beta": 3.4,

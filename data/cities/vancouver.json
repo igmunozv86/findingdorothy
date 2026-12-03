@@ -1,1 +1,463 @@
-{"meta":{"country":"Canada","gayborhood":"Davie Village","last_updated":"2026-10-06","lat":49.2827,"lon":-123.1207,"name":"Vancouver","region":"North America","slug":"vancouver","status":"live","tz":"America/Vancouver"},"venues":[{"address":"1022 Davie St, Vancouver, BC V6E 1M3","category":"club","hours":{"tue":["22:00","03:00"],"thu":["21:30","03:00"],"fri":["22:00","03:00"],"sat":["22:00","03:00"]},"hours_verified":true,"id":"vancouver-celebrities-nightclub","instagram":"@celebrities_van","lat":null,"lon":null,"name":"Celebrities Nightclub","neighborhood":"Davie Village","review_features":["Large dance club with elaborate light show","Top touring DJs","Two VIP sections"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://celebritiesnightclub.com/"},{"retrieved_at":"2026-10-06","tier":0,"url":"https://find-open.ca/vancouver/celebrities-nightclub-151874"},{"retrieved_at":"2026-10-05","tier":0,"url":"https://www.bars10.com/CA/Vancouver/203201943026010/Celebrities-Nightclub"}],"live_counter":null},{"address":"1042 Davie St, Vancouver, BC V6E 1M3","category":"club","hours":{"thu":["21:00","03:00"],"fri":["21:00","03:00"],"sat":["21:00","04:00"],"sun":["21:00","03:00"]},"hours_verified":true,"id":"vancouver-numbers-cabaret","instagram":null,"lat":49.27968,"lon":-123.13046,"name":"Numbers Cabaret","neighborhood":"Davie Village","review_features":["Vancouver's oldest gay bar, opened circa 1980","Multilevel space with dance floor","Karaoke seven nights a week"],"sources":[{"retrieved_at":"2026-10-06","tier":1,"url":"https://en.wikipedia.org/wiki/Numbers_(Vancouver)"},{"retrieved_at":"2026-10-06","tier":3,"url":"http://www.numbers.ca/"},{"retrieved_at":"2026-10-05","tier":0,"url":"https://www.restaurantji.com/bc/vancouver/numbers-cabaret-/"}],"live_counter":null},{"address":"1181 Davie St, Vancouver, BC V6E 1N2","category":"bar","hours":{"wed":["20:00","01:00"],"thu":["20:00","03:00"],"fri":["20:00","04:00"],"sat":["20:00","04:00"],"sun":["20:00","02:00"]},"hours_verified":true,"id":"vancouver-1181","instagram":null,"lat":null,"lon":null,"name":"1181","neighborhood":"Davie Village","review_features":["Upscale cocktail lounge","Drag shows and themed nights","House music DJs"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://www.eleven-81.com/"},{"retrieved_at":"2026-10-06","tier":0,"url":"https://www.mapquest.com/ca/british-columbia/1181-lounge-456215577"}],"live_counter":null},{"address":"1138 Davie St, Vancouver, BC V6E 1N1","category":"bar","hours":{"mon":["13:30","03:00"],"tue":["13:30","03:00"],"wed":["13:30","03:00"],"thu":["13:30","03:00"],"fri":["13:30","03:00"],"sat":["13:30","03:00"],"sun":["13:30","03:00"]},"hours_verified":true,"id":"vancouver-the-junction","instagram":null,"lat":null,"lon":null,"name":"The Junction","neighborhood":"Davie Village","review_features":["Pub by day, club by night","Drag shows, bingo and trivia","Food, craft beer and cocktails"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://www.junctionpub.com/"},{"retrieved_at":"2026-10-06","tier":0,"url":"https://find-open.ca/vancouver/junction-860555"}],"live_counter":null},{"address":"1167 Davie St, Vancouver, BC V6E 1N2","category":"bar","hours":{"sun":["13:00","03:00"],"mon":["13:00","04:00"],"tue":["13:00","04:00"],"wed":["13:00","04:00"],"thu":["13:00","04:00"],"fri":["13:00","03:00"],"sat":["13:00","03:00"]},"hours_verified":true,"id":"vancouver-pumpjack-pub","instagram":null,"lat":49.28164316913515,"lon":-123.13215094633732,"name":"PumpJack Pub","neighborhood":"Davie Village","review_features":["Bear and leather community bar","Opened December 2000","Famous Sunday Kegger"],"sources":[{"retrieved_at":"2026-10-06","tier":1,"url":"https://en.wikipedia.org/wiki/Pumpjack_Pub"},{"retrieved_at":"2026-10-06","tier":3,"url":"http://www.pumpjackpub.com/"}],"live_counter":null},{"address":"1262 Davie St, Vancouver, BC V6E 1N3","category":"bar","hours":{"sun":["10:00","01:00"],"mon":["11:00","01:00"],"tue":["11:00","01:00"],"wed":["11:00","01:00"],"thu":["11:00","01:00"],"fri":["11:00","02:00"],"sat":["10:00","02:00"]},"hours_verified":true,"id":"vancouver-score-on-davie","instagram":null,"lat":null,"lon":null,"name":"Score on Davie","neighborhood":"Davie Village","review_features":["Gay sports bar, opened 2007","Famous over-the-top Caesars","NFL Sunday brunch"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"http://scoreondavie.com/"},{"retrieved_at":"2026-10-06","tier":0,"url":"https://mappca.com/score-on-davie-i932691.html"},{"retrieved_at":"2026-10-05","tier":0,"url":"https://www.restaurantji.com/bc/vancouver/score-on-davie-/"}],"live_counter":null},{"address":"1025 Davie St, Vancouver, BC V6E 1M5","category":"bar","hours":{"sun":["11:00","00:00"],"mon":["11:00","00:00"],"tue":["11:00","00:00"],"wed":["11:00","00:00"],"thu":["11:00","01:00"],"fri":["11:00","02:00"],"sat":["11:00","02:00"]},"hours_verified":true,"id":"vancouver-the-fountainhead-pub","instagram":null,"lat":null,"lon":null,"name":"The Fountainhead Pub","neighborhood":"Davie Village","review_features":["Large street-side patio","Many TVs for sports","Weekend brunch"],"sources":[{"retrieved_at":"2026-10-06","tier":1,"url":"https://en.wikipedia.org/wiki/Fountainhead_Pub"},{"retrieved_at":"2026-10-06","tier":3,"url":"http://thefountainheadpub.com/"},{"retrieved_at":"2026-10-05","tier":0,"url":"https://www.tripadvisor.in/Restaurant_Review-g154943-d709813-Reviews-The_Fountainhead_Pub-Vancouver_British_Columbia.html#REVIEWS"}],"live_counter":null},{"address":"123 W Pender St, Vancouver, BC V6B 1S4","category":"sauna","hours":"24h","hours_verified":true,"id":"vancouver-steamworks-vancouver","instagram":null,"lat":null,"lon":null,"name":"Steamworks Vancouver","neighborhood":"Gastown","review_features":["Men-only bathhouse, always open","Dry sauna, steam room, whirlpool","Gym and private rooms"],"sources":[{"retrieved_at":"2026-10-06","tier":3,"url":"https://www.steamworksbaths.com/vancouver-1"},{"retrieved_at":"2026-10-06","tier":0,"url":"https://www.cylex-canada.ca/company/steamworks-baths-23898288.html"}],"live_counter":null}],"events":[{"name":"Vancouver Pride Parade","type":"pride","start":"2026-08-02","end":"2026-08-02","source":"https://www.vancouverpride.ca/blog/2026-vancouver-grand-marshals"}]}
+{
+  "meta": {
+    "slug": "vancouver",
+    "name": "Vancouver",
+    "country": "Canada",
+    "region": "North America",
+    "gayborhood": "Davie Village",
+    "lat": 49.2827,
+    "lon": -123.1207,
+    "status": "live",
+    "last_updated": "2026-12-01",
+    "tz": "America/Vancouver"
+  },
+  "venues": [
+    {
+      "id": "vancouver-celebrities-nightclub",
+      "name": "Celebrities Nightclub",
+      "category": "club",
+      "neighborhood": "Davie Village",
+      "address": "1022 Davie St, Vancouver, BC V6E 1M3",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "tue": ["22:00", "03:00"],
+        "thu": ["21:30", "03:00"],
+        "fri": ["22:00", "03:00"],
+        "sat": ["22:00", "03:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Large dance club with elaborate light show",
+        "Top touring DJs",
+        "Two VIP sections"
+      ],
+      "instagram": "@celebrities_van",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://celebritiesnightclub.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://find-open.ca/vancouver/celebrities-nightclub-151874",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.bars10.com/CA/Vancouver/203201943026010/Celebrities-Nightclub",
+          "retrieved_at": "2026-10-05"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "vancouver-numbers-cabaret",
+      "name": "Numbers Cabaret",
+      "category": "club",
+      "neighborhood": "Davie Village",
+      "address": "1042 Davie St, Vancouver, BC V6E 1M3",
+      "lat": 49.27968,
+      "lon": -123.13046,
+      "hours": {
+        "thu": ["21:00", "03:00"],
+        "fri": ["21:00", "03:00"],
+        "sat": ["21:00", "04:00"],
+        "sun": ["21:00", "03:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Vancouver's oldest gay bar, opened circa 1980",
+        "Multilevel space with dance floor",
+        "Karaoke seven nights a week"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 1,
+          "url": "https://en.wikipedia.org/wiki/Numbers_(Vancouver)",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 3,
+          "url": "http://www.numbers.ca/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.restaurantji.com/bc/vancouver/numbers-cabaret-/",
+          "retrieved_at": "2026-10-05"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "vancouver-1181",
+      "name": "1181",
+      "category": "bar",
+      "neighborhood": "Davie Village",
+      "address": "1181 Davie St, Vancouver, BC V6E 1N2",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "wed": ["20:00", "01:00"],
+        "thu": ["20:00", "03:00"],
+        "fri": ["20:00", "04:00"],
+        "sat": ["20:00", "04:00"],
+        "sun": ["20:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Upscale cocktail lounge",
+        "Drag shows and themed nights",
+        "House music DJs"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://www.eleven-81.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.mapquest.com/ca/british-columbia/1181-lounge-456215577",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "vancouver-the-junction",
+      "name": "The Junction",
+      "category": "bar",
+      "neighborhood": "Davie Village",
+      "address": "1138 Davie St, Vancouver, BC V6E 1N1",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "mon": ["13:30", "03:00"],
+        "tue": ["13:30", "03:00"],
+        "wed": ["13:30", "03:00"],
+        "thu": ["13:30", "03:00"],
+        "fri": ["13:30", "03:00"],
+        "sat": ["13:30", "03:00"],
+        "sun": ["13:30", "03:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Pub by day, club by night",
+        "Drag shows, bingo and trivia",
+        "Food, craft beer and cocktails"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://www.junctionpub.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://find-open.ca/vancouver/junction-860555",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "vancouver-pumpjack-pub",
+      "name": "PumpJack Pub",
+      "category": "bar",
+      "neighborhood": "Davie Village",
+      "address": "1167 Davie St, Vancouver, BC V6E 1N2",
+      "lat": 49.28164316913515,
+      "lon": -123.13215094633732,
+      "hours": {
+        "sun": ["13:00", "03:00"],
+        "mon": ["13:00", "04:00"],
+        "tue": ["13:00", "04:00"],
+        "wed": ["13:00", "04:00"],
+        "thu": ["13:00", "04:00"],
+        "fri": ["13:00", "03:00"],
+        "sat": ["13:00", "03:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Bear and leather community bar",
+        "Opened December 2000",
+        "Famous Sunday Kegger"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 1,
+          "url": "https://en.wikipedia.org/wiki/Pumpjack_Pub",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 3,
+          "url": "http://www.pumpjackpub.com/",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "vancouver-score-on-davie",
+      "name": "Score on Davie",
+      "category": "bar",
+      "neighborhood": "Davie Village",
+      "address": "1262 Davie St, Vancouver, BC V6E 1N3",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "sun": ["10:00", "01:00"],
+        "mon": ["11:00", "01:00"],
+        "tue": ["11:00", "01:00"],
+        "wed": ["11:00", "01:00"],
+        "thu": ["11:00", "01:00"],
+        "fri": ["11:00", "02:00"],
+        "sat": ["10:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Gay sports bar, opened 2007",
+        "Famous over-the-top Caesars",
+        "NFL Sunday brunch"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "http://scoreondavie.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://mappca.com/score-on-davie-i932691.html",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.restaurantji.com/bc/vancouver/score-on-davie-/",
+          "retrieved_at": "2026-10-05"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "vancouver-the-fountainhead-pub",
+      "name": "The Fountainhead Pub",
+      "category": "bar",
+      "neighborhood": "Davie Village",
+      "address": "1025 Davie St, Vancouver, BC V6E 1M5",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "sun": ["11:00", "00:00"],
+        "mon": ["11:00", "00:00"],
+        "tue": ["11:00", "00:00"],
+        "wed": ["11:00", "00:00"],
+        "thu": ["11:00", "01:00"],
+        "fri": ["11:00", "02:00"],
+        "sat": ["11:00", "02:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Large street-side patio",
+        "Many TVs for sports",
+        "Weekend brunch"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 1,
+          "url": "https://en.wikipedia.org/wiki/Fountainhead_Pub",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 3,
+          "url": "http://thefountainheadpub.com/",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.tripadvisor.in/Restaurant_Review-g154943-d709813-Reviews-The_Fountainhead_Pub-Vancouver_British_Columbia.html#REVIEWS",
+          "retrieved_at": "2026-10-05"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "vancouver-steamworks-vancouver",
+      "name": "Steamworks Vancouver",
+      "category": "sauna",
+      "neighborhood": "Gastown",
+      "address": "123 W Pender St, Vancouver, BC V6B 1S4",
+      "lat": null,
+      "lon": null,
+      "hours": "24h",
+      "hours_verified": true,
+      "review_features": [
+        "Men-only bathhouse, always open",
+        "Dry sauna, steam room, whirlpool",
+        "Gym and private rooms"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://www.steamworksbaths.com/vancouver-1",
+          "retrieved_at": "2026-10-06"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.cylex-canada.ca/company/steamworks-baths-23898288.html",
+          "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "vancouver-howe-sound-taphouse-east-van",
+      "name": "Howe Sound Taphouse & Kitchen – East Van",
+      "category": "brunch",
+      "neighborhood": "East Van",
+      "address": "1489 E Hastings St, Vancouver, BC V5L 1S4",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "sun": ["12:00", "22:00"],
+        "mon": ["12:00", "22:00"],
+        "tue": ["12:00", "22:00"],
+        "wed": ["12:00", "22:00"],
+        "thu": ["12:00", "22:00"],
+        "fri": ["12:00", "00:00"],
+        "sat": ["12:00", "00:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Monthly Sunday Bacon & L'eggs All-Ages Drag Brunch with rotating pop-culture themes",
+        "Hosts Kaleidoscope Drag Brunch variety shows inside the historic Waldorf Hotel complex",
+        "Craft beer taphouse and brewpub dining room seating around 150"
+      ],
+      "instagram": "howesoundbrewing",
+      "events_url": "https://www.howesound.com/events",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://howesound.com/east-van",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://www.howesound.com/events",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 1,
+          "url": "https://en.wikipedia.org/wiki/Hotel_at_the_Waldorf",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.do604.com/venues/howe-sound-taphouse-kitchen-east-van",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "vancouver-fable-diner-bar",
+      "name": "Fable Diner & Bar",
+      "category": "brunch",
+      "neighborhood": "Downtown",
+      "address": "755 Richards St, Vancouver, BC V6B 3A6",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "mon": ["11:00", "22:00"],
+        "tue": ["11:00", "22:00"],
+        "wed": ["11:00", "22:00"],
+        "thu": ["11:00", "23:00"],
+        "fri": ["11:00", "00:00"],
+        "sat": ["09:00", "00:00"],
+        "sun": ["09:00", "22:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Recurring pop-themed Sunday drag brunches and drag bingo produced by The Real Events",
+        "Multi-level downtown diner, lounge, and rooftop patio next to the Kingston Hotel",
+        "Weekend brunch menu served Saturday and Sunday 9:00am to 2:30pm"
+      ],
+      "instagram": "fabledinerbar",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://fabledinerbar.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://www.destinationvancouver.com/listings/fable-diner-bar/36310/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://do604.com/venues/fable-diner-bar",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "vancouver-taylight-local-craft-beer-kitchen",
+      "name": "Taylight Local Craft Beer & Kitchen",
+      "category": "brunch",
+      "neighborhood": "Downtown",
+      "address": "990 Smithe St, Vancouver, BC V6Z 3G5",
+      "lat": null,
+      "lon": null,
+      "hours": {
+        "sun": ["15:00", "22:30"],
+        "mon": ["15:00", "22:30"],
+        "tue": ["15:00", "22:30"],
+        "wed": ["15:00", "22:30"],
+        "thu": ["15:00", "01:00"],
+        "fri": ["15:00", "01:00"],
+        "sat": ["15:00", "01:00"]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Recurring select-Sunday The Real Sunday Drag Brunch (ticketed 12:00pm seatings)",
+        "Downtown craft beer taproom and kitchen on Smithe Street",
+        "House-brewed beers on tap alongside fusion comfort food and drag events"
+      ],
+      "instagram": "taylight_dt",
+      "sources": [
+        {
+          "tier": 3,
+          "url": "https://taylightkitchen.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 0,
+          "url": "https://dailyhive.com/vancouver/taylight-local-craft-beer-kitchen-downtown-vancouver",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    }
+  ],
+  "events": [
+    {
+      "name": "Vancouver Pride Parade",
+      "type": "pride",
+      "start": "2026-08-02",
+      "end": "2026-08-02",
+      "source": "https://www.vancouverpride.ca/blog/2026-vancouver-grand-marshals"
+    }
+  ]
+}

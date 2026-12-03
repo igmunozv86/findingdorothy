@@ -72,7 +72,7 @@ function validateVenue(slug, venue, seen) {
   }
   seen.add(venue.id);
   if (!venue.name || typeof venue.name !== 'string') errors.push(`${label}: name is required`);
-  if (!CATEGORIES.includes(venue.category)) errors.push(`${label}: category must be bar, club, sauna, cruise, or sex`);
+  if (!CATEGORIES.includes(venue.category)) errors.push(`${label}: category must be ${CATEGORIES.join(', ')}`);
   if (!venue.neighborhood || !venue.address) errors.push(`${label}: neighborhood and address are required`);
   const latNull = venue.lat === null;
   const lonNull = venue.lon === null;

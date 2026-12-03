@@ -8,7 +8,7 @@
     "lat": -33.03515,
     "lon": -71.58572,
     "status": "live",
-    "last_updated": "2026-10-08",
+    "last_updated": "2026-12-01",
     "tz": "America/Santiago"
   },
   "venues": [
@@ -21,11 +21,21 @@
       "lat": -33.0430046,
       "lon": -71.6248859,
       "hours": {
-        "tue": ["21:00"],
-        "wed": ["21:00"],
-        "thu": ["21:00"],
-        "fri": ["21:00"],
-        "sat": ["21:00"]
+        "tue": [
+          "21:00"
+        ],
+        "wed": [
+          "21:00"
+        ],
+        "thu": [
+          "21:00"
+        ],
+        "fri": [
+          "21:00"
+        ],
+        "sat": [
+          "21:00"
+        ]
       },
       "hours_verified": false,
       "review_features": [
@@ -43,7 +53,7 @@
         {
           "tier": 3,
           "url": "https://www.instagram.com/mascara_valparaiso/",
-          "retrieved_at": "2026-10-08"
+          "retrieved_at": "2026-12-01"
         }
       ],
       "live_counter": null
@@ -99,7 +109,7 @@
         {
           "tier": 3,
           "url": "https://templospa.cl/",
-          "retrieved_at": "2026-10-08"
+          "retrieved_at": "2026-12-01"
         }
       ],
       "live_counter": null
@@ -159,7 +169,7 @@
         {
           "tier": 3,
           "url": "https://www.estaciondelgato.club/",
-          "retrieved_at": "2026-10-08"
+          "retrieved_at": "2026-12-01"
         }
       ],
       "events_url": "https://www.estaciondelgato.club/event",
@@ -173,7 +183,14 @@
       "address": "Avenida Errázuriz 1852, Valparaíso, Chile",
       "lat": -33.0437221,
       "lon": -71.6172914,
-      "hours": "no recent data",
+      "hours": {
+        "fri": [
+          "23:30"
+        ],
+        "sat": [
+          "23:30"
+        ]
+      },
       "hours_verified": false,
       "review_features": [
         "LGBT nightclub on Avenida Errázuriz",
@@ -202,7 +219,14 @@
       "address": "Camino Internacional 537, Reñaca Alto, Viña del Mar, Chile",
       "lat": -32.9722541,
       "lon": -71.5010141,
-      "hours": "no recent data",
+      "hours": {
+        "fri": [
+          "23:45"
+        ],
+        "sat": [
+          "23:45"
+        ]
+      },
       "hours_verified": false,
       "review_features": [
         "Nightclub in Reñaca Alto",
@@ -213,7 +237,7 @@
         {
           "tier": 3,
           "url": "http://www.clubdivino.cl/divinovina/ubicacion_vina.html",
-          "retrieved_at": "2026-10-08"
+          "retrieved_at": "2026-12-01"
         },
         {
           "tier": 0,

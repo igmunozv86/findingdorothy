@@ -1,485 +1,350 @@
 {
   "meta": {
+    "slug": "rome",
+    "name": "Rome",
     "country": "Italy",
+    "region": "Europe",
     "gayborhood": null,
-    "last_updated": "2026-10-06",
     "lat": 41.9028,
     "lon": 12.4964,
-    "name": "Rome",
-    "region": "Europe",
-    "slug": "rome",
     "status": "live",
+    "last_updated": "2026-12-01",
     "tz": "Europe/Rome"
   },
   "venues": [
     {
-      "address": "Via di S. Giovanni in Laterano 8, 00184 Roma",
-      "category": "bar",
-      "hours": {
-        "mon": [
-          "08:00",
-          "02:00"
-        ],
-        "tue": [
-          "08:00",
-          "02:00"
-        ],
-        "wed": [
-          "08:00",
-          "02:00"
-        ],
-        "thu": [
-          "08:00",
-          "02:00"
-        ],
-        "fri": [
-          "08:00",
-          "02:00"
-        ],
-        "sat": [
-          "08:00",
-          "02:00"
-        ],
-        "sun": [
-          "08:00",
-          "02:00"
-        ]
-      },
-      "hours_verified": true,
       "id": "rome-coming-out",
-      "instagram": null,
+      "name": "Coming Out",
+      "category": "bar",
+      "neighborhood": "Colosseo (Gay Street)",
+      "address": "Via di S. Giovanni in Laterano 8, 00184 Roma",
       "lat": 41.889998,
       "lon": 12.494528,
-      "name": "Coming Out",
-      "neighborhood": "Colosseo (Gay Street)",
+      "hours": {
+        "mon": ["08:00", "02:00"],
+        "tue": ["08:00", "02:00"],
+        "wed": ["08:00", "02:00"],
+        "thu": ["08:00", "02:00"],
+        "fri": ["08:00", "02:00"],
+        "sat": ["08:00", "02:00"],
+        "sun": ["08:00", "02:00"]
+      },
+      "hours_verified": true,
       "review_features": [
         "Most famous gay bar in Rome, open since 2001",
         "Next to the Colosseum on Gay Street",
         "Drag shows Monday, Wednesday, Saturday",
         "Breakfast, lunch and dinner daily"
       ],
+      "instagram": null,
+      "live_counter": null,
       "sources": [
         {
-          "retrieved_at": "2026-10-06",
           "tier": 3,
-          "url": "http://www.comingout.it/"
+          "url": "http://www.comingout.it/",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-06",
           "tier": 2,
-          "url": "https://www.patroc.com/gay/rome/d/comingout.html"
+          "url": "https://www.patroc.com/gay/rome/d/comingout.html",
+          "retrieved_at": "2026-10-06"
         }
-      ],
-      "live_counter": null
+      ]
     },
     {
-      "address": "Via di S. Giovanni in Laterano 12, 00184 Roma",
-      "category": "bar",
-      "hours": {
-        "mon": [
-          "08:00",
-          "02:00"
-        ],
-        "tue": [
-          "08:00",
-          "02:00"
-        ],
-        "wed": [
-          "08:00",
-          "02:00"
-        ],
-        "thu": [
-          "08:00",
-          "02:00"
-        ],
-        "fri": [
-          "08:00",
-          "02:00"
-        ],
-        "sat": [
-          "08:00",
-          "02:00"
-        ],
-        "sun": [
-          "08:00",
-          "02:00"
-        ]
-      },
-      "hours_verified": true,
       "id": "rome-my-bar",
-      "instagram": null,
+      "name": "My Bar",
+      "category": "bar",
+      "neighborhood": "Colosseo (Gay Street)",
+      "address": "Via di S. Giovanni in Laterano 12, 00184 Roma",
       "lat": 41.889973,
       "lon": 12.494574,
-      "name": "My Bar",
-      "neighborhood": "Colosseo (Gay Street)",
+      "hours": {
+        "mon": ["08:00", "02:00"],
+        "tue": ["08:00", "02:00"],
+        "wed": ["08:00", "02:00"],
+        "thu": ["08:00", "02:00"],
+        "fri": ["08:00", "02:00"],
+        "sat": ["08:00", "02:00"],
+        "sun": ["08:00", "02:00"]
+      },
+      "hours_verified": true,
       "review_features": [
         "Second bar of Rome's Gay Street",
         "Next door to Coming Out near the Colosseum",
         "Karaoke nights and exotic dancers"
       ],
+      "instagram": null,
+      "live_counter": null,
       "sources": [
         {
-          "retrieved_at": "2026-10-06",
           "tier": 3,
-          "url": "http://www.facebook.com/mybarroma"
+          "url": "http://www.facebook.com/mybarroma",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-06",
           "tier": 2,
-          "url": "https://www.patroc.com/gay/rome/d/mybar.html"
+          "url": "https://www.patroc.com/gay/rome/d/mybar.html",
+          "retrieved_at": "2026-10-06"
         }
-      ],
-      "live_counter": null
+      ]
     },
     {
-      "address": "Via di Portonaccio 212, 00159 Roma",
-      "category": "club",
-      "hours": {
-        "fri": [
-          "23:00",
-          "05:00"
-        ]
-      },
-      "hours_verified": true,
       "id": "rome-muccassassina",
-      "instagram": null,
+      "name": "Muccassassina",
+      "category": "club",
+      "neighborhood": "Tiburtina (Qube)",
+      "address": "Via di Portonaccio 212, 00159 Roma",
       "lat": 41.897225,
       "lon": 12.539989,
-      "name": "Muccassassina",
-      "neighborhood": "Tiburtina (Qube)",
+      "hours": {
+        "fri": ["23:00", "05:00"]
+      },
+      "hours_verified": true,
       "review_features": [
         "In its 37th season in 2026",
         "Every Friday night at Qube Disco",
         "Three dance floors, drag and live shows"
       ],
+      "instagram": null,
+      "live_counter": null,
       "sources": [
         {
-          "retrieved_at": "2026-10-06",
           "tier": 3,
-          "url": "https://muccassassina.com/"
+          "url": "https://muccassassina.com/",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-06",
           "tier": 2,
-          "url": "https://www.patroc.com/gay/rome/d/muccassassina.html"
+          "url": "https://www.patroc.com/gay/rome/d/muccassassina.html",
+          "retrieved_at": "2026-10-06"
         }
-      ],
-      "live_counter": null
+      ]
     },
     {
-      "address": "Via di Monte Testaccio 44/40, 00153 Roma",
-      "category": "club",
-      "hours": {
-        "fri": [
-          "23:00",
-          "05:00"
-        ],
-        "sat": [
-          "23:00",
-          "05:00"
-        ]
-      },
-      "hours_verified": true,
       "id": "rome-alibi-club",
-      "instagram": null,
+      "name": "Alibi Club",
+      "category": "club",
+      "neighborhood": "Testaccio",
+      "address": "Via di Monte Testaccio 44/40, 00153 Roma",
       "lat": 41.875511,
       "lon": 12.474261,
-      "name": "Alibi Club",
-      "neighborhood": "Testaccio",
+      "hours": {
+        "fri": ["23:00", "05:00"],
+        "sat": ["23:00", "05:00"]
+      },
+      "hours_verified": true,
       "review_features": [
         "One of Rome's first and largest gay discos",
         "Two floors plus a rooftop terrace",
         "ARCI/ARCO membership card required"
       ],
+      "instagram": null,
+      "live_counter": null,
       "sources": [
         {
-          "retrieved_at": "2026-10-06",
           "tier": 3,
-          "url": "http://alibiclubroma.com/"
+          "url": "http://alibiclubroma.com/",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-06",
           "tier": 2,
-          "url": "https://www.patroc.com/gay/rome/gayguide.html"
+          "url": "https://www.patroc.com/gay/rome/gayguide.html",
+          "retrieved_at": "2026-10-06"
         }
-      ],
-      "live_counter": null
+      ]
     },
     {
-      "address": "Piazza Manfredo Fanti 40, 00185 Roma",
-      "category": "bar",
-      "hours": {
-        "fri": [
-          "21:00",
-          "04:00"
-        ],
-        "sat": [
-          "21:00",
-          "05:00"
-        ],
-        "sun": [
-          "21:00",
-          "03:00"
-        ],
-        "thu": [
-          "21:00",
-          "03:00"
-        ]
-      },
-      "hours_verified": true,
       "id": "rome-company-roma",
-      "instagram": null,
+      "name": "Company Roma",
+      "category": "bar",
+      "neighborhood": "Esquilino",
+      "address": "Piazza Manfredo Fanti 40, 00185 Roma",
       "lat": 41.898255,
       "lon": 12.502104,
-      "name": "Company Roma",
-      "neighborhood": "Esquilino",
+      "hours": {
+        "thu": ["21:00", "03:00"],
+        "fri": ["21:00", "04:00"],
+        "sat": ["21:00", "05:00"],
+        "sun": ["21:00", "03:00"]
+      },
+      "hours_verified": true,
       "review_features": [
         "Rome's bear den near Termini station",
         "Basement bar, music and smoking room",
         "ARCO membership card required"
       ],
+      "instagram": null,
+      "live_counter": null,
       "sources": [
         {
-          "retrieved_at": "2026-10-06",
           "tier": 3,
-          "url": "https://www.companyclubroma.it/"
+          "url": "https://www.companyclubroma.it/",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-06",
           "tier": 2,
-          "url": "https://www.patroc.com/gay/rome/d/company.html"
+          "url": "https://www.patroc.com/gay/rome/d/company.html",
+          "retrieved_at": "2026-10-06"
         }
-      ],
-      "live_counter": null
+      ]
     },
     {
-      "address": "Via dei Quattro Cantoni 5, 00184 Roma",
-      "category": "cruise",
-      "hours": {
-        "fri": [
-          "22:00",
-          "05:00"
-        ],
-        "mon": [
-          "22:00",
-          "04:00"
-        ],
-        "sat": [
-          "22:00",
-          "05:00"
-        ],
-        "sun": [
-          "22:00",
-          "03:00"
-        ],
-        "thu": [
-          "22:00",
-          "04:00"
-        ],
-        "tue": [
-          "22:00",
-          "03:00"
-        ],
-        "wed": [
-          "22:00",
-          "05:00"
-        ]
-      },
-      "hours_verified": true,
       "id": "rome-censured-club",
-      "instagram": "censured.roma",
+      "name": "Censured Club",
+      "category": "cruise",
+      "neighborhood": "Monti",
+      "address": "Via dei Quattro Cantoni 5, 00184 Roma",
       "lat": 41.896846,
       "lon": 12.496177,
-      "name": "Censured Club",
-      "neighborhood": "Monti",
+      "hours": {
+        "mon": ["22:00", "04:00"],
+        "tue": ["22:00", "03:00"],
+        "wed": ["22:00", "05:00"],
+        "thu": ["22:00", "04:00"],
+        "fri": ["22:00", "05:00"],
+        "sat": ["22:00", "05:00"],
+        "sun": ["22:00", "03:00"]
+      },
+      "hours_verified": true,
       "review_features": [
         "Gay cruising club since 2017",
         "ENTES-affiliated members club",
         "Small cruising club in central Rome"
       ],
+      "instagram": "censured.roma",
+      "live_counter": null,
       "sources": [
         {
-          "retrieved_at": "2026-10-06",
           "tier": 3,
-          "url": "http://www.censuredclubroma.it/"
+          "url": "http://www.censuredclubroma.it/",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-06",
           "tier": 2,
-          "url": "https://gaytravelr.com/italy/rome/cruise-bars/censured-club-roma-gay-cruising-bar"
+          "url": "https://gaytravelr.com/italy/rome/cruise-bars/censured-club-roma-gay-cruising-bar",
+          "retrieved_at": "2026-10-06"
         }
-      ],
-      "live_counter": null
+      ]
     },
     {
-      "address": "Via Faleria 9, 00183 Roma",
-      "category": "cruise",
-      "hours": {
-        "thu": [
-          "23:00",
-          "03:30"
-        ],
-        "fri": [
-          "23:00",
-          "05:00"
-        ],
-        "sat": [
-          "23:00",
-          "05:00"
-        ]
-      },
-      "hours_verified": true,
       "id": "rome-gender-klub-roma",
-      "instagram": "gender_degrado",
+      "name": "Gender Klub Roma",
+      "category": "cruise",
+      "neighborhood": "San Giovanni",
+      "address": "Via Faleria 9, 00183 Roma",
       "lat": null,
       "lon": null,
-      "name": "Gender Klub Roma",
-      "neighborhood": "San Giovanni",
+      "hours": {
+        "thu": ["23:00", "03:30"],
+        "fri": ["23:00", "05:00"],
+        "sat": ["23:00", "05:00"]
+      },
+      "hours_verified": true,
       "review_features": [
         "Safe space for nonbinary and trans guests",
         "Seedy-chic underground club",
         "Late-night alternative party venue"
       ],
+      "instagram": "gender_degrado",
+      "live_counter": null,
       "sources": [
         {
-          "retrieved_at": "2026-10-06",
           "tier": 3,
-          "url": "https://www.instagram.com/gender_degrado/"
+          "url": "https://www.instagram.com/gender_degrado/",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-06",
           "tier": 2,
-          "url": "https://gaytravelr.com/italy/rome/bars-and-clubs/gender-klub-roma"
+          "url": "https://gaytravelr.com/italy/rome/bars-and-clubs/gender-klub-roma",
+          "retrieved_at": "2026-10-06"
         }
-      ],
-      "live_counter": null
+      ]
     },
     {
-      "address": "Via Mecenate 59A, 00184 Roma",
-      "category": "sauna",
-      "events_url": "https://www.apollionsauna.it/eventi/",
-      "hours": {
-        "mon": [
-          "14:00",
-          "23:00"
-        ],
-        "tue": [
-          "14:00",
-          "23:00"
-        ],
-        "wed": [
-          "14:00",
-          "23:00"
-        ],
-        "thu": [
-          "14:00",
-          "23:00"
-        ],
-        "fri": [
-          "14:00",
-          "23:00"
-        ],
-        "sat": [
-          "14:00",
-          "23:00"
-        ],
-        "sun": [
-          "14:00",
-          "23:00"
-        ]
-      },
-      "hours_verified": true,
       "id": "rome-apollion-sauna",
-      "instagram": null,
+      "name": "Apollion Sauna",
+      "category": "sauna",
+      "neighborhood": "Esquilino",
+      "address": "Via Mecenate 59A, 00184 Roma",
       "lat": 41.8916371,
       "lon": 12.4992909,
-      "name": "Apollion Sauna",
-      "neighborhood": "Esquilino",
+      "hours": {
+        "mon": ["14:00", "23:00"],
+        "tue": ["14:00", "23:00"],
+        "wed": ["14:00", "23:00"],
+        "thu": ["14:00", "23:00"],
+        "fri": ["14:00", "23:00"],
+        "sat": ["14:00", "23:00"],
+        "sun": ["14:00", "23:00"]
+      },
+      "hours_verified": true,
       "review_features": [
         "Founded in 1994 in the cellars of an early-1900s building",
         "Three-minute walk from Gay Street and the Colosseum",
         "Turkish bath, sauna, jacuzzi, cabins and a dark room",
         "ARCO membership card required, over 18"
       ],
+      "instagram": null,
+      "events_url": "https://www.apollionsauna.it/eventi/",
+      "live_counter": null,
       "sources": [
         {
-          "retrieved_at": "2026-10-06",
           "tier": 0,
-          "url": "https://www.openstreetmap.org/node/4365345589"
+          "url": "https://www.openstreetmap.org/node/4365345589",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-06",
           "tier": 3,
-          "url": "https://apollionsauna.it/"
+          "url": "https://apollionsauna.it/",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-06",
           "tier": 3,
-          "url": "https://www.apollionsauna.it/contatti/"
+          "url": "https://www.apollionsauna.it/contatti/",
+          "retrieved_at": "2026-10-06"
         }
-      ],
-      "live_counter": null
+      ]
     },
     {
-      "address": "Via Pontremoli 28, 00182 Roma",
-      "category": "sauna",
-      "events_url": "https://www.adamsauna.it/events/category/eventi/",
-      "hours": {
-        "mon": [
-          "13:00",
-          "00:00"
-        ],
-        "tue": [
-          "13:00",
-          "00:00"
-        ],
-        "wed": [
-          "13:00",
-          "00:00"
-        ],
-        "thu": [
-          "13:00",
-          "00:00"
-        ],
-        "fri": [
-          "13:00",
-          "05:00"
-        ],
-        "sat": [
-          "13:00",
-          "06:00"
-        ],
-        "sun": [
-          "06:00",
-          "00:00"
-        ]
-      },
-      "hours_verified": true,
       "id": "rome-adam-sauna",
-      "instagram": "adamsaunaroma",
+      "name": "Adam Sauna",
+      "category": "sauna",
+      "neighborhood": "San Giovanni",
+      "address": "Via Pontremoli 28, 00182 Roma",
       "lat": 41.8847714,
       "lon": 12.5117989,
-      "name": "Adam Sauna",
-      "neighborhood": "San Giovanni",
+      "hours": {
+        "mon": ["13:00", "00:00"],
+        "tue": ["13:00", "00:00"],
+        "wed": ["13:00", "00:00"],
+        "thu": ["13:00", "00:00"],
+        "fri": ["13:00", "05:00"],
+        "sat": ["13:00", "06:00"],
+        "sun": ["06:00", "00:00"]
+      },
+      "hours_verified": true,
       "review_features": [
         "Near San Giovanni metro, lines A and C",
         "Finnish sauna, Turkish bath, jacuzzi pool and private cabins",
         "Members only: Entes card required, over 18",
         "Entrance includes two towels and slippers"
       ],
+      "instagram": "adamsaunaroma",
+      "events_url": "https://www.adamsauna.it/events/category/eventi/",
+      "live_counter": null,
       "sources": [
         {
-          "retrieved_at": "2026-10-06",
           "tier": 0,
-          "url": "https://www.openstreetmap.org/node/4365345890"
+          "url": "https://www.openstreetmap.org/node/4365345890",
+          "retrieved_at": "2026-10-06"
         },
         {
-          "retrieved_at": "2026-10-06",
           "tier": 3,
-          "url": "https://www.adamsauna.it/"
+          "url": "https://www.adamsauna.it/",
+          "retrieved_at": "2026-10-06"
         }
-      ],
-      "live_counter": null
+      ]
     }
   ],
   "events": [

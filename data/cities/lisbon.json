@@ -8,10 +8,52 @@
     "lat": 38.708042,
     "lon": -9.139016,
     "status": "live",
-    "last_updated": "2026-10-06",
+    "last_updated": "2026-12-01",
     "tz": "Europe/Lisbon"
   },
   "venues": [
+    {
+      "id": "lisbon-garagem-da-vizinha",
+      "name": "Garagem da Vizinha",
+      "category": "brunch",
+      "neighborhood": "Picoas",
+      "address": "Rua Pedro Nunes 10, 1050-171 Lisboa",
+      "lat": 38.7319025,
+      "lon": -9.1482713,
+      "hours": {
+        "sat": [
+          "12:30",
+          "15:00"
+        ]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Monthly Saturday Bottomless Drag Brunch (12:30–15:00) with Queens Office",
+        "All-you-can-eat buffet and unlimited mimosas",
+        "Live drag lip-sync performances and DJ set",
+        "WOTELS social bar and event space in Picoas"
+      ],
+      "instagram": "garagemdavizinha.wot",
+      "events_url": "https://www.garagemdavizinha.com/dragbrunch",
+      "sources": [
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/13727788997",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://www.garagemdavizinha.com/dragbrunch",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://www.garagemdavizinha.com/eventos/drag-brunch-1",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
     {
       "id": "lisbon-finalmente-club",
       "name": "Finalmente Club",

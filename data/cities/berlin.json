@@ -2,7 +2,7 @@
   "meta": {
     "country": "Germany",
     "gayborhood": "Schöneberg / Kreuzberg",
-    "last_updated": "2026-10-06",
+    "last_updated": "2026-12-01",
     "lat": 52.52,
     "lon": 13.405,
     "name": "Berlin",
@@ -13,6 +13,128 @@
   },
   "venues": [
     {
+      "address": "Pflügerstraße 19, 12047 Berlin",
+      "category": "brunch",
+      "hours": {
+        "sun": [
+          "09:00",
+          "22:30"
+        ],
+        "mon": [
+          "09:00",
+          "22:30"
+        ],
+        "tue": [
+          "09:00",
+          "22:30"
+        ],
+        "wed": [
+          "09:00",
+          "22:30"
+        ],
+        "thu": [
+          "09:00",
+          "22:30"
+        ],
+        "fri": [
+          "09:00",
+          "22:30"
+        ],
+        "sat": [
+          "09:00",
+          "22:30"
+        ]
+      },
+      "hours_verified": true,
+      "id": "berlin-das-hoven",
+      "instagram": "das_hoven",
+      "lat": 52.4905761,
+      "lon": 13.4315445,
+      "live_counter": null,
+      "name": "Das Hoven",
+      "neighborhood": "Neukölln (Kreuzkölln)",
+      "review_features": [
+        "Queer café-restaurant in Kreuzkölln (Neukölln)",
+        "Hosts recurring drag brunches (Divalicious and seasonal editions)",
+        "Homemade bread, brioche, and vegetarian and vegan menu options",
+        "Large outdoor terrace and daily breakfast-to-dinner service"
+      ],
+      "sources": [
+        {
+          "retrieved_at": "2026-12-01",
+          "tier": 3,
+          "url": "https://www.dashoven.de/"
+        },
+        {
+          "retrieved_at": "2026-12-01",
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/7024423260"
+        }
+      ]
+    },
+    {
+      "address": "Karl-Marx-Straße 101, 12043 Berlin",
+      "category": "brunch",
+      "events_url": "https://ducttape.berlin/drag-brunch",
+      "hours": {
+        "sun": [
+          "10:00",
+          "16:00"
+        ],
+        "mon": [
+          "10:00",
+          "16:00"
+        ],
+        "wed": [
+          "10:00",
+          "16:00"
+        ],
+        "thu": [
+          "10:00",
+          "16:00"
+        ],
+        "fri": [
+          "10:00",
+          "18:00"
+        ],
+        "sat": [
+          "10:00",
+          "18:00"
+        ]
+      },
+      "hours_verified": true,
+      "id": "berlin-the-dawn-neukoelln",
+      "instagram": "thedawn_berlin",
+      "lat": 52.4795388,
+      "lon": 13.4378878,
+      "live_counter": null,
+      "name": "The Dawn Neukölln",
+      "neighborhood": "Neukölln",
+      "review_features": [
+        "Rooftop brunch restaurant atop Kalle Neukölln",
+        "Home venue for DUCT TAPE × fritz-kola recurring Sunday Drag Brunch",
+        "Free-entry seasonal editions with multiple drag show blocks (12:00–15:00)",
+        "À la carte brunch menu; advance table reservation recommended"
+      ],
+      "sources": [
+        {
+          "retrieved_at": "2026-12-01",
+          "tier": 3,
+          "url": "https://the-dawn.de/neukolln/"
+        },
+        {
+          "retrieved_at": "2026-12-01",
+          "tier": 3,
+          "url": "https://ducttape.berlin/drag-brunch"
+        },
+        {
+          "retrieved_at": "2026-12-01",
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/way/333972925"
+        }
+      ]
+    },
+    {
       "address": "Kleiststraße 35, 10787 Berlin",
       "category": "cruise",
       "hours": "24h",
@@ -21,6 +143,7 @@
       "instagram": null,
       "lat": 52.500273,
       "lon": 13.349365,
+      "live_counter": null,
       "name": "BULL Berlin",
       "neighborhood": "Schöneberg",
       "review_features": [
@@ -40,8 +163,7 @@
           "tier": 2,
           "url": "https://www.patroc.com/gay/berlin/d/bull.html"
         }
-      ],
-      "live_counter": null
+      ]
     },
     {
       "address": "Mehringdamm 34, 10961 Berlin",
@@ -81,6 +203,7 @@
       "instagram": null,
       "lat": 52.49364,
       "lon": 13.38734,
+      "live_counter": null,
       "name": "Boiler Berlin",
       "neighborhood": "Kreuzberg",
       "review_features": [
@@ -105,8 +228,7 @@
           "tier": 3,
           "url": "https://boiler-berlin.de/zeiten/"
         }
-      ],
-      "live_counter": null
+      ]
     },
     {
       "address": "Mehringdamm 32, 10961 Berlin",
@@ -118,6 +240,7 @@
       "instagram": "clubsauna.berlin",
       "lat": 52.4938045,
       "lon": 13.3877873,
+      "live_counter": null,
       "name": "Club Sauna",
       "neighborhood": "Kreuzberg",
       "review_features": [
@@ -142,8 +265,7 @@
           "tier": 3,
           "url": "https://clubsauna.berlin/en/inside/"
         }
-      ],
-      "live_counter": null
+      ]
     },
     {
       "address": "Mehringdamm 62, 10961 Berlin",
@@ -183,6 +305,7 @@
       "instagram": null,
       "lat": 52.490922,
       "lon": 13.38651,
+      "live_counter": null,
       "name": "Rauschgold",
       "neighborhood": "Kreuzberg",
       "review_features": [
@@ -201,8 +324,7 @@
           "tier": 2,
           "url": "https://gaycation.eu/germany/berlin/bars/rauschgold"
         }
-      ],
-      "live_counter": null
+      ]
     },
     {
       "address": "Mehringdamm 61, 10961 Berlin",
@@ -242,6 +364,7 @@
       "instagram": null,
       "lat": 52.49083,
       "lon": 13.387054,
+      "live_counter": null,
       "name": "Melitta Sundström",
       "neighborhood": "Kreuzberg",
       "review_features": [
@@ -260,8 +383,7 @@
           "tier": 2,
           "url": "https://inyourpocket.com/germany/berlin/venues/melitta-sundstrom"
         }
-      ],
-      "live_counter": null
+      ]
     },
     {
       "address": "Motzstraße 5, 10777 Berlin",
@@ -301,6 +423,7 @@
       "instagram": null,
       "lat": 52.49876,
       "lon": 13.35165,
+      "live_counter": null,
       "name": "Heile Welt",
       "neighborhood": "Schöneberg",
       "review_features": [
@@ -319,8 +442,7 @@
           "tier": 0,
           "url": "https://mapcarta.com/N3826014006"
         }
-      ],
-      "live_counter": null
+      ]
     },
     {
       "address": "Fuggerstraße 37, 10777 Berlin",
@@ -360,6 +482,7 @@
       "instagram": null,
       "lat": 52.4991,
       "lon": 13.34153,
+      "live_counter": null,
       "name": "Woof Berlin",
       "neighborhood": "Schöneberg",
       "review_features": [
@@ -378,8 +501,7 @@
           "tier": 0,
           "url": "https://mapcarta.com/N13186226466"
         }
-      ],
-      "live_counter": null
+      ]
     },
     {
       "address": "Oranienstraße 187, 10999 Berlin",
@@ -419,6 +541,7 @@
       "instagram": null,
       "lat": 52.500561,
       "lon": 13.421686,
+      "live_counter": null,
       "name": "Roses",
       "neighborhood": "Kreuzberg",
       "review_features": [
@@ -437,8 +560,7 @@
           "tier": 2,
           "url": "https://www.mapquest.com/de/roses-bar-berlin-523068775"
         }
-      ],
-      "live_counter": null
+      ]
     },
     {
       "address": "Köpenicker Straße 76, 10179 Berlin",
@@ -474,6 +596,7 @@
       "instagram": null,
       "lat": 52.51111,
       "lon": 13.41667,
+      "live_counter": null,
       "name": "KitKatClub",
       "neighborhood": "Mitte (near Kreuzberg)",
       "review_features": [
@@ -492,8 +615,7 @@
           "tier": 1,
           "url": "https://en.wikipedia.org/wiki/KitKatClub"
         }
-      ],
-      "live_counter": null
+      ]
     }
   ],
   "events": [

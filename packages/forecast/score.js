@@ -6,6 +6,7 @@ export const PRIOR_ESS = 10;
 
 // Starting assumptions, not learned values. Weekend is Fri/Sat/Sun.
 export const CATEGORY_PRIORS = {
+  brunch: { weekend: 0.72, weeknight: 0.25, name: 'drag brunch' },
   bar: { weekend: 0.66, weeknight: 0.38, name: 'bar' },
   club: { weekend: 0.7, weeknight: 0.42, name: 'club' },
   cruise: { weekend: 0.68, weeknight: 0.4, name: 'cruising bar' },

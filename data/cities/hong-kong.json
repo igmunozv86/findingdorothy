@@ -8,7 +8,7 @@
     "lat": 22.278333333333,
     "lon": 114.15861111111,
     "status": "live",
-    "last_updated": "2026-10-06",
+    "last_updated": "2026-12-01",
     "tz": "Asia/Hong_Kong"
   },
   "venues": [
@@ -20,12 +20,31 @@
       "address": "62 Jervois Street, Sheung Wan, Hong Kong",
       "lat": 22.2849129,
       "lon": 114.1516256,
-      "hours": "no recent data",
+      "hours": {
+        "mon": [
+          "19:00"
+        ],
+        "tue": [
+          "19:00"
+        ],
+        "wed": [
+          "19:00"
+        ],
+        "thu": [
+          "19:00"
+        ],
+        "fri": [
+          "19:00"
+        ],
+        "sat": [
+          "19:00"
+        ]
+      },
       "hours_verified": false,
       "review_features": [
         "LGBTIQ+ dining and entertainment nightspot",
         "Listed address is 62 Jervois Street, Sheung Wan",
-        "Own page says to enter via Cafe Queen by FLM at 237 Queen's",
+        "Own Linktree publishes Mon-Sat 7pm-late schedule",
         "Own Facebook advertises drag shows"
       ],
       "instagram": "flmhk",
@@ -38,12 +57,111 @@
         {
           "tier": 3,
           "url": "https://www.flmhk.net/",
-          "retrieved_at": "2026-10-06"
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://linktr.ee/Flmhk",
+          "retrieved_at": "2026-12-01"
         },
         {
           "tier": 3,
           "url": "https://www.facebook.com/flmhk",
           "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "hong-kong-the-pontiac",
+      "name": "The Pontiac",
+      "category": "bar",
+      "neighborhood": "Central",
+      "address": "13 Old Bailey Street, Central, Hong Kong",
+      "lat": 22.2815799,
+      "lon": 114.1535381,
+      "hours": {
+        "sun": [
+          "14:00",
+          "00:00"
+        ],
+        "mon": [
+          "16:00",
+          "01:00"
+        ],
+        "tue": [
+          "16:00",
+          "01:00"
+        ],
+        "wed": [
+          "16:00",
+          "01:00"
+        ],
+        "thu": [
+          "16:00",
+          "01:00"
+        ],
+        "fri": [
+          "16:00",
+          "01:00"
+        ],
+        "sat": [
+          "14:00",
+          "01:00"
+        ]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Queer-friendly rock-and-roll cocktail bar on Old Bailey Street",
+        "Own site publishes 13 Old Bailey Street address and daily hours",
+        "Anchor venue for Hong Kong Pride community programming"
+      ],
+      "instagram": "wearethepontiac",
+      "sources": [
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/node/4682303191",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://www.thepontiac.com/",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "hong-kong-fa-gai",
+      "name": "Fa Gai",
+      "category": "bar",
+      "neighborhood": "Central",
+      "address": "G/F, Wyndham Mansion, 32 Wyndham Street, Central, Hong Kong",
+      "lat": 22.2799045,
+      "lon": 114.1552866,
+      "hours": "no recent data",
+      "hours_verified": false,
+      "review_features": [
+        "Queer-friendly bar and restaurant on Wyndham Street",
+        "Hosts local and international drag shows and weekend DJ sets",
+        "Own site confirms G/F 32 Wyndham Street, Central address"
+      ],
+      "instagram": "fagaihk",
+      "sources": [
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/way/590627646",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://fa-gai.com/",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://www.instagram.com/fagaihk/",
+          "retrieved_at": "2026-12-01"
         }
       ],
       "live_counter": null
@@ -103,7 +221,7 @@
         {
           "tier": 3,
           "url": "https://cesauna.com/",
-          "retrieved_at": "2026-10-06"
+          "retrieved_at": "2026-12-01"
         },
         {
           "tier": 3,
@@ -119,6 +237,100 @@
           "tier": 3,
           "url": "https://cesauna.com/location-%E4%BD%8D%E7%BD%AE",
           "retrieved_at": "2026-10-06"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "hong-kong-big-top-sauna",
+      "name": "Big Top Sauna",
+      "category": "sauna",
+      "neighborhood": "Mong Kok",
+      "address": "2/F, Cornwall Court, 687-689 Nathan Road, Mong Kok, Hong Kong",
+      "lat": 22.3197796,
+      "lon": 114.1690174,
+      "hours": {
+        "sun": [
+          "13:00",
+          "02:00"
+        ],
+        "mon": [
+          "13:00",
+          "02:00"
+        ],
+        "tue": [
+          "13:00",
+          "02:00"
+        ],
+        "wed": [
+          "13:00",
+          "02:00"
+        ],
+        "thu": [
+          "13:00",
+          "02:00"
+        ],
+        "fri": [
+          "13:00",
+          "02:00"
+        ],
+        "sat": [
+          "13:00",
+          "02:00"
+        ]
+      },
+      "hours_verified": true,
+      "review_features": [
+        "Men's sauna in Cornwall Court near Mong Kok MTR exits A1 and C1",
+        "Own site publishes daily 13:00-02:00 hours year-round",
+        "Posted first-time entry fee HK$180 with themed days and student promos"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/way/316843133",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "http://www.bigtophk.com/zh-hant/5046",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "http://www.bigtophk.com/zh-hant/5047",
+          "retrieved_at": "2026-12-01"
+        }
+      ],
+      "live_counter": null
+    },
+    {
+      "id": "hong-kong-soda-sauna",
+      "name": "Soda Sauna",
+      "category": "sauna",
+      "neighborhood": "Causeway Bay",
+      "address": "1/F, Overseas Building, 417-421 Hennessy Road, Causeway Bay, Hong Kong",
+      "lat": 22.279456,
+      "lon": 114.1807627,
+      "hours": "no recent data",
+      "hours_verified": false,
+      "review_features": [
+        "Men's cruising sauna on Hennessy Road near Causeway Bay MTR",
+        "Dry sauna, steam room, darkroom, maze, and private cabins",
+        "Own WordPress page lists Overseas Building, 417 Hennessy Road"
+      ],
+      "instagram": null,
+      "sources": [
+        {
+          "tier": 0,
+          "url": "https://www.openstreetmap.org/way/295779313",
+          "retrieved_at": "2026-12-01"
+        },
+        {
+          "tier": 3,
+          "url": "https://sodasaunahk.wordpress.com/",
+          "retrieved_at": "2026-12-01"
         }
       ],
       "live_counter": null
