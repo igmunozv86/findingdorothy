@@ -10,6 +10,7 @@ import { assembleForecast, dayScore, isShutdown, loadForecastInputs } from '../p
 import { freshOccupancy, signalMarkup } from '../packages/forecast/live.js';
 import { fetchWeather } from '../packages/forecast/weather.js';
 import { loadCities } from '../packages/cities/load.js';
+import { AIRPORT_CODES } from '../packages/cities/airports.js';
 import { CONDITIONAL_GROUPS, FLAGS, GROUPS, bandLabel, groupForCategory } from '../packages/cities/taxonomy.js';
 
 function publicAuthConfig() {
@@ -795,50 +796,6 @@ function snapshotVenue(venue, city) {
     lon: typeof venue.lon === 'number' ? venue.lon : null,
   };
 }
-
-const AIRPORT_CODES = {
-  amsterdam: ['AMS'],
-  bangkok: ['BKK', 'DMK'],
-  barcelona: ['BCN'],
-  berlin: ['BER'],
-  bogota: ['BOG'],
-  'buenos-aires': ['EZE', 'AEP', 'BUE'],
-  'cape-town': ['CPT'],
-  chicago: ['ORD', 'MDW', 'CHI'],
-  cologne: ['CGN'],
-  'fort-lauderdale': ['FLL'],
-  'hong-kong': ['HKG'],
-  lima: ['LIM'],
-  lisbon: ['LIS'],
-  london: ['LHR', 'LGW', 'STN', 'LTN', 'LCY', 'LON'],
-  'los-angeles': ['LAX', 'BUR', 'LGB'],
-  madrid: ['MAD'],
-  manchester: ['MAN'],
-  melbourne: ['MEL'],
-  'mexico-city': ['MEX', 'NLU', 'CDMX'],
-  miami: ['MIA'],
-  milan: ['MXP', 'LIN', 'BGY', 'MIL'],
-  montevideo: ['MVD'],
-  montreal: ['YUL', 'YMQ'],
-  'new-york': ['JFK', 'LGA', 'EWR', 'NYC'],
-  paris: ['CDG', 'ORY', 'PAR'],
-  'puerto-vallarta': ['PVR'],
-  'rio-de-janeiro': ['GIG', 'SDU', 'RIO'],
-  rome: ['FCO', 'CIA', 'ROM'],
-  salvador: ['SSA'],
-  'san-francisco': ['SFO', 'OAK', 'SJC'],
-  santiago: ['SCL'],
-  'sao-paulo': ['GRU', 'CGH', 'VCP', 'SAO'],
-  seattle: ['SEA'],
-  sydney: ['SYD'],
-  taipei: ['TPE', 'TSA'],
-  'tel-aviv': ['TLV'],
-  tokyo: ['HND', 'NRT', 'TYO'],
-  toronto: ['YYZ', 'YTZ', 'YTO'],
-  vancouver: ['YVR'],
-  'vina-del-mar': ['VAP', 'SCL'],
-  'washington-dc': ['DCA', 'IAD', 'BWI', 'WAS'],
-};
 
 function buildTonight() {
   const cities = LIVE.map((city) => {

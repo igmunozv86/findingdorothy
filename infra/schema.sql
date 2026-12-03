@@ -1,5 +1,8 @@
--- FindingDorothy schema v0 — Postgres
--- Schema-as-code: the running instance comes in Phase 1.
+-- FindingDorothy schema v0 — historical Phase 0 design reference.
+-- ACTIVE SCHEMA-OF-RECORD: supabase/migrations/
+--   - 20261007040000_account.sql          (profiles, favorites, reviews, alert_prefs, reward_visits)
+--   - 20261008130000_signals.sql          (checkins, review extensions, RPCs)
+--   - 20261203120000_catalog_and_occupancy.sql (cities, venues, venue_signals, events, occupancy, RLS)
 -- Every signal needs a source; every source needs a date.
 
 CREATE TABLE venues (

@@ -1,1 +1,1 @@
-{"description":"Gay travel intel, powered by real reviews.","name":"findingdorothy","private":true,"type":"module","scripts":{"build":"node scripts/build-web.mjs"},"version":"0.1.0","workspaces":["apps/*","packages/*","services/*"]}
+{"description":"Gay travel intel, powered by real reviews.","name":"findingdorothy","private":true,"type":"module","scripts":{"build":"node scripts/build-web.mjs","ingest":"node scripts/ingest-supabase.mjs","ingest:dry":"node scripts/ingest-supabase.mjs --dry-run"},"version":"0.1.0","workspaces":["apps/*","packages/*","services/*"]}
