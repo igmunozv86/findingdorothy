@@ -1186,8 +1186,7 @@ function homeTonightHtml() {
               <div class="cx-city-meta">
                 <p class="cx-city-name" data-place>${escapeHtml(city.name)}, ${escapeHtml(city.country)}</p>
                 <p class="cx-city-facts">
-                  <span data-day>${escapeHtml(when.dayName)}</span>,
-                  <span data-date>${escapeHtml(when.shortDate)}</span> ·
+                  <span><span data-day>${escapeHtml(when.dayName)}</span>, <span data-date>${escapeHtml(when.shortDate)}</span></span> ·
                   <span data-clock data-tz="${escapeHtml(city.tz)}">${escapeHtml(zonedNow(new Date(), city.tz).timeLabel)}</span>
                   <span class="cx-temp-wrap">· <span data-temp>${escapeHtml(city.weather.temp)}</span> ${skyMark(city)}</span>
                 </p>
@@ -4468,8 +4467,9 @@ ${LIVE.map((_, index) => `    .world.is-open .acc-item:nth-child(${index + 1}) {
       .cx-desk-bar { display: flex; }
       .cx-city-bar { flex-direction: row; align-items: center; justify-content: space-between; padding: 0.95rem 1.25rem; }
       .cx-mood-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; }
-      .cx-mood-card { flex-direction: column; align-items: stretch; padding: 1.2rem; gap: 1rem; border-radius: 22px; }
-      .cx-mood-card .cx-mood-left { justify-content: space-between; align-items: flex-start; }
+      .cx-mood-card { flex-direction: column; align-items: flex-start; justify-content: space-between; padding: 1.2rem; gap: 1rem; border-radius: 22px; }
+      .cx-mood-card .cx-mood-left { justify-content: flex-start; align-items: flex-start; width: 100%; }
+      .cx-mood-card .cx-mood-pill { align-self: flex-start; }
       .cx-sticky-inner { flex-wrap: nowrap; }
       .cx-mood-chips { order: 0; width: auto; flex: 1; justify-content: center; }
       .cx-city-list { grid-template-columns: repeat(2, minmax(0, 1fr)); max-height: 410px; }
