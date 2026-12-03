@@ -6298,6 +6298,7 @@ ${pridePageHtml()}
       closeSheet();
       closeCheckInSheet();
       paintHome();
+      if (step === 3) trackEvent('forecast_view', { city_slug: homeCityId, meta: { group: cxGroup, when: cxWhen } });
       if (scrollTop) window.scrollTo({ top: 0, left: 0, behavior: 'smooth' });
     }
 
@@ -6559,6 +6560,7 @@ ${pridePageHtml()}
       hit.addEventListener('click', () => {
         cxSelectedId = venue.id;
         cxHighlightCheckin = false;
+        trackEvent('venue_click', { city_slug: homeCityId, venue_id: venue.id });
         if (DESK_SPLIT.matches) paintLists();
         else openSheet(venue.id, percent + '%');
       });
@@ -6597,6 +6599,7 @@ ${pridePageHtml()}
         event.stopPropagation();
         cxSelectedId = venue.id;
         cxHighlightCheckin = false;
+        trackEvent('venue_click', { city_slug: homeCityId, venue_id: venue.id });
         if (DESK_SPLIT.matches) paintLists();
         else openSheet(venue.id, percent + '%');
       });
@@ -6965,6 +6968,7 @@ ${pridePageHtml()}
       if (location.hash !== next) history.pushState(null, '', next);
       renderHome(true);
       hydrateCity(id);
+      trackEvent('city_search', { city_slug: id });
     }
 
     function curveSvg(curve, hour) {
@@ -7361,6 +7365,18 @@ ${pridePageHtml()}
     window.__fdDataSource = 'static';
     const apiCityCache = new Map();
     const API_CITY_TTL_MS = 5 * 60 * 1000;
+
+    function trackEvent(eventType, payload) {
+      if (typeof fetch !== 'function') return;
+      try {
+        fetch('/api/track', {
+          method: 'POST',
+          keepalive: true,
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ event_type: eventType, ...(payload || {}) }),
+        }).catch(() => {});
+      } catch (err) {}
+    }
 
     function mergeCityPayload(incoming) {
       if (!incoming || !incoming.id) return;

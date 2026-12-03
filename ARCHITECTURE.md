@@ -1,7 +1,62 @@
-# FindingDorothy — System Architecture v0
-*2026-10-04 · Prototype-stage technical blueprint. Launch cities: San Francisco, Madrid, Paris, Cologne.*
+# FindingDorothy — System Architecture v1
+*Updated 2026-12-03 · API + Supabase database + Cloudflare Worker live architecture (static fallback preserved).*
 
-## City files (current)
+## Live Runtime Architecture (Current)
+
+```
+data/cities/*.json (authoring source of truth — 41 cities, 368 venues, 44 pride events)
+        │
+        ▼  npm run ingest (scripts/ingest-supabase.mjs, idempotent + validateCity)
+Supabase Postgres (ONE database, Free Tier, RLS enabled on every table)
+        │
+        ▼  PostgREST over HTTPS + pure packages/forecast scoring
+Cloudflare Worker (`bitter-bar-c14c`, src/worker.js + wrangler.jsonc)
+  ├── /api/*  ──▶ Worker (edge-cached reads + Open-Meteo weather + anonymous check-ins/tracking)
+  └── /*      ──▶ Static Assets (apps/web/index.html with PIN gate + static fallback)
+```
+
+### Database Schema (`supabase/migrations/` — single source of truth)
+
+1. `20261007040000_account.sql` + `20261008130000_signals.sql`: user-owned account tables (`profiles`, `favorites`, `reviews`, `alert_prefs`, `reward_visits`, `checkins`) with strict `auth.uid() = user_id` RLS and `check_in()` / `delete_my_account()` RPCs.
+2. `20261203120000_catalog_and_occupancy.sql`: catalog & occupancy tables using canonical `TEXT` slugs (`cities.slug`, `venues.id`):
+   - `cities` (`slug`, `name`, `country`, `region`, `gayborhood`, `lat`, `lon`, `tz`, `status`, `airports text[]`, `last_updated`)
+   - `venues` (`id`, `city_slug`, `name`, `category`, `neighborhood`, `address`, `lat`, `lon`, `hours jsonb`, `hours_verified`, `review_features jsonb`, `instagram`, `events_url`, `live_counter_url`, `sources jsonb`, `google_place_id`, `status`)
+   - `venue_signals` (external review evidence: `source_url`, `source_tier`, `source_type`, `retrieved_at`, `aspect`, `sentiment`, `evidence_date`, `quote`, `recency_weight` — separate from user `public.reviews`)
+   - `events` (organizer-verified Pride calendar: deterministic `id`, `city_slug`, `name`, `type`, `start_date`, `end_date`, `source_url`)
+   - `occupancy` (venue `live_counter` readings + anonymous `checkin` `dead|ok|packed` rows, zero PII) + view `latest_live_occupancy`
+   - **RLS:** public read-only (`SELECT`) on catalog tables; all catalog writes restricted to `SUPABASE_SERVICE_ROLE_KEY`.
+3. `20261203130000_behavior_events.sql`: private zero-PII product analytics (`behavior_events`: `event_type ∈ {venue_click, forecast_view, city_search}`, `city_slug`, `venue_id`, `meta`). RLS enabled with no public read/write (Worker `service_role` inserts only).
+
+### Cloudflare Worker API (`src/worker.js`, `wrangler.jsonc`)
+
+- `GET /api/health` — lightweight DB connectivity check (`db: "connected" | "unconfigured" | "error"`).
+- `GET /api/config` — public client config only (`supabaseUrl`, `supabaseAnonKey`, `googleClientId`, `apiMode`). Never returns `SUPABASE_SERVICE_ROLE_KEY`.
+- `GET /api/cities` — live cities with IATA airport codes, open counts, scores, and events (edge-cached 5 min; optional `?include=venues`).
+- `GET /api/cities/:slug` — city + operating venues + Pride events + live Open-Meteo weather + fresh 15-min live counters + 24-hour `curve`/`open` forecast computed in-Worker via pure `packages/forecast/snapshot.js`.
+- `GET /api/venues` — operating venues filterable by `?city=<slug>` and `?category=<brunch|bar|club|sauna|cruise|sex>`.
+- `GET /api/events` — Pride calendar joined with city metadata (optional `?city=<slug>`).
+- `POST /api/checkins` — anonymous `dead|ok|packed` check-in → writes to `public.occupancy` (zero PII, zero IP).
+- `POST /api/track` — allowlisted zero-PII product events (`venue_click`, `forecast_view`, `city_search`) → writes to `public.behavior_events`. Page views are handled cookielessly by Cloudflare Web Analytics.
+
+### Environment Variables & Secrets (NEVER committed to this public repo)
+
+| Name | Where set | Exposure | Purpose |
+|---|---|---|---|
+| `SUPABASE_URL` | `.env.local` + Cloudflare Runtime Secrets (Production & Staging) | Public (via `/api/config`) | Supabase project URL |
+| `SUPABASE_ANON_KEY` | `.env.local` + Cloudflare Runtime Secrets (Production & Staging) | Public (via `/api/config`, guarded by RLS) | Publishable/anon key for reads & Auth |
+| `SUPABASE_SERVICE_ROLE_KEY` | `.env.local` + Cloudflare Runtime Secrets (Secret type ONLY) | **Server-only** (Worker & ingestion script) | Writes (`ingest`, `/api/checkins`, `/api/track`) |
+| `GOOGLE_CLIENT_ID` | Optional Cloudflare Runtime Variable; primary Google OAuth Client ID + Secret live in Supabase Auth Dashboard | Public client ID only | Optional Google One-Tap; standard Google OAuth uses `signInWithOAuth({ provider: 'google' })` |
+
+### Ingestion & Deployment Runbook
+
+1. **Authoring & validation:** Research workers write `data/staging/`, parent validates via `node scripts/select-venues.mjs` and merges to `data/cities/<slug>.json` via `node scripts/merge-cities.mjs`.
+2. **Dry-run check:** `npm run ingest:dry` validates all 41 city files with `packages/cities/validate.js` and prints counts without writing.
+3. **Database sync:** `npm run ingest` (or `node scripts/ingest-supabase.mjs --city <slug>`) idempotently upserts `cities`, `venues`, and `events`, preserves `google_place_id`, and soft-closes (`status = 'closed'`) any venue removed from JSON.
+4. **Tests & build:** `npm test` runs `packages/forecast/score.test.js` + `src/worker.test.js`; `npm run build` rebuilds the static fallback (`apps/web/index.html`, preserving `#fd-gate` PIN gate).
+5. **Deploy flow:** Push to `staging` → verify Cloudflare Preview URL (`staging-bitter-bar-c14c...workers.dev`) → merge to `main` (auto-deploys `findingdorothy.app`).
+6. **Supabase Free Tier note:** Supabase Free Tier pauses inactive projects after 7 days; the static fallback keeps the site up if paused, and pinging `GET /api/health` prevents idle pause.
+
+## City files (authoring format)
 
 Staging is the research inbox. Production is `data/cities/<slug>.json`. The page reads production only.
 

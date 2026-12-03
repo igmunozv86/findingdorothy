@@ -200,3 +200,42 @@ test('POST /api/checkins validates input and writes anonymous occupancy row with
     assert.equal(posted.reported_busyness, 'packed');
   });
 });
+
+test('POST /api/track accepts allowlisted zero-PII events and rejects unknown types', async () => {
+  const bad = await worker.fetch(
+    new Request('https://findingdorothy.app/api/track', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ event_type: 'page_view', city_slug: 'san-francisco' }),
+    }),
+    makeEnv(),
+    {}
+  );
+  assert.equal(bad.status, 400);
+
+  let posted = null;
+  await withMockFetch(async (url, init) => {
+    assert.match(String(url), /\/rest\/v1\/behavior_events$/);
+    assert.equal(init.method, 'POST');
+    posted = JSON.parse(init.body);
+    return new Response('', { status: 201 });
+  }, async () => {
+    const ok = await worker.fetch(
+      new Request('https://findingdorothy.app/api/track', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          event_type: 'forecast_view',
+          city_slug: 'san-francisco',
+          meta: { group: 'brunch', when: 'weekend', pii: 'dropped' },
+        }),
+      }),
+      makeEnv(),
+      {}
+    );
+    assert.equal(ok.status, 202);
+    assert.equal(posted.event_type, 'forecast_view');
+    assert.equal(posted.city_slug, 'san-francisco');
+    assert.deepEqual(posted.meta, { group: 'brunch', when: 'weekend' });
+  });
+});

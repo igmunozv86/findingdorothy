@@ -13,6 +13,7 @@ import { FLAGS, STORED_CATEGORIES } from '../packages/cities/taxonomy.js';
 const FORECAST_CELLS = parseCells(cellsJson);
 const FORECAST_WEIGHTS = parseWeights(weightsJson);
 const VALID_CHECKIN_LEVELS = new Set(['dead', 'ok', 'packed']);
+const VALID_TRACK_EVENTS = new Set(['venue_click', 'forecast_view', 'city_search']);
 const SLUG_RE = /^[a-z0-9-]+$/;
 
 function normalizeSupabaseUrl(url) {
@@ -301,6 +302,55 @@ async function handleCheckin(env, request) {
   return jsonResponse({ ok: true, venue_id: venueId, level, observed_at: observedAt }, { status: 201 });
 }
 
+async function handleTrack(env, request) {
+  if (!env.SUPABASE_SERVICE_ROLE_KEY) {
+    return jsonResponse({ ok: false, error: 'Analytics storage not configured' }, { status: 503 });
+  }
+  const contentLength = Number(request.headers.get('content-length') || 0);
+  if (contentLength > 512) {
+    return jsonResponse({ error: 'Payload too large' }, { status: 413 });
+  }
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return jsonResponse({ error: 'Invalid JSON body' }, { status: 400 });
+  }
+
+  const eventType = typeof body?.event_type === 'string' ? body.event_type.trim() : '';
+  if (!VALID_TRACK_EVENTS.has(eventType)) {
+    return jsonResponse({ error: 'event_type must be venue_click, forecast_view, or city_search' }, { status: 400 });
+  }
+  const citySlug = typeof body?.city_slug === 'string' && SLUG_RE.test(body.city_slug.trim())
+    ? body.city_slug.trim().slice(0, 80)
+    : null;
+  const venueId = typeof body?.venue_id === 'string' && SLUG_RE.test(body.venue_id.trim())
+    ? body.venue_id.trim().slice(0, 120)
+    : null;
+
+  const safeMeta = {};
+  if (body?.meta && typeof body.meta === 'object' && !Array.isArray(body.meta)) {
+    for (const key of ['group', 'when']) {
+      const val = body.meta[key];
+      if (typeof val === 'string' && val.length <= 32) safeMeta[key] = val;
+    }
+  }
+
+  await sbFetch(env, 'behavior_events', {
+    method: 'POST',
+    useServiceRole: true,
+    prefer: 'return=minimal',
+    body: {
+      event_type: eventType,
+      city_slug: citySlug,
+      venue_id: venueId,
+      meta: safeMeta,
+    },
+  });
+
+  return jsonResponse({ ok: true }, { status: 202 });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -334,6 +384,9 @@ export default {
       }
       if (request.method === 'POST' && path === '/api/checkins') {
         return await handleCheckin(env, request);
+      }
+      if (request.method === 'POST' && path === '/api/track') {
+        return await handleTrack(env, request);
       }
 
       return jsonResponse({ error: 'Not found' }, { status: 404 });

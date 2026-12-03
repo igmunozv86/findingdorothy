@@ -1020,14 +1020,23 @@
     }
 
     function continueGoogle() {
-      if (!authClient || !authConfig.google) {
-        setAuthError('Google is not connected on this copy.');
+      if (!authClient) {
+        setAuthError('Google sign-in is not connected on this copy.');
         return;
       }
-      loadScript('https://accounts.google.com/gsi/client').then(() => {
-        ensureGoogle();
-        google.accounts.id.prompt();
-      }).catch(() => setAuthError('Google did not finish.'));
+      signing = true;
+      authClient.auth.signInWithOAuth({
+        provider: 'google',
+        options: { redirectTo: location.origin + location.pathname },
+      }).then(({ error }) => {
+        if (error) {
+          signing = false;
+          setAuthError(error.message);
+        }
+      }).catch(() => {
+        signing = false;
+        setAuthError('Google sign-in did not finish.');
+      });
     }
 
     function continueApple() {
@@ -1090,32 +1099,8 @@
       });
     }
 
-    function bootAuth() {
-      paintAccountChrome();
-      const buttons = [
-        ['profile-btn', () => openAccount('menu')],
-        ['join-btn', () => openAccount('auth')],
-      ];
-      buttons.forEach((pair) => {
-        document.getElementById(pair[0]).addEventListener('click', pair[1]);
-      });
-      document.getElementById('foot-join').addEventListener('click', (event) => {
-        event.preventDefault();
-        openAccount('auth');
-      });
-      document.getElementById('account-back').addEventListener('click', (event) => {
-        if (event.target.id === 'account-back') closeAccount();
-      });
-      const handle = document.getElementById('account-handle');
-      let dragStart = 0;
-      handle.addEventListener('pointerdown', (event) => {
-        dragStart = event.clientY;
-        handle.setPointerCapture(event.pointerId);
-      });
-      handle.addEventListener('pointerup', (event) => {
-        if (event.clientY - dragStart > 72) closeAccount();
-      });
-      if (!authConfig.url || !authConfig.anon) return;
+    function initSupabaseAuth() {
+      if (authClient || !authConfig.url || !authConfig.anon) return;
       const arrived = location.hash.indexOf('access_token') !== -1 || location.search.indexOf('code=') !== -1;
       account.ready = false;
       paintAccountChrome();
@@ -1143,7 +1128,7 @@
       }).then((result) => {
         if (!result) return;
         const session = result.data && result.data.session;
-        if (session) applySession(session).then(() => { if (arrived) welcome(); });
+        if (session) applySession(session).then(() => { if (arrived) welcome(session); });
         else {
           account.ready = true;
           paintAccountChrome();
@@ -1158,6 +1143,48 @@
         account.ready = true;
         paintAccountChrome();
       });
+    }
+
+    function bootAuth() {
+      paintAccountChrome();
+      const buttons = [
+        ['profile-btn', () => openAccount('menu')],
+        ['join-btn', () => openAccount('auth')],
+      ];
+      buttons.forEach((pair) => {
+        document.getElementById(pair[0]).addEventListener('click', pair[1]);
+      });
+      document.getElementById('foot-join').addEventListener('click', (event) => {
+        event.preventDefault();
+        openAccount('auth');
+      });
+      document.getElementById('account-back').addEventListener('click', (event) => {
+        if (event.target.id === 'account-back') closeAccount();
+      });
+      const handle = document.getElementById('account-handle');
+      let dragStart = 0;
+      handle.addEventListener('pointerdown', (event) => {
+        dragStart = event.clientY;
+        handle.setPointerCapture(event.pointerId);
+      });
+      handle.addEventListener('pointerup', (event) => {
+        if (event.clientY - dragStart > 72) closeAccount();
+      });
+      if (authConfig.url && authConfig.anon) {
+        initSupabaseAuth();
+        return;
+      }
+      if (typeof fetch !== 'function') return;
+      fetch('/api/config')
+        .then((res) => (res.ok ? res.json() : null))
+        .then((cfg) => {
+          if (!cfg || !cfg.supabaseUrl || !cfg.supabaseAnonKey) return;
+          authConfig.url = cfg.supabaseUrl;
+          authConfig.anon = cfg.supabaseAnonKey;
+          if (cfg.googleClientId) authConfig.google = cfg.googleClientId;
+          initSupabaseAuth();
+        })
+        .catch(() => {});
     }
 
     bootAuth();
