@@ -1,0 +1,6 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bitter-bar-c14c",
+  "compatibility_date": "2026-12-02",
+  "assets": { "directory": "./apps/web" }
+}
