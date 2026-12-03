@@ -4944,6 +4944,7 @@ ${pridePageHtml()}
             cxSelectedId = null;
           }
           renderHome(changed);
+          hydrateCity(match.id);
         }
         current = 'home';
       } else if (raw === 'cities' || raw === 'more-cities') {
@@ -5562,6 +5563,13 @@ ${pridePageHtml()}
       anonCheckins[venueId] = { level: level, at: Date.now() };
       try { localStorage.setItem('fd-anon-checkins', JSON.stringify(anonCheckins)); } catch (err) {}
       if (typeof account !== 'undefined' && account.user && typeof checkIn === 'function') checkIn(venueId);
+      try {
+        fetch('/api/checkins', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ venue_id: venueId, level: level }),
+        }).catch(() => {});
+      } catch (err) {}
     }
     function checkinLabelFor(venueId) {
       const anon = anonCheckins[venueId];
@@ -6956,6 +6964,7 @@ ${pridePageHtml()}
       const next = '#city/' + id;
       if (location.hash !== next) history.pushState(null, '', next);
       renderHome(true);
+      hydrateCity(id);
     }
 
     function curveSvg(curve, hour) {
@@ -7349,7 +7358,60 @@ ${pridePageHtml()}
     });
 
     /* ACCOUNT */
+    window.__fdDataSource = 'static';
+    const apiCityCache = new Map();
+    const API_CITY_TTL_MS = 5 * 60 * 1000;
+
+    function mergeCityPayload(incoming) {
+      if (!incoming || !incoming.id) return;
+      const idx = tonight.cities.findIndex((c) => c.id === incoming.id);
+      if (idx >= 0) {
+        const prev = tonight.cities[idx];
+        const keepVenues = Array.isArray(incoming.venues) ? incoming.venues : prev.venues;
+        const keepWeather = incoming.weather && incoming.weather.temp ? incoming.weather : prev.weather;
+        tonight.cities[idx] = { ...prev, ...incoming, venues: keepVenues, weather: keepWeather };
+      } else if (Array.isArray(incoming.venues)) {
+        tonight.cities.push(incoming);
+      }
+    }
+
+    function hydrateCity(slug) {
+      if (!slug || typeof fetch !== 'function') return;
+      const cachedAt = apiCityCache.get(slug);
+      if (cachedAt && Date.now() - cachedAt < API_CITY_TTL_MS) return;
+      apiCityCache.set(slug, Date.now());
+      fetch('/api/cities/' + encodeURIComponent(slug))
+        .then((res) => (res.ok ? res.json() : null))
+        .then((data) => {
+          if (!data || !Array.isArray(data.venues)) {
+            apiCityCache.delete(slug);
+            return;
+          }
+          mergeCityPayload(data);
+          window.__fdDataSource = 'api';
+          if (homeCityId === slug) paintHome();
+        })
+        .catch(() => {
+          apiCityCache.delete(slug);
+        });
+    }
+
+    function hydrateApi() {
+      if (typeof fetch !== 'function') return;
+      fetch('/api/cities')
+        .then((res) => (res.ok ? res.json() : null))
+        .then((data) => {
+          if (!data || !Array.isArray(data.cities) || !data.cities.length) return;
+          data.cities.forEach((summary) => mergeCityPayload(summary));
+          window.__fdDataSource = 'api';
+          paintHome();
+          hydrateCity(homeCityId);
+        })
+        .catch(() => {});
+    }
+
     renderHome(false);
+    hydrateApi();
     let seenHour = activeHour(homeCity());
     setInterval(() => {
       const hour = activeHour(homeCity());

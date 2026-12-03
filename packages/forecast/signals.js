@@ -28,16 +28,20 @@ export const PHASE_LOG_ODDS = {
 
 const DAY_NAMES = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
 
+export function parseWeights(raw) {
+  const weights = { ...INITIAL_WEIGHTS };
+  if (!raw || typeof raw !== 'object') return weights;
+  const stored = raw.weights && typeof raw.weights === 'object' ? raw.weights : raw;
+  for (const kind of Object.keys(INITIAL_WEIGHTS)) {
+    const value = Number(stored[kind]);
+    if (Number.isFinite(value)) weights[kind] = value;
+  }
+  return weights;
+}
+
 export function loadWeights(fileUrl) {
   try {
-    const raw = JSON.parse(readFileSync(fileUrl, 'utf8'));
-    const stored = raw.weights && typeof raw.weights === 'object' ? raw.weights : raw;
-    const weights = { ...INITIAL_WEIGHTS };
-    for (const kind of Object.keys(INITIAL_WEIGHTS)) {
-      const value = Number(stored[kind]);
-      if (Number.isFinite(value)) weights[kind] = value;
-    }
-    return weights;
+    return parseWeights(JSON.parse(readFileSync(fileUrl, 'utf8')));
   } catch {
     return { ...INITIAL_WEIGHTS };
   }

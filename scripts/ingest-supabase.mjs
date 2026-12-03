@@ -163,16 +163,19 @@ function chunk(list, size) {
 
 class SupabaseRest {
   constructor(url, serviceRoleKey) {
-    this.base = url.replace(/\/+$/, '');
-    this.key = serviceRoleKey;
+    this.base = url.trim().replace(/\/+$/, '').replace(/\/rest\/v1$/i, '');
+    this.key = serviceRoleKey.trim();
   }
 
   async request(path, { method = 'GET', body, prefer } = {}) {
     const headers = {
       apikey: this.key,
-      Authorization: `Bearer ${this.key}`,
       Accept: 'application/json',
     };
+    // Legacy service_role keys are JWTs (eyJ...); newer sb_secret_ keys authenticate via apikey alone.
+    if (!this.key.startsWith('sb_')) {
+      headers.Authorization = `Bearer ${this.key}`;
+    }
     if (body !== undefined) headers['Content-Type'] = 'application/json';
     if (prefer) headers.Prefer = prefer;
 

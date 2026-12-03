@@ -26,18 +26,22 @@ export function isShutdown(venue) {
   return flag === 'closed' || flag === 'out_of_business' || flag === 'shutdown' || venue.out_of_business === true;
 }
 
-export function loadCells(fileUrl) {
+export function parseCells(raw) {
   const cells = startingCells();
-  try {
-    const raw = JSON.parse(readFileSync(fileUrl, 'utf8'));
-    const stored = raw.cells && typeof raw.cells === 'object' ? raw.cells : raw;
-    for (const [key, cell] of Object.entries(stored)) {
-      if (cell && Number.isFinite(cell.alpha) && Number.isFinite(cell.beta)) cells[key] = cell;
-    }
-  } catch {
-    // Starting assumptions only.
+  if (!raw || typeof raw !== 'object') return cells;
+  const stored = raw.cells && typeof raw.cells === 'object' ? raw.cells : raw;
+  for (const [key, cell] of Object.entries(stored)) {
+    if (cell && Number.isFinite(cell.alpha) && Number.isFinite(cell.beta)) cells[key] = cell;
   }
   return cells;
+}
+
+export function loadCells(fileUrl) {
+  try {
+    return parseCells(JSON.parse(readFileSync(fileUrl, 'utf8')));
+  } catch {
+    return startingCells();
+  }
 }
 
 export function dayScore(venue, dow, cells = startingCells()) {
