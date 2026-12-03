@@ -796,6 +796,50 @@ function snapshotVenue(venue, city) {
   };
 }
 
+const AIRPORT_CODES = {
+  amsterdam: ['AMS'],
+  bangkok: ['BKK', 'DMK'],
+  barcelona: ['BCN'],
+  berlin: ['BER'],
+  bogota: ['BOG'],
+  'buenos-aires': ['EZE', 'AEP', 'BUE'],
+  'cape-town': ['CPT'],
+  chicago: ['ORD', 'MDW', 'CHI'],
+  cologne: ['CGN'],
+  'fort-lauderdale': ['FLL'],
+  'hong-kong': ['HKG'],
+  lima: ['LIM'],
+  lisbon: ['LIS'],
+  london: ['LHR', 'LGW', 'STN', 'LTN', 'LCY', 'LON'],
+  'los-angeles': ['LAX', 'BUR', 'LGB'],
+  madrid: ['MAD'],
+  manchester: ['MAN'],
+  melbourne: ['MEL'],
+  'mexico-city': ['MEX', 'NLU', 'CDMX'],
+  miami: ['MIA'],
+  milan: ['MXP', 'LIN', 'BGY', 'MIL'],
+  montevideo: ['MVD'],
+  montreal: ['YUL', 'YMQ'],
+  'new-york': ['JFK', 'LGA', 'EWR', 'NYC'],
+  paris: ['CDG', 'ORY', 'PAR'],
+  'puerto-vallarta': ['PVR'],
+  'rio-de-janeiro': ['GIG', 'SDU', 'RIO'],
+  rome: ['FCO', 'CIA', 'ROM'],
+  salvador: ['SSA'],
+  'san-francisco': ['SFO', 'OAK', 'SJC'],
+  santiago: ['SCL'],
+  'sao-paulo': ['GRU', 'CGH', 'VCP', 'SAO'],
+  seattle: ['SEA'],
+  sydney: ['SYD'],
+  taipei: ['TPE', 'TSA'],
+  'tel-aviv': ['TLV'],
+  tokyo: ['HND', 'NRT', 'TYO'],
+  toronto: ['YYZ', 'YTZ', 'YTO'],
+  vancouver: ['YVR'],
+  'vina-del-mar': ['VAP', 'SCL'],
+  'washington-dc': ['DCA', 'IAD', 'BWI', 'WAS'],
+};
+
 function buildTonight() {
   const cities = LIVE.map((city) => {
     const now = zonedNow(new Date(), city.tz);
@@ -803,10 +847,13 @@ function buildTonight() {
     const openNow = venues.filter((venue) => venue.open[now.hour]);
     const best = openNow.reduce((max, venue) => Math.max(max, venue.curve[now.hour]), 0);
     const score = openNow.reduce((sum, venue) => sum + venue.curve[now.hour], 0);
+    const airports = AIRPORT_CODES[city.id] || [];
     return {
       id: city.id,
       name: city.name,
       country: city.country,
+      airport: airports[0] || '',
+      airports,
       gayborhood: city.gayborhood || '',
       lat: city.lat,
       lon: city.lon,
@@ -1124,7 +1171,10 @@ function homeTonightHtml() {
   return `    <div class="cx-subbar" id="cx-subbar">
       <div class="cx-subbar-inner">
         <div class="cx-mobile-progress">
-          <span class="cx-step-label" id="cx-step-label">Step 1 of 3 · Location</span>
+          <div class="cx-mob-left">
+            <button type="button" class="cx-mob-back" id="cx-mob-back" hidden>← Back</button>
+            <span class="cx-step-label" id="cx-step-label">Step 1 of 3 · Location</span>
+          </div>
           <div class="cx-dots" aria-label="Step progress">
             <span class="cx-dot is-active" id="cx-dot-1"></span>
             <span class="cx-dot" id="cx-dot-2"></span>
@@ -1170,7 +1220,7 @@ function homeTonightHtml() {
             </div>
             <form class="cx-search-form" id="cx-city-form" role="search">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-              <input id="cx-city-search" type="search" placeholder="Search ${LIVE.length} cities (San Francisco, Mexico City, Madrid…)" autocomplete="off" enterkeyhint="search">
+              <input id="cx-city-search" type="search" placeholder="Search ${LIVE.length} cities or airport codes (BCN, SCL, SFO…)" autocomplete="off" enterkeyhint="search">
             </form>
             <div class="cx-city-list" id="cx-city-list"></div>
           </div>
@@ -1184,7 +1234,7 @@ function homeTonightHtml() {
             <div class="cx-city-summary">
               <span class="cx-city-flag" data-flag>${city.flag}</span>
               <div class="cx-city-meta">
-                <p class="cx-city-name" data-place>${escapeHtml(city.name)}, ${escapeHtml(city.country)}</p>
+                <p class="cx-city-name"><span data-place>${escapeHtml(city.name)}, ${escapeHtml(city.country)}</span>${city.airport ? ` <span class="cx-iata" data-iata>${escapeHtml(city.airport)}</span>` : ' <span class="cx-iata" data-iata hidden></span>'}</p>
                 <p class="cx-city-facts">
                   <span><span data-day>${escapeHtml(when.dayName)}</span>, <span data-date>${escapeHtml(when.shortDate)}</span></span> ·
                   <span data-clock data-tz="${escapeHtml(city.tz)}">${escapeHtml(zonedNow(new Date(), city.tz).timeLabel)}</span>
@@ -1213,16 +1263,30 @@ function homeTonightHtml() {
       <section class="cx-step cx-step-3" id="cx-step-3" hidden>
         <div class="cx-sticky-bar">
           <div class="cx-sticky-inner">
-            <button type="button" class="cx-city-pill" id="cx-change-city-3" aria-label="Change city">
-              <span class="cx-pill-flag" id="cx-pill-flag">${city.flag}</span>
-              <span class="cx-pill-name" id="cx-pill-name">${escapeHtml(city.name)}</span>
-              <span class="cx-pill-temp" id="cx-pill-temp">${city.weather.temp ? '· ' + escapeHtml(city.weather.temp.split('/')[0].trim()) : ''}</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-            </button>
-            <div class="cx-mood-chips" id="cx-mood-chips"></div>
-            <div class="cx-when-toggle is-compact" role="group" aria-label="Timeframe">
-              <button type="button" class="cx-when-btn is-on" data-cx-when="now" aria-pressed="true">Right now</button>
-              <button type="button" class="cx-when-btn" data-cx-when="weekend" aria-pressed="false">Weekend</button>
+            <div class="cx-step3-top">
+              <div class="cx-step3-city" id="cx-step3-facts">
+                <span class="cx-pill-flag" id="cx-pill-flag">${city.flag}</span>
+                <div class="cx-step3-city-text">
+                  <p class="cx-step3-city-name">
+                    <span id="cx-pill-name">${escapeHtml(city.name)}, ${escapeHtml(city.country)}</span>
+                    <span class="cx-iata" id="cx-pill-iata">${escapeHtml(city.airport || '')}</span>
+                  </p>
+                  <p class="cx-step3-city-facts">
+                    <span><span id="cx-pill-day">${escapeHtml(when.dayName)}</span>, <span id="cx-pill-date">${escapeHtml(when.shortDate)}</span></span> ·
+                    <span id="cx-pill-clock">${escapeHtml(zonedNow(new Date(), city.tz).timeLabel)}</span>
+                    <span class="cx-temp-wrap" id="cx-pill-temp-wrap"${city.weather.temp ? '' : ' hidden'}>· <span id="cx-pill-temp">${escapeHtml(city.weather.temp)}</span> ${skyMark(city)}</span>
+                  </p>
+                </div>
+                <button type="button" class="cx-change-link" id="cx-change-city-3">Change city</button>
+              </div>
+              <div class="cx-when-toggle is-compact" role="group" aria-label="Timeframe">
+                <button type="button" class="cx-when-btn is-on" data-cx-when="now" aria-pressed="true">Right now</button>
+                <button type="button" class="cx-when-btn" data-cx-when="weekend" aria-pressed="false">Weekend</button>
+              </div>
+            </div>
+            <div class="cx-step3-controls">
+              <button type="button" class="cx-back-mood-btn" id="cx-back-step-2">← Back to moods</button>
+              <div class="cx-mood-chips" id="cx-mood-chips"></div>
             </div>
           </div>
         </div>
@@ -4481,7 +4545,106 @@ ${LIVE.map((_, index) => `    .world.is-open .acc-item:nth-child(${index + 1}) {
       .cx-privacy { justify-content: flex-start; }
       .cx-stats { display: flex; }
       .cx-results-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1.75rem; }
-      .cx-inspector { display: block; position: sticky; top: 136px; }
+      .cx-inspector { display: block; position: sticky; top: 186px; }
+    }
+
+    /* Airport codes, mobile back link, Step 3 full city bar, and explicit Back to moods */
+    .cx-mob-left { display: flex; align-items: center; gap: 0.55rem; min-width: 0; }
+    .cx-mob-back {
+      border: 1px solid #ececf1;
+      border-radius: 999px;
+      padding: 0.22rem 0.65rem;
+      background: #fff;
+      color: #111;
+      font: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .cx-mob-back:hover { border-color: #ff7a18; color: #ff7a18; }
+    .cx-mob-back[hidden] { display: none; }
+    .cx-iata {
+      display: inline-block;
+      margin-left: 0.35rem;
+      padding: 0.08rem 0.42rem;
+      border-radius: 6px;
+      background: #f4f4f7;
+      border: 1px solid #e6e6ee;
+      color: #4b4b55;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      vertical-align: middle;
+    }
+    .cx-iata[hidden] { display: none; }
+    .cx-sticky-inner {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.55rem;
+    }
+    .cx-step3-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+    }
+    .cx-step3-city {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      min-width: 0;
+      flex: 1;
+    }
+    .cx-step3-city .cx-pill-flag { font-size: 22px; line-height: 1; flex: none; }
+    .cx-step3-city-text { min-width: 0; flex: 1; }
+    .cx-step3-city-name {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 700;
+      color: #111;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.1rem;
+    }
+    .cx-step3-city-facts {
+      margin: 0.1rem 0 0;
+      font-size: 12px;
+      color: #6b6b76;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    .cx-step3-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-width: 0;
+    }
+    .cx-back-mood-btn {
+      flex: none;
+      padding: 0.38rem 0.8rem;
+      border: 1px solid #ff7a18;
+      border-radius: 999px;
+      background: #fffaf5;
+      color: #d95f02;
+      font: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .cx-back-mood-btn:hover { background: #fff0e0; }
+    .cx-step3-controls .cx-mood-chips {
+      order: 0;
+      width: auto;
+      flex: 1;
+      justify-content: flex-start;
+      padding-bottom: 0;
     }
   </style>
   <style id="fd-gate-style">
@@ -4690,11 +4853,19 @@ ${pridePageHtml()}
       if (hour === 24) hour = 0;
       const minute = String(bag.minute).padStart(2, '0');
       const suffix = hour >= 12 ? 'PM' : 'AM';
-      clock.textContent = (hour % 12 || 12) + ':' + minute + ' ' + suffix;
+      const timeText = (hour % 12 || 12) + ':' + minute + ' ' + suffix;
+      const dateText = bag.month + ' ' + Number(bag.day);
+      clock.textContent = timeText;
       const day = document.querySelector('#now-facts [data-day]');
       const date = document.querySelector('#now-facts [data-date]');
       if (day) day.textContent = bag.weekday;
-      if (date) date.textContent = bag.month + ' ' + Number(bag.day);
+      if (date) date.textContent = dateText;
+      const pDay = document.getElementById('cx-pill-day');
+      const pDate = document.getElementById('cx-pill-date');
+      const pClock = document.getElementById('cx-pill-clock');
+      if (pDay) pDay.textContent = bag.weekday;
+      if (pDate) pDate.textContent = dateText;
+      if (pClock) pClock.textContent = timeText;
     }
     paintClock();
     setInterval(paintClock, 1000);
@@ -4715,16 +4886,22 @@ ${pridePageHtml()}
 
     function applyWeather(node, report) {
       const temp = node.querySelector('[data-temp]');
+      const snowing = isSnowCode(report.code);
+      const raining = !snowing && (report.precipMm >= 0.3 || isRainCode(report.code));
+      const skyKind = snowing ? 'snow' : raining ? 'rain' : '';
       if (temp && Number.isFinite(report.tempC)) {
         const c = Math.round(report.tempC);
         const f = Math.round(report.tempC * 9 / 5 + 32);
-        temp.textContent = c + '°C / ' + f + '°F';
+        const label = c + '°C / ' + f + '°F';
+        temp.textContent = label;
         const pillTemp = document.getElementById('cx-pill-temp');
-        if (pillTemp) pillTemp.textContent = '· ' + c + '°C';
+        const pillWrap = document.getElementById('cx-pill-temp-wrap');
+        if (pillTemp) pillTemp.textContent = label;
+        if (pillWrap) pillWrap.hidden = false;
       }
-      const snowing = isSnowCode(report.code);
-      const raining = !snowing && (report.precipMm >= 0.3 || isRainCode(report.code));
-      paintSky(node, snowing ? 'snow' : raining ? 'rain' : '');
+      paintSky(node, skyKind);
+      const step3Facts = document.getElementById('cx-step3-facts');
+      if (step3Facts) paintSky(step3Facts, skyKind);
     }
 
     function isRainCode(code) {
@@ -5646,6 +5823,13 @@ ${pridePageHtml()}
       const input = document.getElementById('cx-city-search');
       if (!list || !input) return;
       const query = foldName(input.value.trim());
+      const qCode = query.toUpperCase();
+      function exactCodeRank(city) {
+        if (!query) return 2;
+        if (city.airport && city.airport === qCode) return 0;
+        if ((city.airports || []).indexOf(qCode) !== -1) return 1;
+        return 2;
+      }
       const ranked = tonight.cities.slice().sort((a, b) => {
         if (!query) {
           const ap = typeof account !== 'undefined' && (a.id === account.profile.homeCity || account.cities.indexOf(a.id) !== -1);
@@ -5658,13 +5842,18 @@ ${pridePageHtml()}
             if (bi === -1) return -1;
             return ai - bi;
           }
+        } else {
+          const ra = exactCodeRank(a);
+          const rb = exactCodeRank(b);
+          if (ra !== rb) return ra - rb;
         }
         return a.name.localeCompare(b.name, 'en');
       });
       list.replaceChildren();
       let shown = 0;
       ranked.forEach((city) => {
-        const hay = foldName(city.name + ' ' + city.country + ' ' + (city.gayborhood || ''));
+        const codes = (city.airports || []).join(' ');
+        const hay = foldName(city.name + ' ' + city.country + ' ' + (city.gayborhood || '') + ' ' + codes);
         if (query && hay.indexOf(query) === -1) return;
         shown += 1;
         const button = document.createElement('button');
@@ -5681,6 +5870,12 @@ ${pridePageHtml()}
         const name = document.createElement('span');
         name.className = 'cx-city-opt-name';
         name.textContent = city.name + ', ' + city.country;
+        if (city.airport) {
+          const codeBadge = document.createElement('span');
+          codeBadge.className = 'cx-iata';
+          codeBadge.textContent = city.airport;
+          name.append(codeBadge);
+        }
         const sub = document.createElement('span');
         sub.className = 'cx-city-opt-sub';
         sub.textContent = (city.gayborhood ? city.gayborhood + ' · ' : '') + city.venues.length + ' verified spots';
@@ -5710,6 +5905,7 @@ ${pridePageHtml()}
 
     function paintNow(city) {
       const facts = document.getElementById('now-facts');
+      const skyKind = city.weather.snowing ? 'snow' : city.weather.raining ? 'rain' : '';
       if (facts) {
         facts.dataset.lat = String(city.lat);
         facts.dataset.lon = String(city.lon);
@@ -5717,18 +5913,32 @@ ${pridePageHtml()}
         if (clock) clock.dataset.tz = city.tz;
         const place = facts.querySelector('[data-place]');
         if (place) place.textContent = city.name + ', ' + city.country;
+        const iata = facts.querySelector('[data-iata]');
+        if (iata) {
+          iata.textContent = city.airport || '';
+          iata.hidden = !city.airport;
+        }
         const flag = facts.querySelector('[data-flag]');
         if (flag) flag.textContent = city.flag || '';
         const temp = facts.querySelector('[data-temp]');
         if (temp) temp.textContent = city.weather.temp || '';
-        paintSky(facts, city.weather.snowing ? 'snow' : city.weather.raining ? 'rain' : '');
+        paintSky(facts, skyKind);
       }
       const pFlag = document.getElementById('cx-pill-flag');
       const pName = document.getElementById('cx-pill-name');
+      const pIata = document.getElementById('cx-pill-iata');
       const pTemp = document.getElementById('cx-pill-temp');
+      const pTempWrap = document.getElementById('cx-pill-temp-wrap');
+      const step3Facts = document.getElementById('cx-step3-facts');
       if (pFlag) pFlag.textContent = city.flag || '';
-      if (pName) pName.textContent = city.name;
-      if (pTemp) pTemp.textContent = city.weather.temp ? '· ' + city.weather.temp.split('/')[0].trim() : '';
+      if (pName) pName.textContent = city.name + ', ' + city.country;
+      if (pIata) {
+        pIata.textContent = city.airport || '';
+        pIata.hidden = !city.airport;
+      }
+      if (pTemp) pTemp.textContent = city.weather.temp || '';
+      if (pTempWrap) pTempWrap.hidden = !city.weather.temp;
+      if (step3Facts) paintSky(step3Facts, skyKind);
       paintClock();
       paintWeather();
     }
@@ -6130,6 +6340,18 @@ ${pridePageHtml()}
       const labels = { 1: 'Step 1 of 3 · Location', 2: 'Step 2 of 3 · Mood', 3: 'Step 3 of 3 · Plan your fun' };
       const stepLabel = document.getElementById('cx-step-label');
       if (stepLabel) stepLabel.textContent = labels[cxStep] || labels[1];
+      const mobBack = document.getElementById('cx-mob-back');
+      if (mobBack) {
+        if (cxStep === 2) {
+          mobBack.hidden = false;
+          mobBack.textContent = '← Cities';
+        } else if (cxStep === 3) {
+          mobBack.hidden = false;
+          mobBack.textContent = '← Moods';
+        } else {
+          mobBack.hidden = true;
+        }
+      }
       [1, 2, 3].forEach((n) => {
         const dot = document.getElementById('cx-dot-' + n);
         if (!dot) return;
@@ -7087,6 +7309,12 @@ ${pridePageHtml()}
     if (cxChange2) cxChange2.addEventListener('click', openPicker);
     const cxChange3 = document.getElementById('cx-change-city-3');
     if (cxChange3) cxChange3.addEventListener('click', openPicker);
+    const cxBackStep2 = document.getElementById('cx-back-step-2');
+    if (cxBackStep2) cxBackStep2.addEventListener('click', () => goStep(2, true));
+    const cxMobBack = document.getElementById('cx-mob-back');
+    if (cxMobBack) cxMobBack.addEventListener('click', () => {
+      if (cxStep > 1) goStep(cxStep - 1, true);
+    });
 
     document.querySelectorAll('[data-cx-when]').forEach((btn) => {
       btn.addEventListener('click', () => {
